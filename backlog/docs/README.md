@@ -22,6 +22,7 @@
 | 1.4.1 格子成形接入产线（cell_positions、colpos 诊断） | `backlog/docs/device/1.4.1-cell-positions.md` |
 | 1.4.2 终端网格首帧与滚动（真机 181×67、无行缝、colerr=0） | `backlog/docs/device/1.4.2-grid-first-frame.md` |
 | 1.4.26/27 指针输入（单击选词、拖动被滚轮打断） | `backlog/docs/device/1.4.26-27-pointer.md` | 两个缺陷都在平台层：鼠标按下被投递两遍（`Unknown` 触点被 gpui 合成第二次 MouseDown）⇒ 单击选词；滚轮让 ArkUI 报约 10 ms 的 `Some(false)` ⇒ gpui 取消按住 ⇒ 拖动被 `finish_selection(-1,-1)` 打断（patch 0010 / 0011） |
+| 1.4.28 滚动方向（滚轮 vs 触控板） | [`device/1.4.28-scroll-direction.md`](device/1.4.28-scroll-direction.md) | 触控板不再二次翻转（ArkUI 已按系统「自然滚动」处理，`:1217/:1239`），滚轮用应用内默认 `WHEEL_SIGN_ON_DEVICE = -1.0`（平台无开关可读）；真机符号取证待做 |
 | 1.4.25 查找框忠实还原多行输入 | `backlog/docs/device/1.4.25-find-multiline.md` | 粘贴两行被折成一行（单行输入折行）+ 多行 needle 搜不到（libghostty 扫的流用**裸 `\n`** 分行，不是 `\r\n`）；改成 `TextareaState` + needle 规范化 + 高度随行数（上限 4 行） |
 | 1.4.32 内嵌 CJK 字体瘦身（subset） | `backlog/docs/device/1.4.32-cjk-font-size.md` | 完整 Noto Sans CJK 两面共 33.4 MB（HAP +33.7 MB）；改成 GB2312+JIS 一级+KS X 1001+假名+标点的子集后 9.28 MB，HAP ≈83.3 MB；生僻字回落平台字体（取舍与防回归用例已记录） |
 | 处理滚轮 / 触摸板 / 点击注入 | [`device/input-matrix.md`](device/input-matrix.md) | 滚轮 `delta_kind=lines`（±3 行/档）、触摸板 `pixels`（均值 5.53 px）；`source` 恒为 `Pointer`；`uinput -M` 可注入点击、不能注入滚轮 |
