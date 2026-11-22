@@ -32,6 +32,7 @@
 | 看 1.2 的构建层进展 | [`device/1.2-s1-ghostty-zig.md`](device/1.2-s1-ghostty-zig.md) | `ghostty-sys` 已能为 `aarch64-linux-ohos` 出 `libghostty-vt.a`（19,241,574 B / 205 符号），含 zig std 与 vendor 两个幂等补丁脚本 |
 | 查某个中间过程 | [`device/b2-notes.md`](device/b2-notes.md)、[`device/b3-notes.md`](device/b3-notes.md)、[`device/b4-notes.md`](device/b4-notes.md) | B2 窗口/脚本、B3 格子度量、B4 输入链路的原始记录 |
 | 从 shell 驱动设备（滚动/点击/按键注入） | [`device/hdc-input-simulation.md`](device/hdc-input-simulation.md) | `uinput -M -m x y -s n`（1 刻度 = 2 行，真鼠标 3 行）；`uitest uiInput swipe` 可用；触控板 `-P` 是系统手势不是滚动 |
+| 中文输入为什么必须跟随系统输入法 | [`device/1.4.23-ime-origin.md`](device/1.4.23-ime-origin.md) | 三层成因（平台模型 / ability 的 attach-detach 与 `onKeyPreIme` / gpui-ohos 的 `KeyboardInputDelivery::ArkUi`）+ 四跳计数实测 + 补丁 0009 + 代价与应急构建 |
 | 设备上对话框/设置页打不进字 | [`device/1.4.20-text-input.md`](device/1.4.20-text-input.md) | 根因一行：gpui-ohos 的按键字符兜底插入只在 IME `Attached` 下跑，而设备是 `Detached`；补丁 0007 |
 | 查 hover / 指针形状为什么不生效 | [`device/1.4.12-hover-recon.md`](device/1.4.12-hover-recon.md) | herdr 已订阅 `MouseMove`；可疑点是 gpui-ohos 的 ArkUI `onMouse` 分支不派发 |
 | 夜间任务交付了什么 | [`night-2026-11-22.md`](night-2026-11-22.md) | 计划表 + 已交付单元（含 commit）+ 自主决定与理由 |

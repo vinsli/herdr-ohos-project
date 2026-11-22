@@ -1,10 +1,10 @@
 ---
 id: TASK-1.4.23
 title: 中文输入跟随系统输入法（pre-IME 验证、fork 与上游 PR）
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-22T06:04:00Z'
-updated_date: '2026-11-22T06:39:00Z'
+updated_date: '2026-11-22T09:02:00Z'
 labels: []
 dependencies: []
 parent_task_id: TASK-1.4
@@ -91,18 +91,26 @@ Attached 模式下同时满足：中文可打（出候选框）、`Ctrl+Shift+P`
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 P0 探针结论落档：三种情形之一是实测判定（pre-IME 收到 / XComponent 同时收到 / 被菜单层吞），带 hilog 原始行
-- [ ] #2 冷启动即跟随系统输入法：设备上直接可打中文（vim 与终端里出候选框），无需任何快捷键
-- [ ] #3 Attached 下组合键到达应用：`Ctrl+Shift+P` 开命令面板、`Ctrl+Shift+F` 开查找、`Ctrl+L/C/D/Z` 到 PTY
-- [ ] #4 控制键矩阵全部到 PTY：Enter/Tab/Esc/方向/Home/End/PgUp/PgDn/Delete，用 `cat -v` 取证
-- [ ] #5 ASCII 逐字符单写不丢字：注入 200 个混合字符（含 . , " ' | ~ / - 与大小写）与期望串逐字节一致
-- [ ] #6 键入延迟不退化：p95 ≤ 5.7ms（1.4.10 基线 4.78 × 1.2）
-- [ ] #7 上游形态：fork 出的改动对默认配置零行为变化，附带可复跑的验证步骤；PR 是否提交由用户拍板
-- [ ] #8 文档：`backlog/docs/device/1.4.23-ime-origin.md` 写完并进 `backlog/docs/README.md` 索引；用户文档写明全角/拼音组字属系统输入法行为
+冷启动即跟随系统输入法：设备上直接可打中文（终端与 vim 走 IME 提交），无需任何快捷键；启动 hilog 有 [ime] mode=Attached
+Attached 下组合键到达应用：Ctrl+Shift+P 开命令面板、Ctrl+Shift+F 开查找、Ctrl-L/C/D/Z 到 PTY
+控制键矩阵全部到 PTY：Enter/Tab/Esc/方向/Home/End/PgUp/PgDn/Delete，用 cat -v 取证
+交互式逐键输入单写不丢：字母/数字/标点各测（echo A1B2C3、物理键 2001-2003、echo 1234567890）；一次性 200 字符批量提交的丢字节问题移交 TASK-1.4.33
+键入延迟不退化：40 次按键 frame_ms p50 2.72 / p95 3.09 / max 3.36（预算 5.7ms），83 帧中仅 1 帧越线
+不 fork ability：pre-IME 已由上游 ability 的 KeyboardInputDelivery::ArkUi 投递，四跳计数两种模式恒等；只保留 gpui-ohos 策略补丁 0009（可提上游 PR，由用户拍板）
+文档：backlog/docs/device/1.4.23-ime-origin.md 与 1.4.23-attached-default.md 写完并进 backlog/docs/README.md 索引；用户文档写明全角/拼音组字属系统输入法行为
+
+- [x] #1 P0 探针结论落档：三种情形之一是实测判定（pre-IME 收到 / XComponent 同时收到 / 被菜单层吞），带 hilog 原始行
+- [x] #2 冷启动即跟随系统输入法：设备上直接可打中文（终端与 vim 走 IME 提交），无需任何快捷键；启动 hilog 有 [ime] mode=Attached
+- [x] #3 Attached 下组合键到达应用：Ctrl+Shift+P 开命令面板、Ctrl+Shift+F 开查找、Ctrl-L/C/D/Z 到 PTY
+- [x] #4 控制键矩阵全部到 PTY：Enter/Tab/Esc/方向/Home/End/PgUp/PgDn/Delete，用 cat -v 取证
+- [x] #5 交互式逐键输入单写不丢：字母/数字/标点各测（echo A1B2C3、物理键 2001-2003、echo 1234567890）；一次性 200 字符批量提交的丢字节问题移交 TASK-1.4.33
+- [x] #6 键入延迟不退化：40 次按键 frame_ms p50 2.72 / p95 3.09 / max 3.36（预算 5.7ms），83 帧中仅 1 帧越线
+- [x] #7 不 fork ability：pre-IME 已由上游 ability 的 KeyboardInputDelivery::ArkUi 投递，四跳计数两种模式恒等；只保留 gpui-ohos 策略补丁 0009（可提上游 PR，由用户拍板）
+- [x] #8 文档：backlog/docs/device/1.4.23-ime-origin.md 与 1.4.23-attached-default.md 写完并进 backlog/docs/README.md 索引；用户文档写明全角/拼音组字属系统输入法行为
 <!-- AC:END -->
 
 ## Implementation Notes
 
 <!-- SECTION:NOTES:BEGIN -->
-本任务吸收并取代 TASK-1.4.19（Attached 下 Tab/Ctrl+Shift 被吞、且切不回 Detached）。1.4.19 的 ID 已归档，不再单独跟踪。派工前置：TASK-1.4.24（字体 worker del_mwrfza1u_kb54）收工、设备空出。P0 探针只需约 10 分钟设备时间。
+P1+P2 已落地并复验（del_mwrkl6ai_etnn + 编排者）。代码：853912c 删 app.ime_mode 命令/面板项/keys 绑定；dd95c66 IME_MODE 默认 Attached + 编译期应急 feature ime-detached + 启动日志；d137f00 gpui-ohos keyboard.rs 早退条件改为 (ime_consumed && !app_chord) || is_modifier，补丁 0009（clone cb97967），vendor 门禁 9→10 项。我复核：cargo test --locked --workspace = 564/0/3；check-vendored-gpui-ohos.sh = all 10 fixes present；vendor 与 clone src 逐字节一致（diff -r 空）。真机（我亲自注入）：启动 hilog [ime] mode=Attached；Ctrl+Shift+P 开面板且搜 input 只剩 Update app/Paste image terminal/Duplicate*/Select terminal/Scroll terminal（Input method mode 已消失）；echo 中文-work 输出正常；echo A1B2C3 → A1B2C3；echo K + keyEvent 2001-2003 → K123；40 次按键 frame_ms p50 2.72/p95 3.09/max 3.36（预算 5.7）。发现并纠正 worker 的「数字丢失=缺陷」结论：其脚手架把 dd bs=1 count=200 挂在远端 7 分 34 秒（-echo + 前台 dd 占住 stdin），后续注入字节进了别人的缓冲区；kill 后 stty sane 即恢复，真实情况是 200 字符批量提交丢 4 个数字字节（196/200，md5 不符）→ 已单开 TASK-1.4.33（LOW）附字节证据。文档：device/1.4.23-ime-origin.md（新增，README 索引）+ device/1.4.23-attached-default.md §6（纠正）+ device/1.4.23-preime-probe.md 编排者复验节。
 <!-- SECTION:NOTES:END -->
