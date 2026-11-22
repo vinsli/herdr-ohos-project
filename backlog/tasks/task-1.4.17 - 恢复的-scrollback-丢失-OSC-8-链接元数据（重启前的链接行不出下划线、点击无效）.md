@@ -30,4 +30,6 @@ ordinal: 65000
 定位完成（2026-11-22 23:4x）：丢在 core 的 replay，不在 herdr-app。crates/ghostty-vt/src/lib.rs:754 pub fn replay() 结尾是 self.format(ffi::FORMAT_VT, None, false)，而 :655 format_with 把第三个参数直接铺进 ScreenExtra{ hyperlink: extras, ... } —— extras=false 所以回放字节里没有 ESC ] 8 ;; ST，只有文本与颜色（同文件测试 a_replay_carries_the_text_and_colors_but_not_the_programs_modes_or_title 就是这个契约）。core 的 keep 恢复走 crates/herdr-core/src/kept.rs:122 screen.write(&old.replay())，app 侧只能拿到这些字节，无从重建。herdr-app 渲染侧没丢：src/vt.rs:628 fn hyperlink_uri 直接问网格 ghostty_grid_ref_hyperlink_uri，src/vt.rs:1217 link_at 也走它（同实例新链接正常即证明）。\n\n结论：修法在 herdr-core-ohos（replay 单独打开 ScreenExtra.hyperlink，可只开这一位、不连带 cursor/modes/title），但该仓库对本项目只读，需走上游；app 侧自存链接表要维护派生数据与滚动对齐，为 LOW 级问题不值。当前选择：不修，文档说明重启前的链接行只是纯文本。证据与复验方法 backlog/docs/device/1.4.17-osc8-restore.md。
 
 2026-11-22 23:4x 状态改为 Blocked：等上游在 replay() 里放开 hyperlink 位，或用户决定接受现状。
+
+（更正上一条：本 backlog 版本只有 To Do / In Progress / Done，没有 Blocked，故状态仍为 To Do；实质是等上游。）
 <!-- SECTION:NOTES:END -->
