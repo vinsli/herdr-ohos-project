@@ -1,0 +1,76 @@
+From 29e51b8d21d6c30efdad7a937e7e6c7bb7b49b3d Mon Sep 17 00:00:00 2001
+From: Zhongyuan Li <zhongyuan.li@unity.cn>
+Date: Sat, 21 Nov 2026 01:46:31 +0800
+Subject: [PATCH 1/7] ohos: store polychrome/subpixel atlases as Rgba8Unorm
+
+Images and emoji painted through `Window::paint_image` produced no output at
+all on the HarmonyOS device. The cause is the atlas texture format: the GLES
+backend uploads `Bgra8Unorm` textures with `glTexSubImage2D(..., GL_BGRA,
+GL_UNSIGNED_BYTE)` (wgpu-hal `gles/conv.rs`), and the Maleoon 916 driver drops
+that upload silently - the texture reads back as all zeroes, no wgpu
+validation error is raised, and every `textureSample` in the sprite shaders
+returns (0,0,0,0). Measured on device by uploading an opaque red 1x1 texture:
+
+  Bgra8Unorm: wrote [0,0,255,255] uploaded [0,0,0,0] sampled [0,0,0,0]
+  Rgba8Unorm: wrote [255,0,0,255] uploaded [255,0,0,255] sampled [255,0,0,255]
+
+Store polychrome (and subpixel, which has the same shape) atlases as
+`Rgba8Unorm` and un-swizzle the channels in `fs_poly_sprite`, because the
+uploaded bytes stay BGRA-ordered: that is what upstream `RenderImage`
+documents and what our emoji path swizzles to. Monochrome atlases (`R8Unorm`)
+and the `Bgra8Unorm` swapchain are unaffected - presentation does not go
+through `glTexSubImage2D`.
+
+Bytes per pixel are unchanged (4 in both cases), so atlas capacity, tile
+eviction and the 256-byte `bytes_per_row` alignment (1024 * 4 = 4096) stay
+exactly as they were.
+---
+ src/ohos/shaders.wgsl  |  5 ++++-
+ src/ohos/wgpu_atlas.rs | 13 +++++++++++--
+ 2 files changed, 15 insertions(+), 3 deletions(-)
+
+diff --git a/src/ohos/shaders.wgsl b/src/ohos/shaders.wgsl
+index f749abc..22fb5e7 100644
+--- a/src/ohos/shaders.wgsl
++++ b/src/ohos/shaders.wgsl
+@@ -1555,7 +1555,10 @@ fn fs_poly_sprite(input: PolySpriteVarying) -> @location(0) vec4<f32> {
+ 
+     let distance = quad_sdf(input.position.xy, bounds, corner_radii);
+ 
+-    var color = sample;
++    // The atlas bytes are BGRA-ordered (see `wgpu_atlas.rs`), but the atlas
++    // texture must be `Rgba8Unorm` because this driver drops BGRA uploads, so the
++    // channels arrive swapped here and are un-swizzled back to RGB.
++    var color = sample.bgra;
+     if ((input.grayscale & 0xFFu) != 0u) {
+         let grayscale = dot(color.rgb, GRAYSCALE_FACTORS);
+         color = vec4<f32>(vec3<f32>(grayscale), sample.a);
+diff --git a/src/ohos/wgpu_atlas.rs b/src/ohos/wgpu_atlas.rs
+index 13f2a39..4c28dbb 100644
+--- a/src/ohos/wgpu_atlas.rs
++++ b/src/ohos/wgpu_atlas.rs
+@@ -177,10 +177,19 @@ impl WgpuAtlasState {
+         };
+ 
+         let size = min_size.max(&DEFAULT_ATLAS_SIZE);
++        // `Bgra8Unorm` atlases never receive their pixels on the Maleoon 916 GLES
++        // driver: `queue.write_texture` into a BGRA texture is silently dropped (the
++        // texture reads back as all zeroes, with no wgpu validation error), so
++        // every `textureSample` in the sprite shaders returns 0 and images/emoji
++        // paint nothing at all.
++        //
++        // The uploaded bytes stay BGRA-ordered (that is what `RenderImage` hands
++        // over, and what `text_system::rasterize_glyph` swizzles emoji glyphs to),
++        // so `Rgba8Unorm` storage is un-swizzled on read in `fs_poly_sprite`.
+         let format = match kind {
+             AtlasTextureKind::Monochrome => wgpu::TextureFormat::R8Unorm,
+-            AtlasTextureKind::Subpixel => wgpu::TextureFormat::Bgra8Unorm,
+-            AtlasTextureKind::Polychrome => wgpu::TextureFormat::Bgra8Unorm,
++            AtlasTextureKind::Subpixel => wgpu::TextureFormat::Rgba8Unorm,
++            AtlasTextureKind::Polychrome => wgpu::TextureFormat::Rgba8Unorm,
+         };
+ 
+         let texture = self.device.create_texture(&wgpu::TextureDescriptor {
+-- 
+2.50.1 (Apple Git-155)
+

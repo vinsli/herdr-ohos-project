@@ -1,0 +1,33 @@
+From 3ad2df0ef37fe1f759be5110ca916bd245a4214f Mon Sep 17 00:00:00 2001
+From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
+Date: Sat, 21 Nov 2026 08:43:57 +0800
+Subject: [PATCH 4/7] ohos: look for a monochrome emoji face before the color
+ ones
+
+HarmonyOS ships color emoji faces exclusively, so a VS15 (text
+presentation) request could never be honoured and a smiling-face emoji
+with VS15 kept rendering in color. Name a bundled monochrome face
+(Noto Emoji) in the fallback chain; the presentation filter still picks
+the color face for VS16.
+---
+ src/ohos/text_system.rs | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+diff --git a/src/ohos/text_system.rs b/src/ohos/text_system.rs
+index a651cc5..7a3db66 100644
+--- a/src/ohos/text_system.rs
++++ b/src/ohos/text_system.rs
+@@ -888,6 +888,10 @@ impl OhosTextSystemState {
+         // wins is decided per cluster from the variation selector and the
+         // character's Unicode default presentation (TASK-1.7.5).
+         for name in [
++            // A bundled monochrome emoji face (e.g. `Noto Emoji` from
++            // probe/fonts) is the only way a VS15 request can be honoured:
++            // HarmonyOS ships color emoji faces exclusively.
++            "Noto Emoji",
+             "Noto Sans Symbols 2",
+             "Noto Sans Symbols",
+             "HMOS Color Emoji",
+-- 
+2.50.1 (Apple Git-155)
+

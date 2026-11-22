@@ -1,0 +1,395 @@
+From fe040aebb6e56b8213654aa8c65c65cd27ec7901 Mon Sep 17 00:00:00 2001
+From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
+Date: Sat, 21 Nov 2026 02:53:16 +0800
+Subject: [PATCH 3/7] ohos: explicit IME mode; candidates follow the caret
+
+HarmonyOS binds one IME editor to the focused window and, once that editor
+exists, the IME takes every printable key: the application only ever sees the
+committed text. Measured on the 2in1 device, `set_consume_key_events` does not
+change that - with it off an ASCII `d` still arrived as `insert_text "d"` and
+never as `KeyDown`, and arrow keys were consumed too. A terminal therefore
+cannot both compose CJK and receive keystrokes through one IME attachment.
+
+Make the choice explicit instead of constant:
+
+* `ImeMode::Detached` binds no editor. Keys arrive as `KeyDown`/`KeyUp` with
+  their unicode, the soft keyboard hides, composition is impossible. This is
+  what a terminal wants for its command mode.
+* `ImeMode::Attached` keeps upstream behaviour: composition works, printable
+  keys belong to the IME.
+
+`ime_mode()` / `set_ime_mode()` are process-wide (the platform routes keys to
+one editor) and are applied on the next frame from `set_input_handler`, so a
+mode switch releases or re-requests the keyboard without waiting for a focus
+change. `PlatformOptions::ime_mode` seeds them.
+
+Two placement/duplication fixes come with it:
+
+* Nothing ever told the platform where the caret is, so candidates anchored to
+  whatever `bounds_for_range` returned - in the probe, the whole element. Push
+  the input handler's `ime_candidate_bounds()` through `update_ime_position()`
+  whenever the IME text state changes (attach, commit, preedit, unmark),
+  deduplicated per window.
+* `dispatch_keyboard_input` turned an unconsumed `KeyDown` into a
+  `replace_text_in_range` insertion. That is a compensation for a *bound* IME
+  owning the text path; with the IME detached the keystroke already reached the
+  application, so inserting it again doubles every printable key in an
+  application that writes its own text.
+---
+ src/gpui_ohos.rs             |   1 +
+ src/ohos.rs                  |   3 +
+ src/ohos/ime_policy.rs       |  56 +++++++++++++++
+ src/ohos/platform.rs         |   2 +
+ src/ohos/platform_options.rs |  12 +++-
+ src/ohos/window.rs           | 132 +++++++++++++++++++++++++++++++++--
+ 6 files changed, 198 insertions(+), 8 deletions(-)
+ create mode 100644 src/ohos/ime_policy.rs
+
+diff --git a/src/gpui_ohos.rs b/src/gpui_ohos.rs
+index 0a2c0af..7bad96e 100644
+--- a/src/gpui_ohos.rs
++++ b/src/gpui_ohos.rs
+@@ -11,6 +11,7 @@ mod ohos;
+ 
+ pub use gpui::*;
+ pub use ohos::{PlatformOptions, current_platform, try_current_platform};
++pub use ohos::{ImeMode, ime_mode, set_ime_mode};
+ 
+ pub use ohos::{
+     FontCatalog, FontDesignCoordinate, FontFaceData, PlatformServices, SyntheticFontStyle,
+diff --git a/src/ohos.rs b/src/ohos.rs
+index bd73f61..ea8858e 100644
+--- a/src/ohos.rs
++++ b/src/ohos.rs
+@@ -11,6 +11,7 @@ mod file_access;
+ mod frame_delivery;
+ mod frame_demand;
+ mod image_alpha;
++mod ime_policy;
+ mod keyboard;
+ mod launch;
+ mod mouse_buttons;
+@@ -46,6 +47,8 @@ use openharmony_ability::OpenHarmonyApp;
+ 
+ pub use platform_options::PlatformOptions;
+ 
++pub use ime_policy::{ImeMode, ime_mode, set_ime_mode};
++
+ pub fn try_current_platform(
+     app: OpenHarmonyApp,
+     options: PlatformOptions,
+diff --git a/src/ohos/ime_policy.rs b/src/ohos/ime_policy.rs
+new file mode 100644
+index 0000000..a5780dc
+--- /dev/null
++++ b/src/ohos/ime_policy.rs
+@@ -0,0 +1,56 @@
++//! Whether this process lets the HarmonyOS input method own the hardware
++//! keyboard.
++//!
++//! HarmonyOS binds one IME editor to the focused window and, once a text client
++//! is attached, the IME takes every printable key: the application is only given
++//! the committed text. Measured on the 2in1 device, `set_consume_key_events`
++//! does not change that — with it set to `false` an ASCII `d` still arrived as
++//! `insert_text "d"` and never as `KeyDown`, because the editor (not the flag)
++//! owns the key. That is right for a form and wrong for a terminal, where `d`
++//! must reach the application as a keystroke. The two answers are therefore
++//! explicit rather than constant:
++//!
++//! * [`ImeMode::Detached`] — no IME editor is bound: keys arrive as
++//!   `KeyDown`/`KeyUp` with their unicode, the soft keyboard hides, and
++//!   composition is impossible.
++//! * [`ImeMode::Attached`] — the IME is bound: CJK composition works and
++//!   printable keys belong to the IME.
++//!
++//! The mode is process-wide because the platform routes keys to the focused
++//! window's single IME editor; an application cannot have two answers at once.
++//! It is applied on the next frame, not on the next attachment, so switching
++//! releases (or re-requests) the keyboard immediately.
++
++use std::sync::atomic::{AtomicU8, Ordering};
++
++/// Who receives a printable hardware key.
++#[derive(Clone, Copy, Debug, PartialEq, Eq)]
++pub enum ImeMode {
++    /// No IME editor bound: GPUI sees the keystroke, the IME sees nothing.
++    Detached,
++    /// IME editor bound: the IME composes, the application sees the result.
++    Attached,
++}
++
++const DETACHED: u8 = 0;
++const ATTACHED: u8 = 1;
++
++static MODE: AtomicU8 = AtomicU8::new(ATTACHED);
++
++/// Set the process-wide IME mode. Takes effect on the next frame.
++pub fn set_ime_mode(mode: ImeMode) {
++    let raw = match mode {
++        ImeMode::Detached => DETACHED,
++        ImeMode::Attached => ATTACHED,
++    };
++    MODE.store(raw, Ordering::Release);
++}
++
++/// The current process-wide IME mode.
++pub fn ime_mode() -> ImeMode {
++    if MODE.load(Ordering::Acquire) == ATTACHED {
++        ImeMode::Attached
++    } else {
++        ImeMode::Detached
++    }
++}
+diff --git a/src/ohos/platform.rs b/src/ohos/platform.rs
+index 7ad844f..19d9fd3 100644
+--- a/src/ohos/platform.rs
++++ b/src/ohos/platform.rs
+@@ -474,6 +474,8 @@ impl OhosPlatform {
+         );
+ 
+         let app_slot = Rc::new(RefCell::new(None));
++        // The key policy is process-wide: HarmonyOS owns a single IME editor.
++        super::ime_policy::set_ime_mode(options.ime_mode);
+         let form_factor = super::device::DeviceFormFactor::detect();
+         let clipboard = super::clipboard::OhosClipboard::new(
+             app_slot.clone(),
+diff --git a/src/ohos/platform_options.rs b/src/ohos/platform_options.rs
+index bc167bc..748e95f 100644
+--- a/src/ohos/platform_options.rs
++++ b/src/ohos/platform_options.rs
+@@ -1,3 +1,5 @@
++use super::ime_policy::ImeMode;
++
+ #[derive(Clone, Copy)]
+ pub struct PlatformOptions {
+     /// Disable native menus when the application renders and dispatches its own menus.
+@@ -7,13 +9,21 @@ pub struct PlatformOptions {
+     /// Disabled by default. Requires `ohos.permission.FILE_ACCESS_PERSIST`.
+     /// Restoration starts in the background after the first presented GPUI frame.
+     pub persist_file_access: bool,
++    /// Who receives printable hardware keys.
++    ///
++    /// Defaults to [`ImeMode::Attached`] (form-like behaviour: the IME owns
++    /// printable keys so composition works). Applications with a terminal or a
++    /// canvas want [`ImeMode::Detached`], where the same keys arrive as
++    /// keystrokes and no soft keyboard appears. Can be changed at runtime with
++    /// [`crate::set_ime_mode`].
++    pub ime_mode: ImeMode,
+ }
+-
+ impl Default for PlatformOptions {
+     fn default() -> Self {
+         Self {
+             native_menus: true,
+             persist_file_access: false,
++            ime_mode: ImeMode::Attached,
+         }
+     }
+ }
+diff --git a/src/ohos/window.rs b/src/ohos/window.rs
+index 5389a91..453867d 100644
+--- a/src/ohos/window.rs
++++ b/src/ohos/window.rs
+@@ -130,6 +130,13 @@ pub(crate) struct OhosWindow {
+     keyboard_overlap_device_px: Cell<i32>,
+     input_handler: Rc<RefCell<Option<PlatformInputHandler>>>,
+     ime_text_update_pending: Rc<Cell<bool>>,
++    ime_caret_update_pending: Rc<Cell<bool>>,
++    /// Last caret rectangle pulled from the input handler. `set_input_handler`
++    /// runs on every frame and `try_update_cursor` is an IPC round trip, so an
++    /// unchanged rectangle must not be re-sent.
++    ime_caret_bounds: Rc<Cell<Option<Bounds<Pixels>>>>,
++    /// Mode this window last applied, so a process-wide switch is noticed once.
++    ime_mode: Cell<super::ime_policy::ImeMode>,
+     edit_generation: Rc<Cell<u64>>,
+     clipboard: super::clipboard::OhosClipboard,
+     file_access: Arc<super::file_access::FileAccess>,
+@@ -742,6 +749,9 @@ impl OhosWindow {
+             keyboard_overlap_device_px: Cell::new(0),
+             input_handler: Rc::new(RefCell::new(None)),
+             ime_text_update_pending: Rc::new(Cell::new(false)),
++            ime_caret_update_pending: Rc::new(Cell::new(false)),
++            ime_caret_bounds: Rc::new(Cell::new(None)),
++            ime_mode: Cell::new(super::ime_policy::ime_mode()),
+             edit_generation: Rc::new(Cell::new(0)),
+             clipboard,
+             file_access,
+@@ -1416,6 +1426,13 @@ impl OhosWindow {
+             return;
+         }
+         self.ime_retry_pending.set(false);
++        if super::ime_policy::ime_mode() == super::ime_policy::ImeMode::Detached {
++            // No editor bound: hardware keys reach the application directly.
++            // Anything already attached must go, or the IME keeps the keys the
++            // application is waiting for.
++            self.detach_ime();
++            return;
++        }
+         if show_keyboard {
+             self.apply_ime_action(false);
+         }
+@@ -1424,6 +1441,10 @@ impl OhosWindow {
+         };
+         #[cfg(feature = "api-26")]
+         if super::device::sdk_api_version() >= 26 {
++            // Kept as upstream: the flag does not change which keys the editor
++            // takes (measured), it only decides whether the post-IME key event
++            // is delivered at all. Raw hardware keys come from
++            // `ImeMode::Detached`, not from here.
+             if let Err(error) = app.with_ime_for(self.window_id, |ime| {
+                 ime.set_consume_key_events(true);
+             }) {
+@@ -1470,6 +1491,8 @@ impl OhosWindow {
+                 }
+                 self.apply_ime_action(true);
+                 self.schedule_ime_text_update();
++                // A fresh attachment starts with no caret: push the current one.
++                self.schedule_ime_caret_update();
+             }
+             Err(error) => {
+                 if show_keyboard {
+@@ -2949,6 +2972,80 @@ impl OhosWindow {
+             .detach();
+     }
+ 
++    /// Track the process-wide IME mode on the frame where it changes.
++    ///
++    /// The mode lives outside the window because HarmonyOS routes keys to one
++    /// IME editor for the whole process, but the release has to happen here:
++    /// `detach_ime` is what actually hands the keyboard back to the application.
++    /// Checked once per paint (an atomic load), acted on only when it differs.
++    fn sync_ime_mode(&self) {
++        use super::ime_policy::ImeMode;
++        let mode = super::ime_policy::ime_mode();
++        if self.ime_mode.get() == mode {
++            return;
++        }
++        self.ime_mode.set(mode);
++        match mode {
++            ImeMode::Detached => {
++                self.detach_ime();
++                self.hide_keyboard_if_needed();
++            }
++            ImeMode::Attached => self.show_keyboard_if_needed(),
++        }
++    }
++
++    /// Publish the caret rectangle the input method anchors candidates to.
++    ///
++    /// GPUI only pushes it from `Window::invalidate_character_coordinates`, which
++    /// nothing in this backend calls, so the IME never learnt where the caret is
++    /// and fell back to its own placement (screen centre). Pull the rectangle the
++    /// application already computes for `bounds_for_range` instead.
++    ///
++    /// `set_input_handler` runs on every paint, so the rectangle is cached by
++    /// value: `try_update_cursor` is an IPC round trip.
++    fn schedule_ime_caret_update(&self) {
++        let Some(app) = self.app.borrow().clone() else {
++            return;
++        };
++        if self.ime_caret_update_pending.replace(true) {
++            return;
++        }
++        let pending = self.ime_caret_update_pending.clone();
++        let input_handler = self.input_handler.clone();
++        let last_bounds = self.ime_caret_bounds.clone();
++        let window_id = self.window_id;
++        let window = self
++            .window_index
++            .upgrade()
++            .and_then(|index| index.borrow().get(&window_id).cloned());
++        self.foreground_executor
++            .spawn(async move {
++                pending.set(false);
++                if !app.is_text_input_ready_for(window_id) {
++                    return;
++                }
++                let bounds = {
++                    let Ok(mut guard) = input_handler.try_borrow_mut() else {
++                        return;
++                    };
++                    let candidate = guard
++                        .as_mut()
++                        .and_then(|handler| handler.ime_candidate_bounds());
++                    // Drop the cache when there is nothing to anchor to, so the
++                    // same rectangle is pushed again after a re-attachment.
++                    last_bounds.set(candidate);
++                    candidate
++                };
++                let Some(bounds) = bounds else {
++                    return;
++                };
++                if let Some(window) = window.and_then(|window| window.upgrade()) {
++                    window.borrow().update_ime_position(bounds);
++                }
++            })
++            .detach();
++    }
++
+     pub(crate) fn handle_input_event(&self, event: &InputEvent) {
+         if self.closed.get() || self.released.get() {
+             return;
+@@ -3390,12 +3487,17 @@ impl OhosWindow {
+             ImeEvent::TextInputEvent(data) => {
+                 handler.replace_text_in_range(None, &data.text);
+                 handler.unmark_text();
++                self.schedule_ime_caret_update();
+             }
+             ImeEvent::PreviewTextEvent { text, start, end } => {
+                 let range = (start >= 0 && end >= start).then_some(start as usize..end as usize);
+                 handler.replace_and_mark_text_in_range(range, &text, None);
++                self.schedule_ime_caret_update();
++            }
++            ImeEvent::FinishPreviewEvent => {
++                handler.unmark_text();
++                self.schedule_ime_caret_update();
+             }
+-            ImeEvent::FinishPreviewEvent => handler.unmark_text(),
+             ImeEvent::EnterEvent(_) => unreachable!("confirm key handled above"),
+             ImeEvent::MoveCursorEvent(_) => {
+                 unreachable!("cursor key handled above")
+@@ -3638,11 +3740,19 @@ impl OhosWindow {
+             } else if let Some(character) = character {
+                 // ArkUI sends this callback only after the IME declines the key.
+                 // Numeric-keypad/space input still needs a text insertion path.
+-                if let Some(handler) = self.input_handler.borrow_mut().as_mut() {
+-                    if handler.query_accepts_text_input() {
+-                        handler.unmark_text();
+-                        handler.replace_text_in_range(None, &character);
+-                        consumed = true;
++                //
++                // With the IME detached there is nothing to insert *for*: the
++                // keystroke already reached the application as `KeyDown`, and an
++                // application that inserts characters itself (a terminal) would
++                // add every printable key twice. Insertion from a keystroke is a
++                // compensation for a bound IME that owned the text path.
++                if super::ime_policy::ime_mode() == super::ime_policy::ImeMode::Attached {
++                    if let Some(handler) = self.input_handler.borrow_mut().as_mut() {
++                        if handler.query_accepts_text_input() {
++                            handler.unmark_text();
++                            handler.replace_text_in_range(None, &character);
++                            consumed = true;
++                        }
+                     }
+                 }
+                 self.schedule_ime_text_update();
+@@ -3935,7 +4045,15 @@ impl PlatformWindow for OhosWindowHandle {
+ 
+     fn set_input_handler(&mut self, input_handler: PlatformInputHandler) {
+         *self.input_handler.borrow_mut() = Some(input_handler);
+-        self.with_window(|window| window.schedule_ime_text_update());
++        self.with_window(|window| {
++            // A mode switch must be able to release the keyboard without waiting
++            // for the next focus change.
++            window.sync_ime_mode();
++            window.schedule_ime_text_update();
++            // Every paint re-registers the handler, so the caret is refreshed
++            // here; `schedule_ime_caret_update` collapses unchanged rectangles.
++            window.schedule_ime_caret_update();
++        });
+     }
+ 
+     fn take_input_handler(&mut self) -> Option<PlatformInputHandler> {
+-- 
+2.50.1 (Apple Git-155)
+

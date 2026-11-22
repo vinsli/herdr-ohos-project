@@ -1,0 +1,51 @@
+From bcba65fd7bfaa42a62dc5b4e605e1af4cb2aafbd Mon Sep 17 00:00:00 2001
+From: herdr <herdr@example.com>
+Date: Sun, 22 Nov 2026 12:30:18 +0800
+Subject: [PATCH 7/7] ohos: insert a typed character while the IME is detached,
+ not while it is attached
+
+A text field on a device received nothing: ArkUI hands the key's character
+to the app only after the input method declines it, and the insertion was
+gated on the IME being *attached*. With the app put its input method
+detached (what a terminal needs) every dialog, settings field and search box
+was untypable.
+
+Attached has the opposite need: the input method commits the printable keys
+itself, so inserting the key's character as well typed every one of them
+twice. Detached is the mode with no other text path, so insert there, and
+rely on the terminal-shaped consumers to consume the KeyDown first (they
+do, and a consumed key never reaches this branch).
+---
+ src/ohos/window.rs | 16 ++++++++++------
+ 1 file changed, 10 insertions(+), 6 deletions(-)
+
+diff --git a/src/ohos/window.rs b/src/ohos/window.rs
+index 453867d..3368606 100644
+--- a/src/ohos/window.rs
++++ b/src/ohos/window.rs
+@@ -3741,12 +3741,16 @@ impl OhosWindow {
+                 // ArkUI sends this callback only after the IME declines the key.
+                 // Numeric-keypad/space input still needs a text insertion path.
+                 //
+-                // With the IME detached there is nothing to insert *for*: the
+-                // keystroke already reached the application as `KeyDown`, and an
+-                // application that inserts characters itself (a terminal) would
+-                // add every printable key twice. Insertion from a keystroke is a
+-                // compensation for a bound IME that owned the text path.
+-                if super::ime_policy::ime_mode() == super::ime_policy::ImeMode::Attached {
++                // Detached: nothing else carries the text, so a focused input
++                // field would never see a typed character. Applications that
++                // insert characters themselves (a terminal) consume the
++                // `KeyDown` first, and a consumed key is not inserted here, so
++                // they get their one copy.
++                //
++                // Attached: the input method commits the printable keys itself
++                // (`replace_text_in_range`), so inserting the key's own
++                // character here would type every one of them twice.
++                if super::ime_policy::ime_mode() == super::ime_policy::ImeMode::Detached {
+                     if let Some(handler) = self.input_handler.borrow_mut().as_mut() {
+                         if handler.query_accepts_text_input() {
+                             handler.unmark_text();
+-- 
+2.50.1 (Apple Git-155)
+
