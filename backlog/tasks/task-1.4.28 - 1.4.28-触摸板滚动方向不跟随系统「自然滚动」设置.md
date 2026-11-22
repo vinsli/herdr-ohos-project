@@ -1,10 +1,10 @@
 ---
 id: TASK-1.4.28
 title: 1.4.28 触摸板滚动方向不跟随系统「自然滚动」设置
-status: In Progress
+status: Done
 assignee: []
 created_date: '2026-11-22T06:04:00Z'
-updated_date: '2026-11-22T14:28:00Z'
+updated_date: '2026-11-22T14:29:00Z'
 labels: []
 dependencies: []
 parent_task_id: TASK-1.4
