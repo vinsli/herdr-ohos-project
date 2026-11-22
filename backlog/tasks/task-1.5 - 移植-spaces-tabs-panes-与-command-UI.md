@@ -1,10 +1,10 @@
 ---
 id: TASK-1.5
 title: 移植 spaces/tabs/panes 与 command UI
-status: To Do
+status: In Progress
 assignee: []
 created_date: '2026-11-19T03:38:00Z'
-updated_date: '2026-11-21T16:33:00Z'
+updated_date: '2026-11-22T16:31:00Z'
 labels:
   - ohos
   - gpui

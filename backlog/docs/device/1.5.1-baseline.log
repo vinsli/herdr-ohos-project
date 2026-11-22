@@ -1,0 +1,243 @@
+11-18 21:41:52.857     0     0 I I00000/HiLog: ========Zeroth log of type: init
+11-18 21:41:52.784   633   633 I I02C01/hmos_cust_carrier_mount/CustCarrierMount: MountCarrierToShared start
+11-18 21:41:52.784   633   633 I I02C01/hmos_cust_carrier_mount/CustCarrierMount: success to mount carrier to shared
+11-18 21:41:52.784   633   633 I I02C01/hmos_cust_carrier_mount/CustCarrierMount: MountCarrierToShared start
+11-18 21:41:52.784   633   633 I I02C01/hmos_cust_carrier_mount/CustCarrierMount: success to mount ANCO_APP_DATA to shared
+11-18 21:41:54.972  1172  1172 E I04301/light_sensor/LIGHT_SENSOR: AlsGetDetailInfo: readBytes fail, readBytes 12
+11-18 21:41:54.972  1172  1172 E I04301/light_sensor/LIGHT_SENSOR: AlsGetDetailInfo: readBytes fail, readBytes 13
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/fc_params.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/gru_params.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_conv1.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile1.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile2_depthwise.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile3.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/fc_params_unlevel.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/gru_params_unlevel.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_conv1_unlevel.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile1_unlevel.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile2_depthwise_unlevel.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile3_unlevel.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/fc_params_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/gru_params_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_conv1_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile1_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile2_depthwise_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile3_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/fc_params_unlevel_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/gru_params_unlevel_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_conv1_unlevel_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile1_unlevel_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile2_depthwise_unlevel_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile3_unlevel_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: Failed to open /dev/lushan for finish, fd = -1  reason No such file or directory
+11-18 21:41:55.328  1415  1415 W I02C01/hmos_cust_carrier_mount/CustCarrierMount: not exsit CUST_GLOBAL_CARRIER_DIR or COTA_PARAM_CARRIER_DIR
+11-23 00:31:54.455  1686  1765 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-23 00:31:54.456  1686  1765 I C057A3/softbus_server/DiscBle: SharePolicyReport# policy report to share
+11-23 00:31:54.456  2259 23800 I C04614/CollaborationFwk/ShareService: [SoftbusAdapter.cpp:64] GetCustInfo# get custRequest:
+11-23 00:31:54.456  2259 23800 I C04614/CollaborationFwk/ShareService: [SoftbusAdapter.cpp:46] GetAbility# get ability:8
+11-23 00:31:54.456  2259 23800 I C04614/CollaborationFwk/ShareService: [SwingManager.cpp:621] IsSwingDevice# OnPolicyReport isSwing:0
+11-23 00:31:54.456  2259 23800 I C04614/CollaborationFwk/ShareService: [ParameterGenerator.cpp:397] IsSameAccountHashWithLocal# peer no account
+11-23 00:31:54.456  2259 23800 I C04614/CollaborationFwk/ShareService: [ParameterGenerator.cpp:442] GetRequestOrReplyUserProfile# custRequest: is old device with no user profile
+11-23 00:31:54.456  2259 23800 E C05701/CollaborationFwk/CommSvc: GetService# SoftBusServer GetService inner enter.
+11-23 00:31:54.456  1686  1765 I C057A3/softbus_server/DiscBle: ShareBleSetPublishPolicy# share process reject reply
+11-23 00:31:54.457  2259 23800 I C04610/CollaborationFwk/BeDiscoverSide.cpp: [comm]OnPolicyReportEvent: detectable: 3 policy reject, result: 0
+11-23 00:31:54.458 57237  5941 I C02D13/hdcd/HDC_LOG: [FinishShellProc:131] FinishShellProc finish pipeRead fd:49 pid:5940 count:1
+11-23 00:31:54.458 57237  5941 I C02D13/hdcd/HDC_LOG: [TaskFinish:55] HdcTaskBase::TaskFinish notify begin type:0 cid:2228250584 sid:249******121(L:10)
+11-23 00:31:54.458 57237  5941 I C02D13/hdcd/HDC_LOG: [TaskFinish:58] HdcTaskBase::TaskFinish notify end type:0 cid:2228250584 sid:249******121(L:10)
+11-23 00:31:54.459 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:2228250584 command:2
+11-23 00:31:54.459 57237 57241 W C02D13/hdcd/HDC_LOG: [BeginRemoveTask:163] BeginRemoveTask taskType:0 channelId:2228250584
+11-23 00:31:54.459 57237 57241 W C02D13/hdcd/HDC_LOG: [ClearOwnTasks:193] ClearOwnTasks OP_CLEAR finish, sessionId:249******121(L:10) channelIDInput:2228250584
+11-23 00:31:54.459 57237 57241 W C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:118] taskClassDeleteRetry start clear task, taskType:0 cid:2228250584 sid:249******121(L:10)
+11-23 00:31:54.459 57237 57241 I C02D13/hdcd/HDC_LOG: [DoRelease:111] DoRelease rc:-3 pid:5940
+11-23 00:31:54.459 57237 57241 I C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:129] TaskDelay task remove retry count 0/30, taskType:0 channelId:2228250584, sessionId:249******121(L:10)
+11-23 00:31:54.459 57237 57241 I C02D13/hdcd/HDC_LOG: [~HdcDaemonUnity:35] ~HdcDaemonUnity cid:2228250584 sid:249******121(L:10)
+11-23 00:31:54.459 57237 57241 I C02D13/hdcd/HDC_LOG: [~HdcTaskBase:40] ~HdcTaskBase type:0 cid:2228250584 sid:249******121(L:10)
+11-23 00:31:54.459 57237 57241 W C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:137] TaskDelay task remove finish, channelId:2228250584
+11-23 00:31:54.459 57237 57241 I C02D13/hdcd/HDC_LOG: [DispUvStreamInfo:1072] before uv handle close, the uv handle type is 13
+11-23 00:31:54.465 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:2228250584 command:2
+11-23 00:31:54.485 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:3917310742 command:1001
+11-23 00:31:54.485 57237 57241 I C02D13/hdcd/HDC_LOG: [DispatchTaskData:1676] New HTaskInfo cid:3917310742 sid:249******121(L:10) command:1001
+11-23 00:31:54.485 57237 57241 I C02D13/hdcd/HDC_LOG: [AdminTask:911] AdminTask add task type:0 cid:3917310742 sid:249******121(L:10) mapsize:2
+11-23 00:31:54.485 57237 57241 I C02D13/hdcd/HDC_LOG: [HdcTaskBase:34] HdcTaskBase type:0 cid:3917310742 sid:249******121(L:10)
+11-23 00:31:54.485 57237 57241 I C02D13/hdcd/HDC_LOG: [CommandDispatch:425] Unity CommandDispatch command:1001 cid:3917310742 sid:249******121(L:10)
+11-23 00:31:54.485 57237 57241 W C02D13/hdcd/HDC_LOG: [GetDevItem:35] GetDevItem false key:persist.hdc.root
+11-23 00:31:54.485 57237 57241 I C02D13/hdcd/HDC_LOG: [ThreadFork:188] Popen pipe fds[pipeRead]:49 fds[pipeWrite]:72, mode 0
+11-23 00:31:54.489 57237 57241 I C02D13/hdcd/HDC_LOG: [ExecuteCommand:246] ExecuteCommand cmd:sna******peg(L:45) fd:49 pid:5943
+11-23 00:31:54.489 57237 57241 I C02D13/hdcd/HDC_LOG: [CommandDispatch:497] Unity CommandDispatch command:1001 finish cid:3917310742 sid:249******121(L:10)
+11-23 00:31:54.496  2259 12097 I C04619/CollaborationFwk/Detect: CheckTimout# DetectTimer check, key: 24_****0_0, now: 355806277, recentActiveTime: 0, recentFarTime: 0, timeout: 0, farTimeout: 0
+11-23 00:31:54.503  5943  5943 W C02C02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [5943 2000 2000] failed
+11-23 00:31:54.503  5943  5943 W C02C02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [5943 2000 2000] failed
+11-23 00:31:54.503  5943  5943 W C02C02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+11-23 00:31:54.505  5943  5943 W C02C02/PARAM: Selinux check name const.logsystem.versiontype in u:object_r:versiontype_param:s0 [5943 2000 2000] failed
+11-23 00:31:54.505  5943  5943 W C02C02/PARAM: SystemReadParam failed!name is:const.logsystem.versiontype,err:1002
+11-23 00:31:54.506  5943  5943 W C02C02/PARAM: Selinux check name hilog.debug.on in u:object_r:hilog_private_param:s0 [5943 2000 2000] failed
+11-23 00:31:54.506  5943  5943 E C02C02/PARAM: Forbid to read parameter hilog.debug.on
+11-23 00:31:54.506  5943  5943 E C02C02/PARAM: Forbid to access parameter hilog.debug.on
+11-23 00:31:54.506  5943  5943 W C02C02/PARAM: Selinux check name persist.sys.hilog.debug.on in u:object_r:hilog_private_param:s0 [5943 2000 2000] failed
+11-23 00:31:54.506  5943  5943 E C02C02/PARAM: Forbid to read parameter persist.sys.hilog.debug.on
+11-23 00:31:54.506  5943  5943 E C02C02/PARAM: Forbid to access parameter persist.sys.hilog.debug.on
+11-23 00:31:54.758  5943  5943 W C01650/snapshot_display/RdbManager: RdbManager:no instance, using default RdbManager
+11-23 00:31:54.759  5460  5676 I A00000/com.herdr.app/RustStdoutStderr: [2m2026-11-22T16:31:54.759019Z[0m [32m INFO[0m [2mherdr_app::hc[0m[2m:[0m embedded core listening at /data/storage/el2/base/haps/entry/files/state/herdr-core/default/run/default.sock
+11-23 00:31:54.762  5460  5676 I A00000/com.herdr.app/RustStdoutStderr: [2m2026-11-22T16:31:54.761579Z[0m [32m INFO[0m [2mherdr_app::hc[0m[2m:[0m embedded core said hello (framed)
+11-23 00:31:54.781  5943  5948 W C057C1/snapshot_display/IPCWorkThread: ThreadHandler: proto:0 policy:1 name:OS_IPC_0_5948 invoker:2493543040
+11-23 00:31:54.784  5943  5943 E C057C2/snapshot_display/IPCObjectProxy: PrintErrorDetailedInfo: failed, handle:1 error:29201 desc:(subErr:4 SubErrDesc:outer:operation not permitted) *.IScreenSessionManager proxy:136767104 time:355806564978594
+11-23 00:31:54.784  5943  5943 W C04201/snapshot_display/DMS: RegisterClientDeathListener: sendRequest failed
+11-23 00:31:54.784  5943  5949 W C057C1/snapshot_display/IPCWorkThread: ThreadHandler: proto:0 policy:0 name:OS_IPC_1_5949 invoker:2480390784
+11-23 00:31:54.784  1934  7846 I C04201/foundation/DMS: screen_session.cpp: pid:0, bundle:, api:0
+11-23 00:31:54.787  1934  7846 W C04201/foundation/DMS:  GetScreenSnapshot: dma=0, displayId:0
+11-23 00:31:54.787  1845  1845 I C01406/render_service/OHOS::GE: CreatePixelMapByDisplayNode NodeId[8306466750466], size[2472, 3296], scale[1.000000, 1.000000], rect[0.000000, 0.000000, 0.000000, 0.000000], dma[0], rot[3], corr[0], blackList[0], isHDR[0] contentRect[0, 0, 0, 0]
+11-23 00:31:54.791  5460  5460 E C01C10/com.herdr.app/ImsaKit: line: 83, function: ErrorCodeConvert,ErrorCode: 0
+11-23 00:31:54.800  1845  2814 I C01406/render_service/RsSubThreadCache: [comm]DealWithUIFirstCache name:statusBar2 surfaceCount:0 nodeCount:20 alpha:1.000000vsyncId:1264216
+11-23 00:31:54.806  5460  5460 E C01C10/com.herdr.app/ImsaKit: line: 83, function: ErrorCodeConvert,ErrorCode: 0
+11-23 00:31:54.816   666 65327 I C01800/samgr/SAMGR: NF SA:8600,1845_1852
+11-23 00:31:54.816  1845 62400 E C02D66/render_service/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-23 00:31:54.820  1845  2814 I C01406/render_service/skia: RSSurfaceRenderNodeDrawable::OnDraw name:VideoDecoderXComponentSurface, the number of total processedNodes: 12
+11-23 00:31:54.824   666 65327 I C01800/samgr/SAMGR: NF SA:8600,1845_1853
+11-23 00:31:54.824  1845  5780 E C02D66/render_service/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-23 00:31:54.827  1102  4477 E C01723/resource_schedule_service/APP_NAP: [a92abf18fac9835 0 0]appId:com.herdr.app_BPIlgqX/wCiTnBoOliLSdw/Je7BnL6+eqH+1J4/IP2507ESEM7Eu4uxRIWhEazFVALoxjjGRQLZWWL0fY8Mqjbk= is not in system exemption list
+11-23 00:31:54.828  1102  4477 E C01723/resource_schedule_service/APP_NAP: [a92abf18fac9835 0 0]IsExemptedApp appId is not exempted list
+11-23 00:31:54.828  1102  4477 E C01702/resource_schedule_service/AppNapDecisionImpl: [a92abf18fac9835 0 0]CheckEventState return in check event state
+11-23 00:31:54.828  1102  4477 E C01702/resource_schedule_service/AppNapDecisionImpl: [a92abf18fac9835 0 0]DecisionAppNapState return in check event state
+11-23 00:31:54.831   666 65327 I C01800/samgr/SAMGR: NF SA:8600,1845_1854
+11-23 00:31:54.831  1845 62411 E C02D66/render_service/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-23 00:31:54.839   666 65327 I C01800/samgr/SAMGR: NF SA:8600,1845_1855
+11-23 00:31:54.840  1845  5782 E C02D66/render_service/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-23 00:31:54.851  7694  7694 I A04510/com.huawei.hmos.browser/chromium: [../../ohos_nweb/src/cef_delegate/nweb_scheme_handler_factory.cc:122] scheme_handler not set handler for service worker.
+11-23 00:31:54.851  7694  8332 I A04510/com.huawei.hmos.browser/chromium: [../../ohos_nweb/src/cef_delegate/nweb_scheme_handler_factory.cc:122] scheme_handler not set handler for service worker.
+11-23 00:31:54.852  7694  7694 I A04510/com.huawei.hmos.browser/chromium: [../../ohos_nweb/src/cef_delegate/nweb_scheme_handler_factory.cc:122] scheme_handler not set handler for service worker.
+11-23 00:31:54.852  7694  8332 I A04510/com.huawei.hmos.browser/chromium: [../../ohos_nweb/src/cef_delegate/nweb_scheme_handler_factory.cc:122] scheme_handler not set handler for service worker.
+11-23 00:31:54.855  7694  7694 I A04510/com.huawei.hmos.browser/chromium: [../../ohos_nweb/src/cef_delegate/nweb_scheme_handler_factory.cc:122] scheme_handler not set handler for service worker.
+11-23 00:31:54.855  7694  8332 I A04510/com.huawei.hmos.browser/cef: [../../cef/libcef/browser/net_service/proxy_url_loader_factory.cc:1603] InterceptedRequest id 443520, OnDestroy for error_code: -102
+11-23 00:31:54.856  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-arkweb_mainprocess: [../../net/url_request/url_request_http_job.cc:1326] DOH-Fallback request is not mainframe
+11-23 00:31:54.856  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logFeedback ok
+11-23 00:31:54.856  7694  8332 I A04510/com.huawei.hmos.browser/chromium: [../../ohos_nweb/src/cef_delegate/nweb_scheme_handler_factory.cc:122] scheme_handler not set handler for service worker.
+11-23 00:31:54.856  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-arkweb_mainprocess: [../../arkweb/chromium_ext/services/network/network_service_network_delegate_ext.cc:95] [WebNavigation] FinalUrlRequestOccursError netCode:ERR_CONNECTION_REFUSED(-102) resourceType:13 useHttpDNS:0 useQuic:0 proxyServersNum:0 NQE:13ms,26ms,66804kbps,4G duration:3ms url:h**p://127***
+11-23 00:31:54.856  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logFeedback ok
+11-23 00:31:54.856  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-UrlCacheImpl: addUrl success
+11-23 00:31:54.856  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logUrl ok
+11-23 00:31:54.857  7694  7694 I A04510/com.huawei.hmos.browser/chromium: [../../ohos_nweb/src/cef_delegate/nweb_scheme_handler_factory.cc:122] scheme_handler not set handler for service worker.
+11-23 00:31:54.858  7694  8332 I A04510/com.huawei.hmos.browser/chromium: [../../ohos_nweb/src/cef_delegate/nweb_scheme_handler_factory.cc:122] scheme_handler not set handler for service worker.
+11-23 00:31:54.858  7694  8332 I A04510/com.huawei.hmos.browser/cef: [../../cef/libcef/browser/net_service/proxy_url_loader_factory.cc:1603] InterceptedRequest id 443522, OnDestroy for error_code: -102
+11-23 00:31:54.858  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-arkweb_mainprocess: [../../net/url_request/url_request_http_job.cc:1326] DOH-Fallback request is not mainframe
+11-23 00:31:54.858  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logFeedback ok
+11-23 00:31:54.859  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-arkweb_mainprocess: [../../arkweb/chromium_ext/services/network/network_service_network_delegate_ext.cc:95] [WebNavigation] FinalUrlRequestOccursError netCode:ERR_CONNECTION_REFUSED(-102) resourceType:13 useHttpDNS:0 useQuic:0 proxyServersNum:0 NQE:13ms,26ms,66804kbps,4G duration:5ms url:h**p://127***
+11-23 00:31:54.859  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logFeedback ok
+11-23 00:31:54.859  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-UrlCacheImpl: addUrl success
+11-23 00:31:54.859  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logUrl ok
+11-23 00:31:54.859  7694  7694 I A04510/com.huawei.hmos.browser/chromium: [../../ohos_nweb/src/cef_delegate/nweb_scheme_handler_factory.cc:122] scheme_handler not set handler for service worker.
+11-23 00:31:54.860  7694  8332 I A04510/com.huawei.hmos.browser/chromium: [../../ohos_nweb/src/cef_delegate/nweb_scheme_handler_factory.cc:122] scheme_handler not set handler for service worker.
+11-23 00:31:54.864  7694  8332 I A04510/com.huawei.hmos.browser/cef: [../../cef/libcef/browser/net_service/proxy_url_loader_factory.cc:1603] InterceptedRequest id 443524, OnDestroy for error_code: -102
+11-23 00:31:54.864  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-arkweb_mainprocess: [../../net/url_request/url_request_http_job.cc:1326] DOH-Fallback request is not mainframe
+11-23 00:31:54.864  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logFeedback ok
+11-23 00:31:54.865  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-arkweb_mainprocess: [../../arkweb/chromium_ext/services/network/network_service_network_delegate_ext.cc:95] [WebNavigation] FinalUrlRequestOccursError netCode:ERR_CONNECTION_REFUSED(-102) resourceType:13 useHttpDNS:0 useQuic:0 proxyServersNum:0 NQE:13ms,26ms,66804kbps,4G duration:6ms url:h**p://127***
+11-23 00:31:54.865  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logFeedback ok
+11-23 00:31:54.865  7694  8332 I A04510/com.huawei.hmos.browser/cef: [../../cef/libcef/browser/net_service/proxy_url_loader_factory.cc:1603] InterceptedRequest id 443526, OnDestroy for error_code: -102
+11-23 00:31:54.865  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-UrlCacheImpl: addUrl success
+11-23 00:31:54.865  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logUrl ok
+11-23 00:31:54.865  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-arkweb_mainprocess: [../../net/url_request/url_request_http_job.cc:1326] DOH-Fallback request is not mainframe
+11-23 00:31:54.865  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logFeedback ok
+11-23 00:31:54.865  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-arkweb_mainprocess: [../../arkweb/chromium_ext/services/network/network_service_network_delegate_ext.cc:95] [WebNavigation] FinalUrlRequestOccursError netCode:ERR_CONNECTION_REFUSED(-102) resourceType:13 useHttpDNS:0 useQuic:0 proxyServersNum:0 NQE:13ms,26ms,66804kbps,4G duration:6ms url:h**p://127***
+11-23 00:31:54.865  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logFeedback ok
+11-23 00:31:54.866  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-UrlCacheImpl: addUrl success
+11-23 00:31:54.866  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logUrl ok
+11-23 00:31:54.870  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-arkweb_mainprocess: [../../net/url_request/url_request_http_job.cc:1326] DOH-Fallback request is not mainframe
+11-23 00:31:54.870  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logFeedback ok
+11-23 00:31:54.870  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-arkweb_mainprocess: [../../arkweb/chromium_ext/services/network/network_service_network_delegate_ext.cc:95] [WebNavigation] FinalUrlRequestOccursError netCode:ERR_CONNECTION_REFUSED(-102) resourceType:13 useHttpDNS:0 useQuic:0 proxyServersNum:0 NQE:13ms,26ms,66804kbps,4G duration:6ms url:h**p://127***
+11-23 00:31:54.870  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logFeedback ok
+11-23 00:31:54.870  7694  7694 I A06666/com.huawei.hmos.browser/HWBR-0-UrlCacheImpl: addUrl success
+11-23 00:31:54.870  7694  7694 I A00000/com.huawei.hmos.browser/browser_service: call logUrl ok
+11-23 00:31:54.870  7694  8332 I A04510/com.huawei.hmos.browser/cef: [../../cef/libcef/browser/net_service/proxy_url_loader_factory.cc:1603] InterceptedRequest id 443528, OnDestroy for error_code: -102
+11-23 00:31:54.874  1102  5169 I C02948/resource_schedule_service/ThermalAware: [a92ab018fad589c 0 0][settings_data_listener.cpp] settings.thermal.thermal_log_state, value 17#8#262144#0#0#0
+11-23 00:31:54.877  1970  8233 I C01651/distributeddata/DataShareServiceStub: [a92ab018fad589c 0 0]OnRemoteRequest: code:21, callingPid:1102
+11-23 00:31:54.878  1102  5389 I C01702/resource_schedule_service/CGS: [a92ab018fad589c 0 0]CgroupSuppressionDecider isSuppressionState_:0, cpuLoadPercent:6, thermalLevel:0, isBootCompleted:0, isContinuousStartUp:0,
+11-23 00:31:54.898  1970  8233 I C01651/distributeddata/DataShareServiceStub: [a92ab018fad589c 0 0]OnUpdateEx: Update uri:******_log_state, e:0, s:1
+11-23 00:31:54.898  1934  3384 I C01312/foundation/DbObsMgr: [a92ab018fad589c 0 0][dataobs_mgr_inner.cpp155]notify uri:datash***state obsList:p:669Id:466,
+11-23 00:31:54.898  1102  5169 I C02948/resource_schedule_service/ThermalAware: [a92ab018fad589c 0 0][thermal_aware_event_handler.cpp] continuous startup change to: 0
+11-23 00:31:54.907   669 27911 E C01651/hiview/datashare_result_set: [a92ab018fad589c 0 0]GoToRow: pos oor 359, 359
+11-23 00:31:54.963  7712  7712 I A0FF01/om.huawei.hmos.virtualkeyboard/[VirtualKeyboard]: KeyboardPage: newCaptureStatus is true
+11-23 00:31:54.989  1939  4320 I C05101/file_guard/FileGuard: [HandleDriverEvents:444]handler driver msg, type=0, cmd=122
+11-23 00:31:54.989  1939  4320 I C05101/file_guard/FileGuard: [GetProcUidByPid:39]check uid:-1
+11-23 00:31:54.989  1939  4320 I C05101/file_guard/FileGuard: [HandleDriverEventsThread:527]HandleDriverEvents success, msg tp 1795365114458
+11-23 00:31:55.004  1519  1552 W C01C42/time_service/SA: tg:1096 81694 0
+11-23 00:31:55.005  1519  1552 W C01C42/time_service/SA: we:81694 355811785
+11-23 00:31:55.005  1519  1552 W C01C42/time_service/SA: t3 1184
+11-23 00:31:55.050   669  4693 W C02D15/hiview/XPower: [task_174]#record top temp [chargeCurrent] failed, chargeCurrent is [-1]
+11-23 00:31:55.050   669  4693 W C02D15/hiview/XPower: [task_174]#record top temp [modemSignalLevel] failed, modemSignalLevel is [-1]
+11-23 00:31:55.050   669  4693 E C02D15/hiview/XPower: [task_174]#ThermalHandler-agent [QuerySceneRequiredInfo] Failed
+11-23 00:31:55.117 57237  5944 I C02D13/hdcd/HDC_LOG: [FinishShellProc:131] FinishShellProc finish pipeRead fd:49 pid:5943 count:1
+11-23 00:31:55.117 57237  5944 I C02D13/hdcd/HDC_LOG: [TaskFinish:55] HdcTaskBase::TaskFinish notify begin type:0 cid:3917310742 sid:249******121(L:10)
+11-23 00:31:55.118 57237  5944 I C02D13/hdcd/HDC_LOG: [TaskFinish:58] HdcTaskBase::TaskFinish notify end type:0 cid:3917310742 sid:249******121(L:10)
+11-23 00:31:55.119 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:3917310742 command:2
+11-23 00:31:55.119 57237 57241 W C02D13/hdcd/HDC_LOG: [BeginRemoveTask:163] BeginRemoveTask taskType:0 channelId:3917310742
+11-23 00:31:55.119 57237 57241 W C02D13/hdcd/HDC_LOG: [ClearOwnTasks:193] ClearOwnTasks OP_CLEAR finish, sessionId:249******121(L:10) channelIDInput:3917310742
+11-23 00:31:55.119 57237 57241 W C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:118] taskClassDeleteRetry start clear task, taskType:0 cid:3917310742 sid:249******121(L:10)
+11-23 00:31:55.120 57237 57241 I C02D13/hdcd/HDC_LOG: [DoRelease:111] DoRelease rc:0 pid:5943
+11-23 00:31:55.120 57237 57241 I C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:129] TaskDelay task remove retry count 0/30, taskType:0 channelId:3917310742, sessionId:249******121(L:10)
+11-23 00:31:55.120 57237 57241 I C02D13/hdcd/HDC_LOG: [~HdcDaemonUnity:35] ~HdcDaemonUnity cid:3917310742 sid:249******121(L:10)
+11-23 00:31:55.120 57237 57241 I C02D13/hdcd/HDC_LOG: [~HdcTaskBase:40] ~HdcTaskBase type:0 cid:3917310742 sid:249******121(L:10)
+11-23 00:31:55.120 57237 57241 W C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:137] TaskDelay task remove finish, channelId:3917310742
+11-23 00:31:55.120 57237 57241 I C02D13/hdcd/HDC_LOG: [DispUvStreamInfo:1072] before uv handle close, the uv handle type is 13
+11-23 00:31:55.125 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:3917310742 command:2
+11-23 00:31:55.150 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:3401083462 command:3000
+11-23 00:31:55.150 57237 57241 I C02D13/hdcd/HDC_LOG: [DispatchTaskData:1676] New HTaskInfo cid:3401083462 sid:249******121(L:10) command:3000
+11-23 00:31:55.150 57237 57241 I C02D13/hdcd/HDC_LOG: [AdminTask:911] AdminTask add task type:0 cid:3401083462 sid:249******121(L:10) mapsize:2
+11-23 00:31:55.151 57237 57241 I C02D13/hdcd/HDC_LOG: [HdcTaskBase:34] HdcTaskBase type:2 cid:3401083462 sid:249******121(L:10)
+11-23 00:31:55.151 57237 57241 I C02D13/hdcd/HDC_LOG: [BeginTransfer:76] BeginTransfer cid:3401083462 sid:249******121(L:10) uv_fs_open local:/da******peg(L:25) remote:/tm******peg(L:21)
+11-23 00:31:55.153 57237 57241 I C02D13/hdcd/HDC_LOG: [OnFileOpen:517] Filemod openfile:/tm******peg(L:21) channelId:3401083462 result:49
+11-23 00:31:55.153 57237 57241 I C02D13/hdcd/HDC_LOG: [OnFileOpen:548] uv_fs_fstat result:49 fileSize:449008
+11-23 00:31:55.155 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:3401083462 command:3002
+11-23 00:31:55.155 57237 57241 I C02D13/hdcd/HDC_LOG: [CheckFeatures:1062] isStableBuf:0, hugeBuf:1
+11-23 00:31:55.167 57237 57241 I C02D13/hdcd/HDC_LOG: [ProcressFileIOFinish:278] channelId:3401083462 result:49, closeReqSubmitted:0, context->isFdOpen 1
+11-23 00:31:55.167 57237 57241 I C02D13/hdcd/HDC_LOG: [CloseCtxFd:158] CloseCtxFd, localPath:/da******peg(L:25) result:49, closeReqSubmitted:0
+11-23 00:31:55.167 57237 57241 I C02D13/hdcd/HDC_LOG: [ProcressFileIOFinish:282] OnFileIO fs_close, channelId:3401083462
+11-23 00:31:55.167 57237 57241 I C02D13/hdcd/HDC_LOG: [OnFileClose:175] OnFileClose channelId:3401083462 closeNotify:0
+11-23 00:31:55.178 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:3401083462 command:3004
+11-23 00:31:55.178 57237 57241 I C02D13/hdcd/HDC_LOG: [CommandDispatch:650] Dir = 0 taskQueue size = 0
+11-23 00:31:55.179 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:3401083462 command:2
+11-23 00:31:55.179 57237 57241 W C02D13/hdcd/HDC_LOG: [BeginRemoveTask:163] BeginRemoveTask taskType:2 channelId:3401083462
+11-23 00:31:55.179 57237 57241 W C02D13/hdcd/HDC_LOG: [ClearOwnTasks:193] ClearOwnTasks OP_CLEAR finish, sessionId:249******121(L:10) channelIDInput:3401083462
+11-23 00:31:55.180 57237 57241 W C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:118] taskClassDeleteRetry start clear task, taskType:2 cid:3401083462 sid:249******121(L:10)
+11-23 00:31:55.180 57237 57241 I C02D13/hdcd/HDC_LOG: [StopTask:38] StopTask channelId:3401083462
+11-23 00:31:55.180 57237 57241 I C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:129] TaskDelay task remove retry count 0/30, taskType:2 channelId:3401083462, sessionId:249******121(L:10)
+11-23 00:31:55.180 57237 57241 I C02D13/hdcd/HDC_LOG: [~HdcFile:33] ~HdcFile channelId:3401083462
+11-23 00:31:55.180 57237 57241 I C02D13/hdcd/HDC_LOG: [~HdcTransferBase:55] ~HdcTransferBase channelId:3401083462 lastErrno:0 ioFinish:1
+11-23 00:31:55.180 57237 57241 I C02D13/hdcd/HDC_LOG: [~HdcTaskBase:40] ~HdcTaskBase type:2 cid:3401083462 sid:249******121(L:10)
+11-23 00:31:55.180 57237 57241 W C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:137] TaskDelay task remove finish, channelId:3401083462
+11-23 00:31:55.180 57237 57241 I C02D13/hdcd/HDC_LOG: [DispUvStreamInfo:1072] before uv handle close, the uv handle type is 13
+11-23 00:31:55.181 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:3401083462 command:2
+11-23 00:31:55.208 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:1645702386 command:1001
+11-23 00:31:55.208 57237 57241 I C02D13/hdcd/HDC_LOG: [DispatchTaskData:1676] New HTaskInfo cid:1645702386 sid:249******121(L:10) command:1001
+11-23 00:31:55.208 57237 57241 I C02D13/hdcd/HDC_LOG: [AdminTask:911] AdminTask add task type:0 cid:1645702386 sid:249******121(L:10) mapsize:2
+11-23 00:31:55.208 57237 57241 I C02D13/hdcd/HDC_LOG: [HdcTaskBase:34] HdcTaskBase type:0 cid:1645702386 sid:249******121(L:10)
+11-23 00:31:55.208 57237 57241 I C02D13/hdcd/HDC_LOG: [CommandDispatch:425] Unity CommandDispatch command:1001 cid:1645702386 sid:249******121(L:10)
+11-23 00:31:55.208 57237 57241 W C02D13/hdcd/HDC_LOG: [GetDevItem:35] GetDevItem false key:persist.hdc.root
+11-23 00:31:55.208 57237 57241 I C02D13/hdcd/HDC_LOG: [ThreadFork:188] Popen pipe fds[pipeRead]:49 fds[pipeWrite]:72, mode 0
+11-23 00:31:55.213 57237 57241 I C02D13/hdcd/HDC_LOG: [ExecuteCommand:246] ExecuteCommand cmd:hil****** -x(L:8) fd:49 pid:5951
+11-23 00:31:55.213 57237 57241 I C02D13/hdcd/HDC_LOG: [CommandDispatch:497] Unity CommandDispatch command:1001 finish cid:1645702386 sid:249******121(L:10)
+11-23 00:31:55.233  5951  5951 W C02C02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [5951 2000 2000] failed
+11-23 00:31:55.233  5951  5951 W C02C02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [5951 2000 2000] failed
+11-23 00:31:55.233  5951  5951 W C02C02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+11-23 00:31:55.237  5951  5951 W C02C02/PARAM: Selinux check name const.logsystem.versiontype in u:object_r:versiontype_param:s0 [5951 2000 2000] failed
+11-23 00:31:55.237  5951  5951 W C02C02/PARAM: SystemReadParam failed!name is:const.logsystem.versiontype,err:1002
+11-23 00:31:55.238  5951  5951 W C02C02/PARAM: Selinux check name hilog.debug.on in u:object_r:hilog_private_param:s0 [5951 2000 2000] failed
+11-23 00:31:55.238  5951  5951 E C02C02/PARAM: Forbid to read parameter hilog.debug.on
+11-23 00:31:55.238  5951  5951 E C02C02/PARAM: Forbid to access parameter hilog.debug.on
+11-23 00:31:55.238  5951  5951 W C02C02/PARAM: Selinux check name persist.sys.hilog.debug.on in u:object_r:hilog_private_param:s0 [5951 2000 2000] failed
+11-23 00:31:55.238  5951  5951 E C02C02/PARAM: Forbid to read parameter persist.sys.hilog.debug.on
+11-23 00:31:55.238  5951  5951 E C02C02/PARAM: Forbid to access parameter persist.sys.hilog.debug.on
+11-23 00:31:55.249  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: DumpData# DNS:0,0,0 WifiId:0,2,2,445,0,24019,24019,2,0,0,0,-35,-79,44,87,1, Flag2:[1,0,1,1],[126,0,3322,125],[-35,-35,-35,-35,-35,-35,-35,-35,-35,-35],0,11,2,5,4, UID:1051 ChId:2 Tcp:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0 UID:0 ChId:2 Tcp:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0 UID:20020207 ChId:2 Tcp:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0 Mov:0
+11-23 00:31:55.249  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: AdaBoostPredict# Ada,index:2,NisPsSlow:0,NProba:315,rssi:-40,noise:-79,chload:87,uldelay:1,rtt:0
+11-23 00:31:55.249  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: AdaBoostPredict# Ada_app,index:2,NisPsSlow:0,NProba:315,rssi:-40,noise:-79,chload:87,uldelay:1,rtt:0
+11-23 00:31:55.249  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: networkQoeChanged:20020207,0,4,0,0,315,0,0,1,2,2,2,4,0,0,315,0,-35,4,0,0,2401900,2401900,11,10,0,3,0,[2,-79,87,1]
+11-23 00:31:55.250  1219  2484 I C015B5/netmanager/NetMgrEnhanced: network type 3g 2g unknown: true slotId: 0
+11-23 00:31:55.256  5951  5951 W C02C02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [5951 2000 2000] failed
+11-23 00:31:55.256  5951  5951 W C02C02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [5951 2000 2000] failed
+11-23 00:31:55.256  5951  5951 W C02C02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+11-23 00:31:55.260  5951  5951 W C02C02/PARAM: Selinux check name const.logsystem.versiontype in u:object_r:versiontype_param:s0 [5951 2000 2000] failed
+11-23 00:31:55.260  5951  5951 W C02C02/PARAM: SystemReadParam failed!name is:const.logsystem.versiontype,err:1002
+11-23 00:31:55.261  5951  5951 W C02C02/PARAM: Selinux check name hilog.debug.on in u:object_r:hilog_private_param:s0 [5951 2000 2000] failed
+11-23 00:31:55.261  5951  5951 E C02C02/PARAM: Forbid to read parameter hilog.debug.on
+11-23 00:31:55.261  5951  5951 E C02C02/PARAM: Forbid to access parameter hilog.debug.on
+11-23 00:31:55.261  5951  5951 W C02C02/PARAM: Selinux check name persist.sys.hilog.debug.on in u:object_r:hilog_private_param:s0 [5951 2000 2000] failed
+11-23 00:31:55.261  5951  5951 E C02C02/PARAM: Forbid to read parameter persist.sys.hilog.debug.on
+11-23 00:31:55.261  5951  5951 E C02C02/PARAM: Forbid to access parameter persist.sys.hilog.debug.on
