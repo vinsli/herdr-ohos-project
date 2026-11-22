@@ -61,3 +61,5 @@
 2. 任何「已接受不修」的项都要写明**为什么不可修**（平台缺字体 / 合成器上限 / 驱动缺陷）与**复现命令**，否则下一轮会重新怀疑一遍。
 3. 结论要带设备型号、`git rev-parse --short HEAD`、复跑命令；截图放 `backlog/docs/device/*.png|jpeg`。
 4. 过期结论不要删，用「~~删除线~~ + 更正」保留痕迹（例如 `spike-report.md` 里 `astral` 的误读、`c1` 的 std 误判）。
+| [`upstream/osc8-in-vt-formatter.md`](upstream/osc8-in-vt-formatter.md) | 上游建议：VT formatter 发 OSC 8（恢复 scrollback 丢链接的根因） |
+| [`upstream/holder-exit-on-ohos.md`](upstream/holder-exit-on-ohos.md) | 上游建议：OHOS 上 holder 不要 process::exit（server.stop 崩溃根因） |
