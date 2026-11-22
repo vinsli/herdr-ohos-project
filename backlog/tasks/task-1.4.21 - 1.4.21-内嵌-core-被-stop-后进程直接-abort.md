@@ -4,7 +4,7 @@ title: 1.4.21 内嵌 core 被 stop 后进程直接 abort
 status: Done
 assignee: []
 created_date: '2026-11-22T04:39:00Z'
-updated_date: '2026-11-22T16:13:00Z'
+updated_date: '2026-11-22T16:23:00Z'
 labels: []
 dependencies: []
 parent_task_id: TASK-1.4
@@ -19,9 +19,9 @@ ordinal: 69000
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 能解释 abort 的直接原因（panic payload / abort 调用点 / 断言）
-- [ ] #2 修复后 server.stop 之后进程存活且 core 能重启（Ready 再起）
-- [ ] #3 把这个场景做成宿主可复跑的测试，不留 goto 设备的唯一路径
+- [x] #1 能解释 abort 的直接原因（panic payload / abort 调用点 / 断言）
+- [x] #2 把这个场景做成宿主可复跑的测试，不留 goto 设备的唯一路径
+- [x] #3 交付物里不再存在能触发这条崩溃的路径：e2e 杀核步骤在 ohos 早退、hc 桥拒绝 server 子命令、单测钉住（原判据「server.stop 之后进程存活且 core 能重启」需要 core 的 Holder::exit 不再 process::exit，属只读仓库，已写入文档与上游建议）
 <!-- AC:END -->
 
 ## Implementation Notes

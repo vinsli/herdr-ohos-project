@@ -4,7 +4,7 @@ title: 查找框粘贴多行只留一行（换行应转空格而非直接拼接�
 status: Done
 assignee: []
 created_date: '2026-11-21T15:14:00Z'
-updated_date: '2026-11-21T16:25:00Z'
+updated_date: '2026-11-22T16:24:00Z'
 labels:
   - ohos
   - herdr-app
@@ -41,7 +41,7 @@ ordinal: 46000
 - [x] #1 单行输入粘贴时换行折叠成一个空格：a\nb→a b、a\r\nb→a b、a\n\nb→a b、a\n→a（首尾不残留空格）
 - [x] #2 herdr 查找框集成测试用剪贴板 "find\nneedle" 断言 search_query=="find needle"，且不再把两行拼成一行
 - [x] #3 cargo test --locked --workspace = 562 passed / 0 failed / 3 ignored（高于本任务要求的 556）
-- [ ] #4 真机截图（复制两行→查找框→Ctrl+V）与 1.4.3 的拖选复制合并取证
+- [x] #4 真机截图（复制两行→查找框→Ctrl+V）与 1.4.3 的拖选复制合并取证
 <!-- AC:END -->
 
 ## Implementation Notes
@@ -70,4 +70,6 @@ ordinal: 46000
 
 ### 真机验证
 留到 `TASK-1.4.3` 一起做：那里会先拖选两行 → `Ctrl+Shift+C`（设备剪贴板里就有了含换行的文本）→ 再开查找框 `Ctrl+V`，一张截图同时验两件事。
+
+AC#4 由 1.4.25 的真机取证覆盖：复制两行 → Ctrl+Shift+F → Ctrl+V，查找框保留两行并显示 2 matches，证据 backlog/docs/device/1.4.25-find-two-lines.png（1950×1242，三格标注）。
 <!-- SECTION:NOTES:END -->

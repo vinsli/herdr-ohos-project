@@ -1,7 +1,7 @@
 ---
 id: TASK-1.4.17
 title: 恢复的 scrollback 丢失 OSC 8 链接元数据（重启前的链接行不出下划线、点击无效）
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-21T17:25:00Z'
 updated_date: '2026-11-22T16:23:00Z'
