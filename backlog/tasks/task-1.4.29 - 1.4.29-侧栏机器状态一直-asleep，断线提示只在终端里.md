@@ -1,9 +1,10 @@
 ---
 id: TASK-1.4.29
 title: 1.4.29 侧栏机器状态一直 asleep，断线提示只在终端里
-status: To Do
+status: In Progress
 assignee: []
 created_date: '2026-11-22T06:04:00Z'
+updated_date: '2026-11-22T11:35:00Z'
 labels: []
 dependencies: []
 parent_task_id: TASK-1.4
@@ -21,3 +22,9 @@ ordinal: 77000
 - [ ] #1 拔网/停 core 后侧栏在数秒内反映断线，重连后回到 connected
 - [ ] #2 有 space 正在运行且终端连着时，该机器不显示 asleep
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+2026-11-22 19:3x 设备实测（build 3719d43）：侧栏 mac 行已显示绿色连接点（此前恒 asleep），根因就是 1.4.22 修掉的那条链路 —— 状态来自 hc(['machine','ls','--json']) 的 machine.state，而设备上起不了 hc 进程。证据 backlog/docs/device/1.4.22-sidebar-state.png。仍待查：断线时状态是否同步变成 reconnecting/unreachable（需在连接中断时截图对比），所以本任务先不结案。
+<!-- SECTION:NOTES:END -->

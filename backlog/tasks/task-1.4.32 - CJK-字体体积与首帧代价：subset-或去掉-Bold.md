@@ -1,9 +1,10 @@
 ---
 id: TASK-1.4.32
 title: CJK 字体体积与首帧代价：subset 或去掉 Bold
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-22T06:44:00Z'
+updated_date: '2026-11-22T13:29:00Z'
 labels: []
 dependencies: []
 parent_task_id: TASK-1.4
@@ -18,8 +19,14 @@ TASK-1.4.24 的代价：HAP +33,705,861 B（73,792,809 → 107,498,670，+45.7%�
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 HAP 体积降到 ≤ 85MB 或给出不做的量化理由
-- [ ] #2 cjkface 证据仍为单一 family/face_index
-- [ ] #3 冷启动首帧回到 ≤1100ms 或给出实测对比
-- [ ] #4 notices/licenses 同步
+- [x] #1 HAP 体积降到 ≤ 85MB 或给出不做的量化理由
+- [x] #2 cjkface 证据仍为单一 family/face_index
+- [x] #3 冷启动首帧回到 ≤1100ms 或给出实测对比
+- [x] #4 notices/licenses 同步
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+设备复核完成（build 含 Big5 一级）：HAP 81,751,645 B（诊断特性包，≤85MB）、字体面 Regular 5,176,336 / Bold 5,320,300 B、cjkface 9/9 cluster 全 Noto Sans CJK SC（non-Noto=0）、冷启动 320 ms（目标 ≤1100）。回归发现：子集漏 Big5 使 體 回落 JetBrains Mono，已补 Big5 一级（herdr-app d90f1e4）。AC1–AC4 全达成。
+<!-- SECTION:NOTES:END -->
