@@ -1,9 +1,10 @@
 ---
 id: TASK-1.4.30
 title: 1.4.30 关 tab 时误报 tab.select failed
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-22T06:04:00Z'
+updated_date: '2026-11-22T14:51:00Z'
 labels: []
 dependencies: []
 parent_task_id: TASK-1.4
@@ -18,6 +19,12 @@ ordinal: 78000
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 关 tab 不再出现任何错误提示（真机连关 5 个 tab）
-- [ ] #2 关掉活动 tab 后焦点落到相邻 tab，行为不变
+- [x] #1 关 tab 不再出现任何错误提示（真机连关 5 个 tab）
+- [x] #2 关掉活动 tab 后焦点落到相邻 tab，行为不变
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+真机 2026-11-22 22:5x，代码修复在 herdr-app 的 defaults/mods/tabs/main.js（一条 guard）。根因：按 × 时子元素的 on_mouse_down 调了 stop_propagation，this.pressed 保持 null，但抬起事件仍然到达 tab 项的 on_mouse_up，走到 else 分支对已被 tab.close 删掉的 tab 发 tab.select → core 回 no such tab → toast 'tab.select failed'。修法：on_mouse_up 里 if (from === null) return;（null 只可能来自关闭按钮的按下）。回归测试 scripts/tabs.test.ts 三条（关按钮按下+抬起不选、同 tab 按下抬起仍选、跨 tab 按下抬起仍移动），删掉 guard 时恰好第一条失败（14/1），恢复后 15 通过。真机：连点 5 次活动 tab 的 × 把 strip 从 5 个关到 1 个，hilog -x | grep 'no such tab' = 0；阳性对照证明日志通路有效——临时绑定 ctrl-shift-4 → tab.select {id:nope} 注入后确实打出 'WARN herdr_app::window: no such tab'（用完后 keys.json 已恢复 60 条并重启）。AC#2 用两 tab 实验：新 tab 里 echo SECOND-TAB，点 × 后剩的那个 tab 显示的是邻居的内容（dual-done 那段），焦点确实回到相邻 tab。证据 backlog/docs/device/1.4.30-close-tab.png。顺带修好 JS 测试基线：machine-add 的 fixtures 缺 capabilities 导致 4 条测试 ReferenceError，现在 bun test 全量 169/0（13 文件），另加 'adding a machine on a device never runs exec'。
+<!-- SECTION:NOTES:END -->
