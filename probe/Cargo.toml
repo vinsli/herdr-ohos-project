@@ -1,0 +1,47 @@
+[package]
+name = "herdr-probe"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[lib]
+name = "herdr_probe"
+crate-type = ["cdylib"]
+doctest = false
+test = false
+
+[dependencies]
+gpui-ohos = { path = "../../gpui-ohos", default-features = false }
+# Grid cell-position math. Dependency-free on purpose: it is the piece the host
+# can regression-test with `cargo test -p herdr-shaping` (probe's lib has
+# `test = false`), and the device probe links it so both sides measure the same
+# code.
+herdr-shaping = { path = "shaping" }
+# `RenderImage::new` takes `image::Frame` buffers; gpui does not re-export `image`,
+# so the probe needs both crates directly (versions pinned by probe/Cargo.lock).
+image = { version = "0.25", default-features = false, features = ["png"] }
+smallvec = "1"
+log = "0.4"
+ohos-hilog-binding = { version = "0.2.5", features = ["log"] }
+napi-derive-ohos = "=1.2.0"
+napi-ohos = "=1.2.0"
+openharmony-ability = "1.0.0-beta.5"
+openharmony-ability-derive = "1.0.0-beta.5"
+openharmony-ability-plugin-permission = "1.0.0-beta.5"
+
+[features]
+default = ["gles", "api-26", "grid"]
+gles = ["gpui-ohos/gles"]
+# gpui-ohos's experimental VT shaper (FontCatalog::layout_grid). B3 measures it
+# against per-cell shaping instead of assuming it is better.
+grid = ["gpui-ohos/grid"]
+api-19 = ["gpui-ohos/api-19"]
+api-26 = ["gpui-ohos/api-26"]
+
+[build-dependencies]
+napi-build-ohos = "=1.2.0"
+
+[workspace]
+resolver = "2"
+members = ["shaping"]

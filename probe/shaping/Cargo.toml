@@ -1,0 +1,14 @@
+[package]
+name = "herdr-shaping"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[lib]
+name = "herdr_shaping"
+path = "src/lib.rs"
+
+# Deliberately dependency-free: this crate is the part of the terminal-grid
+# shaping decision that can be verified on the host with `cargo test`.
+[dependencies]

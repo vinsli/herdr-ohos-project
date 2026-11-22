@@ -1,0 +1,16 @@
+# Rust build output (ohrs writes native artifacts to target/ and dist/).
+/target
+/dist
+
+# HAP project build output, mirroring gpui-ohos/example/ohos/.gitignore.
+# build-profile.json5 and AppScope/app.json5 are NOT ignored: in the probe they are
+# hand-maintained sources (bundleName, versionCode, sdkVersion) rather than generated.
+/ohos/oh_modules
+/ohos/.hvigor
+/ohos/.idea
+/ohos/local.properties
+**/build
+/ohos/entry/libs
+
+# TypeScript declarations that `ohrs build` regenerates from the Rust sources.
+/ohos/entry/src/main/ets/types/libherdr_probe/Index.d.ts

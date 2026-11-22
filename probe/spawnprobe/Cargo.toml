@@ -1,0 +1,28 @@
+[package]
+name = "herdr-spawnprobe"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+publish = false
+
+# TASK-1.4.8 evidence only. A tiny NAPI module that runs `../src/spawn.rs`
+# inside the probe HAP's process and returns the transcript, so the exec /
+# sandbox question can be answered without rebuilding gpui-ohos (whose shared
+# clone does not currently compile against the probe's pinned `gpui-pre`).
+
+[lib]
+name = "herdr_spawnprobe"
+crate-type = ["cdylib"]
+doctest = false
+test = false
+
+[dependencies]
+log = "0.4"
+ohos-hilog-binding = { version = "0.2.5", features = ["log"] }
+napi-derive-ohos = "=1.2.0"
+napi-ohos = "=1.2.0"
+
+[build-dependencies]
+napi-build-ohos = "=1.2.0"
+
+[workspace]
