@@ -1,7 +1,7 @@
 From d438c48733d24b78430279933947b24d36a0bc51 Mon Sep 17 00:00:00 2001
 From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
 Date: Sun, 22 Nov 2026 17:27:19 +0800
-Subject: [PATCH 10/11] ohos: drop the touch contact HarmonyOS emulates for a
+Subject: [PATCH 10/12] ohos: drop the touch contact HarmonyOS emulates for a
  mouse press
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8

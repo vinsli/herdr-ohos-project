@@ -1,7 +1,7 @@
 From 1525048d6f1f197395a3c0792a000fce999646b9 Mon Sep 17 00:00:00 2001
 From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
 Date: Sat, 21 Nov 2026 02:26:39 +0800
-Subject: [PATCH 02/11] ohos: honour VS15/VS16 when shaping and painting
+Subject: [PATCH 02/12] ohos: honour VS15/VS16 when shaping and painting
 
 A shaped cluster whose variation selector has no ink made `raster_bounds`
 fail, and gpui aborts the remaining glyphs of a line on the first error, so

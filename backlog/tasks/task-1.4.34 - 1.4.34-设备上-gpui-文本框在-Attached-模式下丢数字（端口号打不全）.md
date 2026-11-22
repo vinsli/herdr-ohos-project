@@ -1,10 +1,10 @@
 ---
 id: TASK-1.4.34
 title: 1.4.34 设备上 gpui 文本框在 Attached 模式下丢数字（端口号打不全）
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-22T15:16:00Z'
-updated_date: '2026-11-22T15:22:00Z'
+updated_date: '2026-11-22T16:00:00Z'
 labels: []
 dependencies: []
 parent_task_id: TASK-1.4
@@ -20,5 +20,5 @@ ordinal: 82000
 ## Implementation Notes
 
 <!-- SECTION:NOTES:BEGIN -->
-2026-11-22 23:2x 试过一条路，不成立，已撤回（没有提交代码）：把 vendor/gpui-ohos/src/ohos/keyboard.rs 的 KeyDownEvent.prefer_character_input 从恒 false 改成 !ime_consumed（被输入法取走的键根本到不了这里，理论上不会双写），同时给 TerminalView 加 accepts_text_input() -> false（终端靠 key_down 自己编码 Ctrl/方向键，不能被这条通路劫走；IME 提交走 dispatch_ime_event → replace_text_in_range，不经 accepts_text_input，所以中文不受影响）。真机结果：终端侧正常（a1b2c3d4e5 → 10 字节、中文测试 → 12 字节），但命令面板的搜索框注入 abc123 仍然只显示 abc —— prefer_character_input 只是改变 key_dispatch 的偏好，文本插入那条路没有把字符送到 gpui 的 InputState，所以问题不在偏好位。结论：这条路不解决，已 git checkout 撤回两个文件，设备上装回干净构建（q7w8e9中文 → 12 字节复验）。下一步方向：像 1.4.20 的 Detached 兜底那样，在 vendor/gpui-ohos/src/ohos/window.rs 里对 ime_consumed=false 的可打印键直接调 handler.replace_text_in_range(None, char)，但要先确认它相对 PlatformInput::KeyDown 的执行顺序（终端已经靠 key_down 自己打了一遍，若插入在其后就由 src/terminal.rs 的 commit_text 去重兜住；若在其前就会双写，需要先在插桩里把顺序打出来）。
+修法已定案并落地（2026-11-23 00:2x）：在 gpui-ohos 后端修，不在 herdr 侧。patch 0012（clone herdr/fixes 提交 6d6162c，导出 patches/gpui-ohos/0012-ohos-insert-the-key-the-input-method-declines-in-eit.patch）。改法：① vendor/gpui-ohos/src/ohos/window.rs 去掉「只在 Detached 插入」的模式门，改成只要应用没消费这个键就插入（终端 stop_propagation → consumed=true，不会被插第二遍）；② 双向去重 IME_COMMIT_WINDOW=300ms + ime_commit/ime_inserted 两个记录，覆盖「提交先到」与「提交后到」两种顺序（第一版真机跑出 abcc123 才补的）。\n\n真机：面板搜索框 abc123 修前 abc、第一版 abcc123、最终 abc123（另测 abc123xyz 完整）；终端 q7w8e9中文 = 12 字节原样，a1b2c3d4e5=10、中文测试=12 未回退。门禁：patches 12 total 0 missing、check-vendored 13 项全绿、diff -r 与 clone 逐字节一致、workspace 582/0/3。VENDORED.md HEAD=6d6162c。文档 backlog/docs/device/1.4.34-text-field-digits.md。\n\n未做：软键盘组字回归（留 1.6 真机顺手看）；上游 PR 与 0009 一起等用户决定。
 <!-- SECTION:NOTES:END -->

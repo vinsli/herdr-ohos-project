@@ -1,10 +1,10 @@
 ---
 id: TASK-1.4.18
 title: 中文输入：Attached IME 下消除 ASCII 双写与 Enter 被吞，让中文能真正用起来
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-21T17:57:00Z'
-updated_date: '2026-11-22T04:07:00Z'
+updated_date: '2026-11-22T15:36:00Z'
 labels:
   - ime
   - terminal

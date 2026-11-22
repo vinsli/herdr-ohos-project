@@ -1,7 +1,7 @@
 From 1433ab4aa73bcd9f0ad7dfc9263fb41196bc454b Mon Sep 17 00:00:00 2001
 From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
 Date: Sun, 22 Nov 2026 17:27:23 +0800
-Subject: [PATCH 11/11] ohos: keep a mouse press alive through a wheel burst
+Subject: [PATCH 11/12] ohos: keep a mouse press alive through a wheel burst
 
 Reconciliation cancelled a press as soon as one ArkUI pointer move reported
 `mouse_buttons_pressed = Some(false)` while we still held a button. During a
