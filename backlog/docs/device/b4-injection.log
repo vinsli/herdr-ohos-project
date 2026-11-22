@@ -1,0 +1,82 @@
+window rect x=647 y=510 w=2002 h=1335 (WindowManagerService)
+focus click x=1648 y=1177 (try 1)
+toggle: ctrl-i (2072 2025) -> text input client off for the matrix
+--- keyboard pass 1
+key label=a ohos_keycodes=2017
+key label=digit-1 ohos_keycodes=2001
+key label=semicolon ohos_keycodes=2062
+key label=slash ohos_keycodes=2064
+key label=minus ohos_keycodes=2057
+key label=ctrl-a ohos_keycodes=2072 2017
+key label=alt-a ohos_keycodes=2045 2017
+key label=shift-a ohos_keycodes=2047 2017
+key label=ctrl-shift-a ohos_keycodes=2072 2047 2017
+key label=ctrl-alt-a ohos_keycodes=2072 2045 2017
+key label=arrow-up ohos_keycodes=2012
+key label=arrow-down ohos_keycodes=2013
+key label=arrow-left ohos_keycodes=2014
+key label=arrow-right ohos_keycodes=2015
+key label=home ohos_keycodes=2081
+key label=end ohos_keycodes=2082
+key label=page-up ohos_keycodes=2068
+key label=page-down ohos_keycodes=2069
+key label=delete ohos_keycodes=2071
+key label=backspace ohos_keycodes=2055
+key label=tab ohos_keycodes=2049
+key label=escape ohos_keycodes=2070
+key label=enter ohos_keycodes=2054
+key label=ctrl-m ohos_keycodes=2072 2029
+key label=f1 ohos_keycodes=2090
+key label=f5 ohos_keycodes=2094
+key label=f12 ohos_keycodes=2101
+key label=ctrl-f1 ohos_keycodes=2072 2090
+--- keyboard pass 2
+key label=a ohos_keycodes=2017
+key label=digit-1 ohos_keycodes=2001
+key label=semicolon ohos_keycodes=2062
+key label=slash ohos_keycodes=2064
+key label=minus ohos_keycodes=2057
+key label=ctrl-a ohos_keycodes=2072 2017
+key label=alt-a ohos_keycodes=2045 2017
+key label=shift-a ohos_keycodes=2047 2017
+key label=ctrl-shift-a ohos_keycodes=2072 2047 2017
+key label=ctrl-alt-a ohos_keycodes=2072 2045 2017
+key label=arrow-up ohos_keycodes=2012
+key label=arrow-down ohos_keycodes=2013
+key label=arrow-left ohos_keycodes=2014
+key label=arrow-right ohos_keycodes=2015
+key label=home ohos_keycodes=2081
+key label=end ohos_keycodes=2082
+key label=page-up ohos_keycodes=2068
+key label=page-down ohos_keycodes=2069
+key label=delete ohos_keycodes=2071
+key label=backspace ohos_keycodes=2055
+key label=tab ohos_keycodes=2049
+key label=escape ohos_keycodes=2070
+key label=enter ohos_keycodes=2054
+key label=ctrl-m ohos_keycodes=2072 2029
+key label=f1 ohos_keycodes=2090
+key label=f5 ohos_keycodes=2094
+key label=f12 ohos_keycodes=2101
+key label=ctrl-f1 ohos_keycodes=2072 2090
+toggle: ctrl-i (2072 2025) -> text input client on
+--- control pass ime-on
+key label=ime-on-a ohos_keycodes=2017
+key label=ime-on-semicolon ohos_keycodes=2062
+key label=ime-on-backspace ohos_keycodes=2055
+key label=ime-on-delete ohos_keycodes=2071
+key label=ime-on-shift-a ohos_keycodes=2047 2017
+key label=ime-on-ctrl-a ohos_keycodes=2072 2017
+resize programmatic: ctrl-g (2072 2023)
+resize by drag (try 1): 2085,1521 -> 1785,1321
+window rect now: x=647 y=510 w=1141 h=814  aim=1217,917
+click left x=1217 y=917
+mouse park: uinput -M -m -4000 -4000, then -M -m 1217 917
+wheel forward x3: uinput -M -s -1
+wheel backward x3: uinput -M -s 1
+scroll by swipe: uitest uiInput swipe 1217 1067 1217 767 600
+click right: uinput -M -d 1 / -u 1
+click middle: uinput -M -d 2 / -u 2
+window rect now: x=647 y=510 w=1141 h=814  aim=1217,917
+ime text: uitest uiInput text 'herdr-ime-abc'
+ime inputText x=1217 y=917 text='中文输入测试'

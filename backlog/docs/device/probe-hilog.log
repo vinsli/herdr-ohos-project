@@ -1,0 +1,400 @@
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=12 chunk=3/5 32=552.00 33=569.00 34=586.00 35=603.00 36=620.00 37=637.00 38=654.00 39=671.00 40=688.00 41=705.00 42=722.00 43=739.00 44=756.00 45=773.00 46=790.00 47=807.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=12 chunk=4/5 48=824.00 49=841.00 50=858.00 51=875.00 52=892.00 53=909.00 54=926.00 55=943.00 56=960.00 57=977.00 58=994.00 59=1011.00 60=1028.00 61=1045.00 62=1062.00 63=1079.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=12 chunk=5/5 64=1096.00 65=1113.00 66=1130.00 67=1147.00 68=1164.00 69=1181.00 70=1198.00 71=1215.00 72=1232.00 73=1249.00 74=1266.00 75=1283.00 76=1300.00 77=1317.00 78=1334.00 79=1351.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=13 cells=116 text="0123456789"
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colerr: mode=cell row=13 cols=10 x0_dev=8.00 cell_w_dev=17.00 max_dev=0.0000 mean_dev=0.0000 last_dev=0.0000 drift_per_col=0.0000 monotonic=false over_tol=0 tol=1.0 pass=true
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=13 chunk=1/1 0=8.00 1=25.00 2=42.00 3=59.00 4=76.00 5=93.00 6=110.00 7=127.00 8=144.00 9=161.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=14 cells=116 text="M0M M1M M2M M3M M4M M5M M6M M7M M0M M1M "
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colerr: mode=cell row=14 cols=53 x0_dev=8.00 cell_w_dev=17.00 max_dev=0.0000 mean_dev=0.0000 last_dev=0.0000 drift_per_col=0.0000 monotonic=false over_tol=0 tol=1.0 pass=true
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=14 chunk=1/4 0=8.00 1=25.00 2=42.00 4=76.00 5=93.00 6=110.00 8=144.00 9=161.00 10=178.00 12=212.00 13=229.00 14=246.00 16=280.00 17=297.00 18=314.00 20=348.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=14 chunk=2/4 21=365.00 22=382.00 24=416.00 25=433.00 26=450.00 28=484.00 29=501.00 30=518.00 32=552.00 33=569.00 34=586.00 36=620.00 37=637.00 38=654.00 40=688.00 41=705.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=14 chunk=3/4 42=722.00 44=756.00 45=773.00 46=790.00 48=824.00 49=841.00 50=858.00 52=892.00 53=909.00 54=926.00 56=960.00 57=977.00 58=994.00 60=1028.00 61=1045.00 62=1062.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=14 chunk=4/4 64=1096.00 65=1113.00 66=1130.00 67=1147.00 68=1164.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=15 cells=116 text="                                        "
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colerr: mode=cell row=15 cols=4 x0_dev=8.00 cell_w_dev=17.00 max_dev=0.0000 mean_dev=0.0000 last_dev=0.0000 drift_per_col=0.0000 monotonic=false over_tol=0 tol=1.0 pass=true
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=15 chunk=1/1 65=1113.00 66=1130.00 68=1164.00 69=1181.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=16 cells=116 text=" REVERSE VIDEO   REVERSE RED   BOLD UNDE"
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colerr: mode=cell row=16 cols=46 x0_dev=8.00 cell_w_dev=17.00 max_dev=0.0000 mean_dev=0.0000 last_dev=0.0000 drift_per_col=0.0000 monotonic=false over_tol=0 tol=1.0 pass=true
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=16 chunk=1/3 1=25.00 2=42.00 3=59.00 4=76.00 5=93.00 6=110.00 7=127.00 9=161.00 10=178.00 11=195.00 12=212.00 13=229.00 17=297.00 18=314.00 19=331.00 20=348.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=16 chunk=2/3 21=365.00 22=382.00 23=399.00 25=433.00 26=450.00 27=467.00 31=535.00 32=552.00 33=569.00 34=586.00 36=620.00 37=637.00 38=654.00 39=671.00 40=688.00 41=705.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=16 chunk=3/3 42=722.00 43=739.00 44=756.00 48=824.00 49=841.00 50=858.00 51=875.00 52=892.00 53=909.00 56=960.00 57=977.00 58=994.00 59=1011.00 60=1028.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=17 cells=116 text="你好世界|中文字宽|宽|日本語|漢| #0019 "
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colerr: mode=cell row=17 cols=23 x0_dev=8.00 cell_w_dev=17.00 max_dev=0.0000 mean_dev=0.0000 last_dev=0.0000 drift_per_col=0.0000 monotonic=false over_tol=0 tol=1.0 pass=true
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=17 chunk=1/2 0=8.00 2=42.00 4=76.00 6=110.00 8=144.00 9=161.00 11=195.00 13=229.00 15=263.00 17=297.00 18=314.00 20=348.00 21=365.00 23=399.00 25=433.00 27=467.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=17 chunk=2/2 28=484.00 30=518.00 32=552.00 33=569.00 34=586.00 35=603.00 36=620.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=18 cells=116 text="🙂🙂|🚀|🙂😀🙃|😀|🙂| #0020 "
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colerr: mode=cell row=18 cols=18 x0_dev=8.00 cell_w_dev=17.00 max_dev=0.0000 mean_dev=0.0000 last_dev=0.0000 drift_per_col=0.0000 monotonic=false over_tol=0 tol=1.0 pass=true
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=18 chunk=1/2 0=8.00 2=42.00 4=76.00 5=93.00 7=127.00 8=144.00 10=178.00 12=212.00 14=246.00 15=263.00 17=297.00 18=314.00 20=348.00 22=382.00 23=399.00 24=416.00
+11-21 08:47:36.468 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=18 chunk=2/2 25=433.00 26=450.00
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=19 cells=116 text="|ABCDEFGHI|JKLMNOPQR|STUVWXYZA|BCDEFGHIJ"
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colerr: mode=cell row=19 cols=80 x0_dev=8.00 cell_w_dev=17.00 max_dev=0.0000 mean_dev=0.0000 last_dev=0.0000 drift_per_col=0.0000 monotonic=false over_tol=0 tol=1.0 pass=true
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=19 chunk=1/5 0=8.00 1=25.00 2=42.00 3=59.00 4=76.00 5=93.00 6=110.00 7=127.00 8=144.00 9=161.00 10=178.00 11=195.00 12=212.00 13=229.00 14=246.00 15=263.00
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=19 chunk=2/5 16=280.00 17=297.00 18=314.00 19=331.00 20=348.00 21=365.00 22=382.00 23=399.00 24=416.00 25=433.00 26=450.00 27=467.00 28=484.00 29=501.00 30=518.00 31=535.00
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=19 chunk=3/5 32=552.00 33=569.00 34=586.00 35=603.00 36=620.00 37=637.00 38=654.00 39=671.00 40=688.00 41=705.00 42=722.00 43=739.00 44=756.00 45=773.00 46=790.00 47=807.00
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=19 chunk=4/5 48=824.00 49=841.00 50=858.00 51=875.00 52=892.00 53=909.00 54=926.00 55=943.00 56=960.00 57=977.00 58=994.00 59=1011.00 60=1028.00 61=1045.00 62=1062.00 63=1079.00
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=19 chunk=5/5 64=1096.00 65=1113.00 66=1130.00 67=1147.00 68=1164.00 69=1181.00 70=1198.00 71=1215.00 72=1232.00 73=1249.00 74=1266.00 75=1283.00 76=1300.00 77=1317.00 78=1334.00 79=1351.00
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=20 cells=116 text="|UVWXYZABC"
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colerr: mode=cell row=20 cols=10 x0_dev=8.00 cell_w_dev=17.00 max_dev=0.0000 mean_dev=0.0000 last_dev=0.0000 drift_per_col=0.0000 monotonic=false over_tol=0 tol=1.0 pass=true
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=20 chunk=1/1 0=8.00 1=25.00 2=42.00 3=59.00 4=76.00 5=93.00 6=110.00 7=127.00 8=144.00 9=161.00
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=21 cells=116 text="┌───┬───┬───┬───┬───┬───┐"
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colerr: mode=cell row=21 cols=25 x0_dev=8.00 cell_w_dev=17.00 max_dev=0.0000 mean_dev=0.0000 last_dev=0.0000 drift_per_col=0.0000 monotonic=false over_tol=0 tol=1.0 pass=true
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=21 chunk=1/2 0=8.00 1=25.00 2=42.00 3=59.00 4=76.00 5=93.00 6=110.00 7=127.00 8=144.00 9=161.00 10=178.00 11=195.00 12=212.00 13=229.00 14=246.00 15=263.00
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=21 chunk=2/2 16=280.00 17=297.00 18=314.00 19=331.00 20=348.00 21=365.00 22=382.00 23=399.00 24=416.00
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=22 cells=116 text="│ A │你 │🙂 │ b │文 │🚀 │"
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colerr: mode=cell row=22 cols=13 x0_dev=8.00 cell_w_dev=17.00 max_dev=0.0000 mean_dev=0.0000 last_dev=0.0000 drift_per_col=0.0000 monotonic=false over_tol=0 tol=1.0 pass=true
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colpos: mode=cell row=22 chunk=1/1 0=8.00 2=42.00 4=76.00 5=93.00 8=144.00 9=161.00 12=212.00 14=246.00 16=280.00 17=297.00 20=348.00 21=365.00 24=416.00
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=23 cells=116 text=""
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=24 cells=116 text=""
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=25 cells=116 text=""
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=26 cells=116 text=""
+11-21 08:47:36.469 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe colrow: row=27 cells=116 text=""
+11-21 08:47:36.487 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe capability image: x=1060.00 y=3.89 w=40.00 h=40.00 scale=1.8000 src_px=40 layout=tl-red tr-green bl-blue br-white alpha=30,30 hole=4,26 blend=page-background
+11-21 08:47:36.501 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 0 dirty_rows=0..=23 shaped_rows=28 cached_rows=0 bg_quads=234 texts=759 glyphs=0 images=1 cells=230 cols=116 rows=28 prepaint_ms=25.24 paint_ms=13.28 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:36.501 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe app activated
+11-21 08:47:36.501 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] XComponent/secure_field RequestFocusImmediately isOnMainTree:1
+11-21 08:47:36.501 53168 53168 I A00000/com.herdr.probe/gpui_ohos::ohos::window: OHOS window 0 requested decorations: Server
+11-21 08:47:36.501 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] XComponent/secure_field RequestFocusImmediately isOnMainTree:1
+11-21 08:47:36.501 53168 53168 I C01406/com.herdr.probe/RSNode: RSNode::AddChild, Id: 228354821193747, SurfaceNode:[Id: 228354821193748, name: Surface]
+11-21 08:47:36.502 53168 53168 I C03952/com.herdr.probe/AceAppBar: [(100000:100000:scope)] callNative
+11-21 08:47:36.502 53168 53168 I C03952/com.herdr.probe/AceAppBar: [(100000:100000:scope)] CallButtonsRectChange
+11-21 08:47:36.502 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:36.502 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:36.502 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:36.502 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:36.502 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 553.3334, 9.444445, 21.111084)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:36.502  5647  5647 I C01C02/pasteboard_service/PBS: GetAppInfo# GetAppInfo complete: bundleName=com.herdr.probe, userId=100, tokenType=0
+11-21 08:47:36.503  5647  5647 I C01C02/pasteboard_service/PBS: GetAppInfo# GetAppInfo complete: bundleName=com.herdr.probe, userId=100, tokenType=0
+11-21 08:47:36.503  5647  5647 I C01C02/pasteboard_service/PBS: GetAppInfo# GetAppInfo complete: bundleName=com.herdr.probe, userId=100, tokenType=0
+11-21 08:47:36.503 53168 53168 I C03900/com.herdr.probe/Ace: [(100000:100000:scope)] ArkUi flush first frame messages.
+11-21 08:47:36.504 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] Request focus on focusView: page/23.
+11-21 08:47:36.504 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] WinFocusMove end, root/secure_field onBlur, XComponent/secure_field onFocus, start: 2, end: 1, update: 2
+11-21 08:47:36.504 53168 53168 I C03933/com.herdr.probe/AceKeyboard: [(100000:100000:scope)] focus:XComponent/34
+11-21 08:47:36.504 53168 53168 I C03933/com.herdr.probe/AceKeyboard: [(100000:100000:scope)] WinFocusCB
+11-21 08:47:36.504 53168 53168 I C03933/com.herdr.probe/AceKeyboard: [(100000:100000:scope)] window switch needKB=1
+11-21 08:47:36.504 53168 53168 I C0420B/com.herdr.probe/WMSKeyboard: id: 322, isNeedKeyboard: 1, keepKeyboardFlag: 0
+11-21 08:47:36.504 53168 53168 I C0390D/com.herdr.probe/AceOverlay: [(100000:100000:scope)] hide all menus enter
+11-21 08:47:36.504 53168 53168 I C03903/com.herdr.probe/AceSubWindow: [(100000:100000:scope)] hide menu ng exit, window not exist
+11-21 08:47:36.504 53168 53168 I C04216/com.herdr.probe/WMSPattern: FlushLayoutSize: NotifyFrameLayoutFinishFromApp, id: 322, rect: [0 0 2002 1335], notifyListener: 0
+11-21 08:47:36.505 53168 53168 I C02941/com.herdr.probe/ThermalFwk: level is 0
+11-21 08:47:36.505 53168 53168 I C03952/com.herdr.probe/AceAppBar: [(100000:100000:scope)] ContainerModal customTitleSettedShow=1, floatingTitleSettedShow=1
+11-21 08:47:36.505 53168 53168 I C04219/com.herdr.probe/WMSDecor: UpdateDecorEnable: decorEnable:1, decorVisible:1, isDockAutoHide:1, isDecorHiddenByApp:0, isMaximizeInvoked:0, id:322
+11-21 08:47:36.505 53168 53168 I C03900/com.herdr.probe/Ace: [(-1:100000:singleton)] [com.herdr.probe][entry][100000]: UpdateWindowVisible: 1, hasDecor: 1
+11-21 08:47:36.506 53168 53168 I C03900/com.herdr.probe/Ace: [(-1:100000:singleton)] [com.herdr.probe][entry][100000]: NotifyWindowMode mode = 102
+11-21 08:47:36.506 53168 53168 I C04200/com.herdr.probe/WMS: OnModeChange: 102
+11-21 08:47:36.506 53168 53168 I C04200/com.herdr.probe/WMS: OnModeChange: 102
+11-21 08:47:36.506 53168 53168 I C04219/com.herdr.probe/WMSDecor: OnSetWindowDecorVisible: Window [322, probe0] end
+11-21 08:47:36.506 53168 53168 I C04219/com.herdr.probe/WMSDecor: UpdateTitleButtonVisibility: id:322, [hideSplit, hideMaximize, hideMinimizeButton, hideCloseButton]:[0, 0, 0, 0]
+11-21 08:47:36.506 53168 53168 I C04219/com.herdr.probe/WMSDecor: OnSetWindowTitleButtonVisible: Window [322, probe0] [1, 1, 1]
+11-21 08:47:36.507 53168 53168 I C04218/com.herdr.probe/WMSPc: OnGetWindowStatus: id:[322] end
+11-21 08:47:36.507 53168 53168 I C03952/com.herdr.probe/AceAppBar: [(100000:100000:scope)] ContainerModal customTitleSettedShow=1, floatingTitleSettedShow=1
+11-21 08:47:36.507 53168 53168 I C04219/com.herdr.probe/WMSDecor: UpdateDecorEnable: decorEnable:1, decorVisible:1, isDockAutoHide:1, isDecorHiddenByApp:0, isMaximizeInvoked:0, id:322
+11-21 08:47:36.507 53168 53168 I C03900/com.herdr.probe/Ace: [(-1:100000:singleton)] [com.herdr.probe][entry][100000]: UpdateWindowVisible: 1, hasDecor: 1
+11-21 08:47:36.507 53168 53168 I C03900/com.herdr.probe/Ace: [(-1:100000:singleton)] [com.herdr.probe][entry][100000]: NotifyWindowMode mode = 102
+11-21 08:47:36.507 53168 53168 I C04200/com.herdr.probe/WMS: OnModeChange: 102
+11-21 08:47:36.507 53168 53168 I C04200/com.herdr.probe/WMS: OnModeChange: 102
+11-21 08:47:36.507 53168 53168 I C04219/com.herdr.probe/WMSDecor: OnSetWindowDecorVisible: Window [322, probe0] end
+11-21 08:47:36.507 53168 53168 I C04219/com.herdr.probe/WMSDecor: UpdateTitleButtonVisibility: id:322, [hideSplit, hideMaximize, hideMinimizeButton, hideCloseButton]:[0, 0, 0, 0]
+11-21 08:47:36.507 53168 53168 I C04219/com.herdr.probe/WMSDecor: OnSetWindowTitleButtonVisible: Window [322, probe0] [1, 1, 1]
+11-21 08:47:36.508 53168 53168 I A00000/com.herdr.probe/gpui_ohos::ohos::window: OHOS window 0 applied decorations: Server
+11-21 08:47:36.508 53168 53168 I A00000/com.herdr.probe/gpui_ohos::ohos::window: OHOS window 0 applied decorations: Server
+11-21 08:47:36.508 53168 53168 I A00000/com.herdr.probe/gpui_ohos::ohos::platform: OHOS thermal level 0 mapped to Nominal
+11-21 08:47:36.508 53168 53168 I C01336/com.herdr.probe/AMS: [AMC1574]scb call, SetMissionLabel
+11-21 08:47:36.509 53168 53168 I C04219/com.herdr.probe/WMSDecor: SetAPPWindowLabel: Enter
+11-21 08:47:36.509 53168 53168 I C03900/com.herdr.probe/Ace: [(100000:100000:scope)] [com.herdr.probe][entry][100000]: setAppTitle
+11-21 08:47:36.509 53168 53168 I C03952/com.herdr.probe/AceAppBar: [(100000:100000:scope)] SetAppTitle successfully
+11-21 08:47:36.509 53168 53168 I C04219/com.herdr.probe/WMSDecor: OnSetWindowTitle Window [322] end
+11-21 08:47:36.509 53168 53168 I A01999/com.herdr.probe/WindowManager: setWindowTitle 0 title="" OK
+11-21 08:47:36.509 53168 53168 I C01336/com.herdr.probe/AMS: [AMC1574]scb call, SetMissionLabel
+11-21 08:47:36.509 53168 53168 I C04219/com.herdr.probe/WMSDecor: SetAPPWindowLabel: Enter
+11-21 08:47:36.509 53168 53168 I C03900/com.herdr.probe/Ace: [(100000:100000:scope)] [com.herdr.probe][entry][100000]: setAppTitle
+11-21 08:47:36.509 53168 53168 I C03952/com.herdr.probe/AceAppBar: [(100000:100000:scope)] SetAppTitle successfully
+11-21 08:47:36.509 53168 53168 I C04219/com.herdr.probe/WMSDecor: OnSetWindowTitle Window [322] end
+11-21 08:47:36.509 53168 53168 I A01999/com.herdr.probe/WindowManager: setWindowTitle 0 title="" OK
+11-21 08:47:36.509 53168 53168 I C03952/com.herdr.probe/AceAppBar: [(100000:100000:scope)] callNative
+11-21 08:47:36.509 53168 53168 I C03952/com.herdr.probe/AceAppBar: [(100000:100000:scope)] AddButtonPointLightAnim
+11-21 08:47:36.509 53168 53168 I C0392A/com.herdr.probe/AceUiExtensionComponent: [(-2:100000:singleton)] NotifyWindowMode aliveUIExtensions = 0
+11-21 08:47:36.509 53168 53168 I C0421A/com.herdr.probe/WMSLayoutPc: isNeedChange_: 0, showTypes_: 0
+11-21 08:47:36.509 53168 53168 I C03900/com.herdr.probe/Ace: [(-2:100000:singleton)] [com.herdr.probe][entry][100000]: HideWindowTitleButton hideSplit: 0, hideMaximize: 0, hideMinimize: 0, hideClose: 0
+11-21 08:47:36.509 53168 53168 I C0392A/com.herdr.probe/AceUiExtensionComponent: [(-2:100000:singleton)] NotifyWindowMode aliveUIExtensions = 0
+11-21 08:47:36.509 53168 53168 I C0421A/com.herdr.probe/WMSLayoutPc: isNeedChange_: 0, showTypes_: 0
+11-21 08:47:36.509 53168 53168 I C03900/com.herdr.probe/Ace: [(-2:100000:singleton)] [com.herdr.probe][entry][100000]: HideWindowTitleButton hideSplit: 0, hideMaximize: 0, hideMinimize: 0, hideClose: 0
+11-21 08:47:36.511  4392  4397 I C04202/com.ohos.sceneboard/WMSMain: NotifyCompleteFirstFrameDrawing:  id: 322, app info: [com.herdr.probe entry EntryAbility]
+11-21 08:47:36.511  4392  4392 I A04200/com.ohos.sceneboard/WMS: SCBSceneSession --> onBufferAvailableChange, isBufferAvailable: true, id: 322,      bundleName: com.herdr.probe
+11-21 08:47:36.511  4392  4689 I C0420A/com.ohos.sceneboard/WMSLife: operator(): notify listeners, bundleName:com.herdr.probe, Id:322, event:0, reason: 0
+11-21 08:47:36.513 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 1 dirty_rows=0..=23 shaped_rows=0 cached_rows=28 bg_quads=234 texts=759 glyphs=0 images=1 cells=230 cols=116 rows=28 prepaint_ms=0.73 paint_ms=2.21 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:36.514  4392  4392 I C0393B/com.ohos.sceneboard/AceWindowScene: [(100000:100000:scope)] Remove starting window finished, id: 322, node id: 56749, name: com.herdr.probe
+11-21 08:47:36.526 53168 53168 I C01706/com.herdr.probe/RsFrameReportExt: RsFrameReportExt:[LoadLibrary] load library success!
+11-21 08:47:36.526 53168 53168 I C01706/com.herdr.probe/RsFrameReportExt: RsFrameReportExt:[Init] dlopen libframe_ui_intf.so success!
+11-21 08:47:36.526 53168 53168 I C01404/com.herdr.probe/FrameSched: LoadLibrary: load library success!
+11-21 08:47:36.527 53168 53168 W C03913/com.herdr.probe/AceText: [(100000:100000:scope)] destroy TxtParagraph with placeholderCnt_ 0, textAlign_ 0, count 0
+11-21 08:47:36.527 53168 53168 W C01408/com.herdr.probe/Text: generatePaintRegion: Call generatePaintRegion when paragraph is not formatted
+11-21 08:47:36.528 53168 53428 I A00000/com.herdr.probe/gpui_ohos::ohos::platform: OHOS bundle code directory: /data/storage/el1/bundle
+11-21 08:47:36.528 53168 53168 I A01999/com.herdr.probe/WindowManager: setDecorationFlags: UIAbility main window (id=0) no-op
+11-21 08:47:36.528 53168 53168 I A01999/com.herdr.probe/WindowManager: setDecorationFlags: UIAbility main window (id=0) no-op
+11-21 08:47:36.528 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:36.528 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:36.528 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:36.528 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:36.528 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 553.3334, 9.444445, 21.111084)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:36.528 53168 53168 I C04201/com.herdr.probe/DMS: GetAvailableArea: GetAvailableArea is called
+11-21 08:47:36.528 53168 53168 I C04201/com.herdr.probe/DMS: OnGetAvailableArea: OnGetAvailableArea is called
+11-21 08:47:36.529 53168 53168 I C04201/com.herdr.probe/DMS: JsDisplay::OnGetAvailableArea success
+11-21 08:47:36.529 53168 53168 I C04201/com.herdr.probe/DMS: NapiSendDmsEvent: OnGetDefaultDisplay:success
+11-21 08:47:36.530 53168 53168 I A00000/com.herdr.probe/gpui_ohos::ohos::display: OHOS available display area: Bounds { origin: Point { x: 0px, y: 0px }, size: Size { 1831.1112px × 1307.7778px } }
+11-21 08:47:36.530 53168 53168 I C04201/com.herdr.probe/DMS: GetAvailableArea: GetAvailableArea is called
+11-21 08:47:36.530 53168 53168 I C04201/com.herdr.probe/DMS: OnGetAvailableArea: OnGetAvailableArea is called
+11-21 08:47:36.530 53168 53168 I C04201/com.herdr.probe/DMS: JsDisplay::OnGetAvailableArea success
+11-21 08:47:36.530 53168 53168 I A00000/com.herdr.probe/gpui_ohos::ohos::display: OHOS available display area: Bounds { origin: Point { x: 0px, y: 0px }, size: Size { 1831.1112px × 1307.7778px } }
+11-21 08:47:36.530 53168 53168 I A00000/com.herdr.probe/gpui_ohos::ohos::platform: OHOS displays enumerated: 1
+11-21 08:47:36.662 53168 53411 I C04218/com.herdr.probe/WMSPc: SetSidebarBlurStyleWithType: in, persistentId=322, type: 1
+11-21 08:47:36.662 53168 53168 I C04218/com.herdr.probe/WMSPc: ModifySidebarBlurProperty: persistentId=322, isDark: 1, type: 1
+11-21 08:47:37.266 53168 53168 I C01356/com.herdr.probe/Recovery: [app_recovery.cpp497]fileDir: /data/storage/el2/base/files
+11-21 08:47:37.362   669 48502 I C02DA0/hiview/FaultLeakDetectorManager: OnForegroundChanged: 0:com.herdr.probe
+11-21 08:47:37.362   669 48502 I C02DA0/hiview/FaultLeakDetectorManager: OnForegroundChanged: 2:com.herdr.probe
+11-21 08:47:37.362   669 50193 I C02D15/hiview/XPower: [task_174]#ThermalHandler, newApp: com.herdr.probe, lastApp: com.ohos.sceneboard, screenState: 1
+11-21 08:47:37.363   669 48501 I C02D15/hiview/XPower: [task_109]#Focus Window: package = com.herdr.probe
+11-21 08:47:37.363  1974  1974 I C0140D/display_engine_service/DE N: [a92ab4ea2858646 0 0]D NotifySceneMsg<225>: window info: [{"oh":["-1","com.herdr.probe"]},{"oh":["-1","com.ohos.sceneboard"]}] size: 2
+11-21 08:47:37.364 53168 53411 I C0420C/com.herdr.probe/WMSEvent: SendContainerModalEvent: in
+11-21 08:47:37.364 53168 53168 I C0420C/com.herdr.probe/WMSEvent: name: win_change_split_button, value: win_split_button_left_right
+11-21 08:47:37.513 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 2 dirty_rows=27..=27 shaped_rows=1 cached_rows=27 bg_quads=234 texts=784 glyphs=0 images=1 cells=230 cols=116 rows=28 prepaint_ms=2.38 paint_ms=1.24 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:37.518 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:37.518 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:37.518 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:37.518 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:37.518 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 574.44446, 9.444445, 21.111084)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:38.255 53168 53417 I C03F00/com.herdr.probe/ArkCompiler: [gc] SmartGC: app cold start just finished
+11-21 08:47:38.348 53168 53441 E C0470A/com.herdr.probe/GameServicePerf: [nodict]Read result failed, code is: 7.
+11-21 08:47:38.348 53168 53441 E C0470A/com.herdr.probe/GameNearby: [(HandleBufferData:68)]GameService-graphics: game opt disable
+11-21 08:47:38.516 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 3 dirty_rows=27..=27 shaped_rows=1 cached_rows=27 bg_quads=246 texts=821 glyphs=0 images=1 cells=242 cols=116 rows=28 prepaint_ms=3.76 paint_ms=2.24 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:38.523 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:38.523 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:38.523 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:38.523 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:38.523 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 595.55554, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:39.519 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 4 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=354 texts=941 glyphs=0 images=1 cells=350 cols=116 rows=28 prepaint_ms=5.59 paint_ms=3.05 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:39.523 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:39.523 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:39.523 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:39.523 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:39.523 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:40.515 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 5 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=342 texts=955 glyphs=0 images=1 cells=338 cols=116 rows=28 prepaint_ms=3.15 paint_ms=2.18 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:40.520 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:40.520 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:40.520 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:40.520 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:40.520 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:41.236   669 49020 I C02D66/hiview/XPerf: appStartMonitor: AppStartMetrics bundle:com.herdr.probe pid:53168 e2e:292
+11-21 08:47:41.236   669 49020 I C02D66/hiview/XPerf: appStartMonitor: AppStartMetrics bundle:com.herdr.probe pid:53168 e2e:292
+11-21 08:47:41.521 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 6 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=337 texts=974 glyphs=0 images=1 cells=333 cols=116 rows=28 prepaint_ms=7.10 paint_ms=4.62 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:41.527 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:41.527 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:41.527 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:41.527 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:41.527 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:42.521 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 7 dirty_rows=27..=27 shaped_rows=3 cached_rows=25 bg_quads=337 texts=1004 glyphs=0 images=1 cells=333 cols=116 rows=28 prepaint_ms=6.92 paint_ms=4.04 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:42.528 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:42.528 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:42.528 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:42.528 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:42.528 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:43.539 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 8 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=337 texts=1032 glyphs=0 images=1 cells=333 cols=116 rows=28 prepaint_ms=8.10 paint_ms=4.27 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:43.544 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:43.544 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:43.544 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:43.544 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:43.544 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:44.255 53168 53417 I C03F00/com.herdr.probe/ArkCompiler: [gc] SmartGC: app cold start finished
+11-21 08:47:44.537 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 9 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=401 texts=1023 glyphs=0 images=1 cells=397 cols=116 rows=28 prepaint_ms=7.19 paint_ms=4.14 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:44.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:44.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:44.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:44.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:44.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:45.538 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 10 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=437 texts=1044 glyphs=0 images=1 cells=433 cols=116 rows=28 prepaint_ms=6.71 paint_ms=6.28 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:45.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:45.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:45.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:45.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:45.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:46.440 53168 53411 I C057C2/com.herdr.probe/IPCObjectProxy: hd:35 ct:1 D:*.IVideoProcessingServiceManager
+11-21 08:47:46.537 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 11 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=438 texts=1030 glyphs=0 images=1 cells=434 cols=116 rows=28 prepaint_ms=5.89 paint_ms=4.62 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:46.546 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:46.546 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:46.546 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:46.546 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:46.546 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:47.532 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 12 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=371 texts=968 glyphs=0 images=1 cells=367 cols=116 rows=28 prepaint_ms=2.17 paint_ms=3.92 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:47.537 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:47.537 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:47.538 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:47.538 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:47.538 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:48.537 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 13 dirty_rows=27..=27 shaped_rows=3 cached_rows=25 bg_quads=361 texts=1042 glyphs=0 images=1 cells=357 cols=116 rows=28 prepaint_ms=4.85 paint_ms=5.08 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:48.542 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:48.542 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:48.542 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:48.542 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:48.542 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:49.539 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 14 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=361 texts=1031 glyphs=0 images=1 cells=357 cols=116 rows=28 prepaint_ms=7.24 paint_ms=5.06 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:49.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:49.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:49.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:49.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:49.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:50.538 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 15 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=361 texts=964 glyphs=0 images=1 cells=357 cols=116 rows=28 prepaint_ms=7.15 paint_ms=4.34 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:50.544 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:50.544 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:50.544 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:50.544 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:50.544 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:51.538 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 16 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=361 texts=979 glyphs=0 images=1 cells=357 cols=116 rows=28 prepaint_ms=5.09 paint_ms=4.58 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:51.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:51.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:51.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:51.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:51.545 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:52.541 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 17 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=373 texts=963 glyphs=0 images=1 cells=369 cols=116 rows=28 prepaint_ms=7.70 paint_ms=3.83 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:52.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:52.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:52.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:52.548 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:52.548 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:53.540 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 18 dirty_rows=27..=27 shaped_rows=3 cached_rows=25 bg_quads=381 texts=1033 glyphs=0 images=1 cells=377 cols=116 rows=28 prepaint_ms=7.12 paint_ms=5.89 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:53.546 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:53.546 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:53.546 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:53.546 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:53.546 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:54.539 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 19 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=369 texts=1047 glyphs=0 images=1 cells=365 cols=116 rows=28 prepaint_ms=7.63 paint_ms=4.03 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:54.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:54.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:54.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:54.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:54.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:55.536 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 20 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=364 texts=1066 glyphs=0 images=1 cells=360 cols=116 rows=28 prepaint_ms=3.59 paint_ms=5.70 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:55.543 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:55.543 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:55.543 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:55.543 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:55.543 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:55.940 53168 53168 I C02805/com.herdr.probe/InputKeyFlow: [P:D:29008|249]ac: down: 29008
+11-21 08:47:55.940 53168 53168 I C02805/com.herdr.probe/InputKeyFlow: [P:D:29008|707]recv
+11-21 08:47:55.940 53168 53168 I C04213/com.herdr.probe/InputKeyFlow: HandleInputEvent: eid:0,InputId:29008,wid:322,ac:2
+11-21 08:47:55.943 53168 53168 I C03951/com.herdr.probe/InputKeyFlow: [(100000:100000:scope)] ITK Id:29008, fId:10000, T:0, I=0, M=0
+11-21 08:47:55.945 53168 53168 I C03951/com.herdr.probe/InputKeyFlow: [(100000:100000:scope)] ITK Id:29008, TTHNI:fId: 10000{ T: page, D: 6 };{ T: Stack, D: 8 };{ T: XComponent, D: 16 };{ T: Stack, D: 14 };
+11-21 08:47:55.945 53168 53168 I C03951/com.herdr.probe/InputKeyFlow: [(100000:100000:scope)] ITK Id:29008, TTHRTI: T ClickRecognizer info: { T: XComponent };T PanRecognizer info: { T: XComponent };T SwipeRecognizer info: { T: XComponent };
+11-21 08:47:55.946 53168 53168 I A01999/com.herdr.probe/WindowManager: User interacted with window: id=0
+11-21 08:47:55.946  4392  4392 I A04200/com.ohos.sceneboard/WMS: SCBSSM --> isAncoApplication bundleName: com.herdr.probe, isAnco: false
+11-21 08:47:55.947 53168 53168 I C03919/com.herdr.probe/AceInputTracking: [(100000:100000:scope)] Consumed id:29008, last id:-1
+11-21 08:47:55.964 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 21 dirty_rows=27..=27 shaped_rows=0 cached_rows=28 bg_quads=364 texts=1066 glyphs=0 images=1 cells=360 cols=116 rows=28 prepaint_ms=2.17 paint_ms=2.20 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:55.968 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:55.968 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:55.968 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:55.968 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:55.968 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:56.047 53168 53168 I C02805/com.herdr.probe/InputKeyFlow: [P:U:29009|249]ac: up: 29009
+11-21 08:47:56.047 53168 53168 I C02805/com.herdr.probe/InputKeyFlow: [P:U:29009|707]recv
+11-21 08:47:56.047 53168 53168 I C04213/com.herdr.probe/InputKeyFlow: HandleInputEvent: eid:1,InputId:29009,wid:322,ac:4
+11-21 08:47:56.051 53168 53168 E C02D66/com.herdr.probe/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-21 08:47:56.052 53168 53168 I C03951/com.herdr.probe/InputKeyFlow: [(100000:100000:scope)] ITK Id:29009, fId:10000, T:1, I=0, M=0
+11-21 08:47:56.053 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe click event: count=1 x=196.67 y=68.89 button=Left kind=mouse
+11-21 08:47:56.053 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] node XComponent/secure_field touch to be focused
+11-21 08:47:56.054 53168 53168 I C0391E/com.herdr.probe/AceGesture: [(100000:100000:scope)] Click try accept XComponent
+11-21 08:47:56.054 53168 53168 I C03951/com.herdr.probe/InputKeyFlow: [(100000:100000:scope)] CLK RACC, T: XComponent
+11-21 08:47:56.055 53168 53168 I C0391E/com.herdr.probe/AceGesture: [(100000:100000:scope)] The result speed 0.000000 is less than duration 100.000000
+11-21 08:47:56.057 53168 53168 I C03919/com.herdr.probe/AceInputTracking: [(100000:100000:scope)] Consumed id:29009, last id:-1
+11-21 08:47:56.064 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 22 dirty_rows=27..=27 shaped_rows=3 cached_rows=25 bg_quads=364 texts=1096 glyphs=0 images=1 cells=360 cols=116 rows=28 prepaint_ms=2.36 paint_ms=2.45 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:56.067 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:56.067 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:56.067 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:56.067 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:56.067 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:56.533 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 23 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=364 texts=1124 glyphs=0 images=1 cells=360 cols=116 rows=28 prepaint_ms=2.97 paint_ms=3.37 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:56.538 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:56.538 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:56.538 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:56.538 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:56.538 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:57.409 53168 53168 I C02805/com.herdr.probe/InputKeyFlow: [P:D:29010|249]ac: down: 29010
+11-21 08:47:57.409 53168 53168 I C02805/com.herdr.probe/InputKeyFlow: [P:D:29010|707]recv
+11-21 08:47:57.409 53168 53168 I C04213/com.herdr.probe/InputKeyFlow: HandleInputEvent: eid:2,InputId:29010,wid:322,ac:2
+11-21 08:47:57.412 53168 53168 I C03951/com.herdr.probe/InputKeyFlow: [(100000:100000:scope)] ITK Id:29010, fId:10000, T:0, I=0, M=0
+11-21 08:47:57.413 53168 53168 I C03951/com.herdr.probe/InputKeyFlow: [(100000:100000:scope)] ITK Id:29010, TTHNI:fId: 10000{ T: page, D: 6 };{ T: Stack, D: 8 };{ T: XComponent, D: 16 };{ T: Stack, D: 14 };
+11-21 08:47:57.413 53168 53168 I C03951/com.herdr.probe/InputKeyFlow: [(100000:100000:scope)] ITK Id:29010, TTHRTI: T ClickRecognizer info: { T: XComponent };T PanRecognizer info: { T: XComponent };T SwipeRecognizer info: { T: XComponent };
+11-21 08:47:57.414 53168 53168 I A01999/com.herdr.probe/WindowManager: User interacted with window: id=0
+11-21 08:47:57.414 53168 53168 I C03919/com.herdr.probe/AceInputTracking: [(100000:100000:scope)] Consumed id:29010, last id:-1
+11-21 08:47:57.417  4392  4392 I A04200/com.ohos.sceneboard/WMS: SCBSSM --> isAncoApplication bundleName: com.herdr.probe, isAnco: false
+11-21 08:47:57.514 53168 53168 I C02805/com.herdr.probe/InputKeyFlow: [P:U:29011|249]ac: up: 29011
+11-21 08:47:57.514 53168 53168 I C02805/com.herdr.probe/InputKeyFlow: [P:U:29011|707]recv
+11-21 08:47:57.514 53168 53168 I C04213/com.herdr.probe/InputKeyFlow: HandleInputEvent: eid:3,InputId:29011,wid:322,ac:4
+11-21 08:47:57.518 53168 53168 E C02D66/com.herdr.probe/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-21 08:47:57.519 53168 53168 I C03951/com.herdr.probe/InputKeyFlow: [(100000:100000:scope)] ITK Id:29011, fId:10000, T:1, I=0, M=0
+11-21 08:47:57.519 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe click event: count=2 x=196.67 y=68.89 button=Left kind=mouse
+11-21 08:47:57.519 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] node XComponent/secure_field touch to be focused
+11-21 08:47:57.520 53168 53168 I C0391E/com.herdr.probe/AceGesture: [(100000:100000:scope)] Click try accept XComponent
+11-21 08:47:57.520 53168 53168 I C03951/com.herdr.probe/InputKeyFlow: [(100000:100000:scope)] CLK RACC, T: XComponent
+11-21 08:47:57.521 53168 53168 I C0391E/com.herdr.probe/AceGesture: [(100000:100000:scope)] The result speed 0.000000 is less than duration 100.000000
+11-21 08:47:57.522 53168 53168 I C03919/com.herdr.probe/AceInputTracking: [(100000:100000:scope)] Consumed id:29011, last id:-1
+11-21 08:47:57.531 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 24 dirty_rows=27..=27 shaped_rows=3 cached_rows=25 bg_quads=464 texts=1136 glyphs=0 images=1 cells=460 cols=116 rows=28 prepaint_ms=2.08 paint_ms=3.05 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:57.535 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:57.535 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:57.535 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:57.535 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:57.535 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:58.551 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 25 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=465 texts=1122 glyphs=0 images=1 cells=461 cols=116 rows=28 prepaint_ms=4.57 paint_ms=3.45 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:58.558 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:58.558 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:58.558 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:58.558 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:58.558 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:58.800 53168 53168 W C02805/com.herdr.probe/ClientMsgHandler: [K:D:29012|165]The client receives a key, Fd:55
+11-21 08:47:58.800 53168 53168 I C02805/com.herdr.probe/InputManagerImpl: [K:D:29012|636]id:29012 recv
+11-21 08:47:58.800 53168 53168 I C04213/com.herdr.probe/InputKeyFlow: HandleInputEvent: eid:0,InputId:29012,wid:322
+11-21 08:47:58.801 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] node: XComponent/34 handle OnKeyPreIme
+11-21 08:47:58.803 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] node: Column/27 handle OnKeyPreIme
+11-21 08:47:58.805 53168 53168 I C0420C/com.herdr.probe/WMSEvent: HandleKeyEvent: DispatchKeyEvent ret:51, id:29012
+11-21 08:47:58.805 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node XComponent/34handle KeyEvent(secure_field, 0) return: 0
+11-21 08:47:58.812 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 26 dirty_rows=27..=27 shaped_rows=0 cached_rows=28 bg_quads=465 texts=1122 glyphs=0 images=1 cells=461 cols=116 rows=28 prepaint_ms=2.55 paint_ms=4.27 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:58.813 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe key event: seq=1 key=a key_char=Some("a") modifiers=none keystroke=a held=false
+11-21 08:47:58.813 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:58.813 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:58.813 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:58.813 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:58.813 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:58.813 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] OnKeyEventUser: Node XComponent/34handle KeyEvent(secure_field, 0) return: 0
+11-21 08:47:58.813 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node page/23handle KeyEvent(secure_field, 0) return: 0
+11-21 08:47:58.813 53168 53168 I C0420C/com.herdr.probe/WMSEvent: DispatchKeyEventCallback: id: 29012, consumed: 0,escTrigger: 0, escDown: 0
+11-21 08:47:58.818 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 27 dirty_rows=27..=27 shaped_rows=0 cached_rows=28 bg_quads=465 texts=1122 glyphs=0 images=1 cells=461 cols=116 rows=28 prepaint_ms=1.75 paint_ms=3.10 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:58.824 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:58.825 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:58.825 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:58.825 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:58.825 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:47:58.908 53168 53168 W C02805/com.herdr.probe/ClientMsgHandler: [K:U:29013|165]The client receives a key, Fd:55
+11-21 08:47:58.908 53168 53168 I C02805/com.herdr.probe/InputManagerImpl: [K:U:29013|636]id:29013 recv
+11-21 08:47:58.908 53168 53168 I C04213/com.herdr.probe/InputKeyFlow: HandleInputEvent: eid:1,InputId:29013,wid:322
+11-21 08:47:58.909 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] node: XComponent/34 handle OnKeyPreIme
+11-21 08:47:58.909 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] node: Column/27 handle OnKeyPreIme
+11-21 08:47:58.910 53168 53168 I C0420C/com.herdr.probe/WMSEvent: HandleKeyEvent: DispatchKeyEvent ret:51, id:29013
+11-21 08:47:58.910 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node XComponent/34handle KeyEvent(secure_field, 1) return: 0
+11-21 08:47:58.910 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] OnKeyEventUser: Node XComponent/34handle KeyEvent(secure_field, 1) return: 0
+11-21 08:47:58.910 53168 53168 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node page/23handle KeyEvent(secure_field, 1) return: 0
+11-21 08:47:58.910 53168 53168 I C0420C/com.herdr.probe/WMSEvent: DispatchKeyEventCallback: id: 29013, consumed: 0,escTrigger: 0, escDown: 0
+11-21 08:47:59.549 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 28 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=365 texts=1024 glyphs=0 images=1 cells=361 cols=116 rows=28 prepaint_ms=1.73 paint_ms=3.07 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:47:59.556 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:59.556 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:47:59.556 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:47:59.556 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:47:59.556 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:48:00.548 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 29 dirty_rows=27..=27 shaped_rows=3 cached_rows=25 bg_quads=361 texts=1103 glyphs=0 images=1 cells=357 cols=116 rows=28 prepaint_ms=1.93 paint_ms=2.92 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:48:00.552 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:48:00.552 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:48:00.552 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:48:00.552 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:48:00.552 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 08:48:01.547 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 30 dirty_rows=27..=27 shaped_rows=2 cached_rows=26 bg_quads=361 texts=1091 glyphs=0 images=1 cells=357 cols=116 rows=28 prepaint_ms=2.93 paint_ms=2.30 scale=1.8000 cell_w=9.4444 cell_h=21.1111 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 08:48:01.552 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:48:01.552 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 08:48:01.552 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 08:48:01.552 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 08:48:01.552 53168 53168 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 637.7778, 9.444445, 21.111145)) element=(7.78,671.67) size=(1096.22x28.00)

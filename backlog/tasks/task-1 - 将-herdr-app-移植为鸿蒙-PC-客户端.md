@@ -26,12 +26,12 @@ ordinal: 1000
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 herdr-app Rust workspace 可面向 HarmonyOS PC/2in1 构建并启动 GPUI 原生窗口
+- [x] #1 herdr-app Rust workspace 可面向 HarmonyOS PC/2in1 构建并启动 GPUI 原生窗口（1.2：`cargo check --target aarch64-unknown-linux-ohos` 0 error；HAP 66.9 MB 装机启动，真机截图 `backlog/docs/device/1.2-s4-window.jpeg`）
 - [ ] #2 spaces、tabs、split panes、machine 和 command 模型可用，业务代码保持可同步
 - [ ] #3 远端 terminal view 支持 framed stream、VT/ANSI、键盘输入、IME、复制粘贴、滚动和 resize
 - [ ] #4 Ability 重建、后台恢复、远端 core 重启和断线重连保持正确生命周期
 - [ ] #5 真实 HarmonyOS PC/2in1 完成 Mac/Windows 远端验收
-- [ ] #6 文档记录 upstream 同步方式、OHOS 补丁边界、平台限制和验证命令
+- [x] #6 文档记录 upstream 同步方式、OHOS 补丁边界、平台限制和验证命令（`backlog/docs/README.md` 索引 21 篇；`upstream/gpui-sync.md`、`upstream/gpui-ohos-fixes.md`、`device/spike-report.md`、`device/1.2-*.md`）
 <!-- AC:END -->
 
 ## Spec

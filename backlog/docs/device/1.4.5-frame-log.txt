@@ -1,0 +1,41 @@
+# 1.4.5 改尺寸期间的逐帧日志（pid 28229，hilog tag A00000/com.herdr.app/RustStdoutStderr）
+# 采集: hdc shell "hilog -x | grep -E 'frame:|colerr:'"   （frame: 由 src/text/cell_positions.rs 的 report_geometry 打印）
+#
+# 第一段：1223.89x825 拖到 900x600。每掉一列（72 -> 71 -> 70）都跟一帧 all=true、rebuilt=painted，
+# 之后静止帧 rebuilt=0，正文变化帧 rebuilt=1 —— 没有一帧沿用旧宽度的行。
+frame: cols=72 rows=25 painted=25 rebuilt=25 all=true
+colerr: max=0.00 mean=0.00 drift=0.00 over_tol=0 tol=1.00 columns=1040
+frame: cols=72 rows=25 painted=25 rebuilt=0 all=false
+colerr: max=0.00 mean=0.00 drift=0.00 over_tol=0 tol=1.00 columns=1040
+frame: cols=72 rows=25 painted=25 rebuilt=0 all=false
+colerr: max=0.00 mean=0.00 drift=0.00 over_tol=0 tol=1.00 columns=1040
+frame: cols=72 rows=25 painted=25 rebuilt=0 all=false
+colerr: max=0.00 mean=0.00 drift=0.00 over_tol=0 tol=1.00 columns=1040
+frame: cols=72 rows=25 painted=25 rebuilt=1 all=false
+colerr: max=0.00 mean=0.00 drift=0.00 over_tol=0 tol=1.00 columns=1040
+frame: cols=71 rows=25 painted=25 rebuilt=25 all=true
+colerr: max=0.00 mean=0.00 drift=0.00 over_tol=0 tol=1.00 columns=1040
+frame: cols=71 rows=25 painted=25 rebuilt=0 all=false
+colerr: max=0.00 mean=0.00 drift=0.00 over_tol=0 tol=1.00 columns=1040
+frame: cols=71 rows=25 painted=25 rebuilt=1 all=false
+colerr: max=0.00 mean=0.00 drift=0.00 over_tol=0 tol=1.00 columns=1040
+frame: cols=71 rows=25 painted=25 rebuilt=0 all=false
+colerr: max=0.00 mean=0.00 drift=0.00 over_tol=0 tol=1.00 columns=1040
+frame: cols=70 rows=25 painted=25 rebuilt=25 all=true
+colerr: max=0.00 mean=0.00 drift=0.00 over_tol=0 tol=1.00 columns=1040
+frame: cols=70 rows=25 painted=25 rebuilt=0 all=false
+colerr: max=0.00 mean=0.00 drift=0.00 over_tol=0 tol=1.00 columns=1040
+frame: cols=70 rows=25 painted=25 rebuilt=1 all=false
+colerr: max=0.00 mean=0.00 drift=0.00 over_tol=0 tol=1.00 columns=1040
+
+# 第二段：退出时把高度从 25 行收到 24 行（900x600 的定尺帧）
+frame: cols=70 rows=24 painted=24 rebuilt=24 all=true
+frame: cols=70 rows=24 painted=24 rebuilt=0 all=false
+frame: cols=70 rows=24 painted=24 rebuilt=1 all=false
+frame: cols=70 rows=24 painted=24 rebuilt=0 all=false
+
+# 第三段：最大化重启后的 startup 帧与静止帧（95x32 -> 181x67 是重启，不是拖动）
+frame: cols=181 rows=67 painted=67 rebuilt=1 all=false
+frame: cols=181 rows=67 painted=67 rebuilt=0 all=false
+frame: cols=181 rows=67 painted=67 rebuilt=67 all=true
+frame: cols=181 rows=67 painted=67 rebuilt=67 all=true

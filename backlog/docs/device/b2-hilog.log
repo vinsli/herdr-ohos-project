@@ -1,0 +1,354 @@
+11-20 00:39:24.787   664 47731 E C04300/storage_manager/StorageManager: [GetBundleStats:366] StorageStatusManager::GetBundleStats success for pkgName=com.herdr.probe, userId=100, appIndex=0, appSize=17986560, cacheSize=30720, dataSize=454656
+11-20 00:39:24.835  4392  4392 W A01C06/com.ohos.sceneboard/ICON: AppIconCommonEvent --> destroy, bundleName: com.herdr.probe
+11-20 00:39:24.835  4392  4392 W A01B01/com.ohos.sceneboard/HOME: BadgeManager --> unRegisterBadgeListener bundle:com.herdr.probe 0
+11-20 00:39:24.837  4392  4392 W A01C06/com.ohos.sceneboard/ICON: AppIconCommonView --> aboutToDisappear com.herdr.probe.
+11-20 00:39:25.117  1934 23288 E C01120/foundation/BMS: [a92ab1263cce222 27cf9db 0]GetAppClonePreference no record for bundle com.herdr.probe userId 100
+11-20 00:39:25.153  4392  4392 W A04223/com.ohos.sceneboard/SCBMain: [a92ab1263cce222 24da81a 1236e81]startSceneFromOther:{persistentId:123, screenId: 0, bundleInfo:EntryAbility/com.herdr.probe/entry/0, unclearableSession:undefined, callerPersistentId:0, callerAbilityName: , toPersistentId:0, launchType:0, isNewInstance:false, fullScreenStart:false, _windowMode:1, isAppUseControl:undefined, isUnclearableInRecent:undefined, focusedOnShow:true, isAtomicService:falseisStartupInstallFree:false, isNewAppInstance:false, appInstanceKey:}, startMode:1, forceStart:null, forceNewWant:null
+11-20 00:39:25.153  4392  4392 W A04204/com.ohos.sceneboard/WMSScb: [a92ab1263cce222 24da81a 1236e81]ExclusiveChecker --> Check exclusive for bundleName: com.herdr.probe, mode: FULL_SCREEN
+11-20 00:39:25.166  4392  4392 W A0420A/com.ohos.sceneboard/WMSLife: [a92ab1263cce222 24da81a 1236e81]Request scene container session activation, name: EntryAbility/com.herdr.probe/entry/0(persistentId: 123)(containerId: 26) isNewActive: false, isPersist: true, reason: 0
+11-20 00:39:25.167  4392  4392 W A04200/com.ohos.sceneboard/WMS: [a92ab1263cce222 24da81a 1236e81]SCBSCS --> [SCBSCS] border radius from topLeft: 0, topRight: 0, bottomLeft: 0, bottomRight: 0 to 38. reason: init, extra: EntryAbility/com.herdr.probe/entry/0(persistentId: 123)(containerId: 26)
+11-20 00:39:25.167  4392  4392 W A04200/com.ohos.sceneboard/WMS: [a92ab1263cce222 24da81a 1236e81]SCBSCS --> [SCBSCS] sceneAlpha from 0 to 1. reason: init, extra: EntryAbility/com.herdr.probe/entry/0(persistentId: 123)(containerId: 26)
+11-20 00:39:25.167  4392  4392 W A01B01/com.ohos.sceneboard/HOME: [a92ab1263cce222 24da81a 1236e81]PageDesktopModel: findTransitionController shortcutId empty bundleName:com.herdr.probe
+11-20 00:39:25.167  4392  4392 W A01B01/com.ohos.sceneboard/HOME: [a92ab1263cce222 24da81a 1236e81]PageDesktopModel: findTransitionController bundleName: com.herdr.probe, abilityName: EntryAbility, startType: 0, formCardId: undefined, cardId: undefined, extraId: undefined, appIndex: 0, shortcutId: undefined, appInstanceKey: %{public}s
+11-20 00:39:25.167  4392  4392 W A04444/com.ohos.sceneboard/WMSOTHER: [a92ab1263cce222 24da81a 1236e81]SCBTM --> Find controller success ? false, findData: {"bundleName":"com.herdr.probe","abilityName":"EntryAbility","appIndex":0,"appIconId":"","iconRadius":0,"appIconNumber":0,"startAppType":0,"appInstanceKey":"","screenId":0,"isOpenFolder":false}
+11-20 00:39:25.167  4392  4392 W A04444/com.ohos.sceneboard/WMSOTHER: [a92ab1263cce222 24da81a 1236e81]SCBTM --> Find controller success ? false, findData: {"bundleName":"com.herdr.probe","abilityName":"EntryAbility","appIndex":0,"appIconId":"","iconRadius":0,"appIconNumber":0,"startAppType":0,"appInstanceKey":"","screenId":0,"isOpenFolder":false}
+11-20 00:39:25.167  4392  4392 W A04444/com.ohos.sceneboard/WMSOTHER: [a92ab1263cce222 24da81a 1236e81]SCBTM --> Find controller success ? false, findData: {"bundleName":"com.herdr.probe","abilityName":"EntryAbility","appIndex":0,"appIconId":"","iconRadius":0,"appIconNumber":0,"startAppType":2,"appInstanceKey":"","screenId":0,"isOpenFolder":false}
+11-20 00:39:25.167  4392  4392 W A04444/com.ohos.sceneboard/WMSOTHER: [a92ab1263cce222 24da81a 1236e81]SCBTM --> Find controller success ? false, findData: {"bundleName":"com.herdr.probe","abilityName":"EntryAbility","appIndex":0,"appIconId":"","iconRadius":0,"appIconNumber":0,"startAppType":2,"appInstanceKey":"","screenId":0,"isOpenFolder":false}
+11-20 00:39:25.167  4392  4392 E A04200/com.ohos.sceneboard/WMS: [a92ab1263cce222 24da81a 1236e81]SCBSCS --> initCompanionIconInfo com.herdr.probe,EntryAbility without transitionController
+11-20 00:39:25.167  4392  4392 W A04200/com.ohos.sceneboard/WMS: [a92ab1263cce222 24da81a 1236e81]SCBSCS --> initCompanionIconInfo companionIconInfo: com.herdr.probe, EntryAbility, entry, iconId: undefined; persistentId: 123
+11-20 00:39:25.172 16889 16889 E C02C11/com.herdr.probe/APPSPAWN: [appspawn_isolate.c:219]ioctl ADD_ISOLATE_DIR_CMD fail, errno 22
+11-20 00:39:25.172 16889 16889 E C02C11/com.herdr.probe/APPSPAWN: [appspawn_isolate.c:249]Failed to set isolate dir, ret 218103808
+11-20 00:39:25.175  4392  4392 W C0393B/com.ohos.sceneboard/AceWindowScene: [a92ab1263cce222 10bdfab 24da81a][(100000:100000:scope)] OnAttachToFrameNode id: 123, node id: 13849, name: com.herdr.probe, state: 0, in recents: 0, appLockControl: 0, prelaunch: 0, isGamePrelaunch: 0, sessionHasPersistentSnapshot: 0
+11-20 00:39:25.180 16889 16889 W C02C11/com.herdr.probe/APPSPAWN: errno:2 bind mount /chip_prod/lib64/passthrough to /mnt/sandbox/100/com.herdr.probe/chip_prod/lib64/passthrough
+11-20 00:39:25.181 16889 16889 W C02C11/com.herdr.probe/APPSPAWN: check dir /data/app/el1/public/aot_compiler/ark_cache/com.herdr.probe failed,strerror:No such file or directory
+11-20 00:39:25.182 16889 16889 W C02C11/com.herdr.probe/APPSPAWN: errno:2 bind mount /data/app/el1/bundle/100/hnp/com.herdr.probe to /mnt/sandbox/100/com.herdr.probe/data/app
+11-20 00:39:25.182 16889 16889 W C02C11/com.herdr.probe/APPSPAWN: check dir /data/app/el1/bundle/100/hnp/com.herdr.probe failed,strerror:No such file or directory
+11-20 00:39:25.183 16889 16889 W C02C11/com.herdr.probe/APPSPAWN: errno:2 bind mount /data/preload/app to /mnt/sandbox/100/com.herdr.probe/data/preload/app
+11-20 00:39:25.183 16889 16889 W C02C11/com.herdr.probe/APPSPAWN: errno:2 bind mount /data/app/el1/bundle/100/hnp/com.herdr.probe to /mnt/sandbox/100/com.herdr.probe/data/app
+11-20 00:39:25.183 16889 16889 W C02C11/com.herdr.probe/APPSPAWN: check dir /data/app/el1/bundle/100/hnp/com.herdr.probe failed,strerror:No such file or directory
+11-20 00:39:25.183 16889 16889 E C02C11/com.herdr.probe/APPSPAWN: [sandbox_common.cpp:719]read mount config failed, app name is com.herdr.probe
+11-20 00:39:25.186  4392  4392 W A01B01/com.ohos.sceneboard/HOME: [a92ab1263cce222 10bdfab 24da81a]BadgeManager --> registerBadgeListener bundle:com.herdr.probe 0
+11-20 00:39:25.186 16889 16889 E C05A06/com.herdr.probe/CODE_SIGN: [XpmIoctl]:Ioctl cmd 40087803 failed: Invalid argument (ignore)
+11-20 00:39:25.188  4392  4392 W A01C06/com.ohos.sceneboard/ICON: [a92ab1263cce222 10bdfab 24da81a]AppIconCommonView --> isShowInstallImage, bundleName:com.herdr.probe, itemShow:false
+11-20 00:39:25.189  4392  4392 E A01C06/com.ohos.sceneboard/ICON: [a92ab1263cce222 10bdfab 24da81a]AppIconCommonEvent --> get image error: Failed to create image loader., bunldName: com.herdr.probe, isOuterDesktop: false!
+11-20 00:39:25.194 16889 16913 W C057C1/com.herdr.probe/IPCWorkThread: ThreadHandler: proto:0 policy:1 name:OS_IPC_0_16913 invoker:2048995328
+11-20 00:39:25.195 16889 16914 W C057C1/com.herdr.probe/IPCWorkThread: ThreadHandler: proto:0 policy:0 name:OS_IPC_1_16914 invoker:1973818752
+11-20 00:39:25.201 16889 16917 W C057C1/com.herdr.probe/IPCWorkThread: ThreadHandler: proto:0 policy:0 name:OS_IPC_2_16917 invoker:2049001728
+11-20 00:39:25.201 16889 16919 W C057C1/com.herdr.probe/IPCWorkThread: ThreadHandler: proto:0 policy:0 name:OS_IPC_3_16919 invoker:1969527808
+11-20 00:39:25.201 16889 16889 E C01317/com.herdr.probe/AppKit: [MTHRD4392]Non-debug version application
+11-20 00:39:25.205 16889 16889 E C01321/com.herdr.probe/JsRuntime: [js_runtime.cpp993]verify access token failed: -1
+11-20 00:39:25.208 16889 16889 E C03F00/com.herdr.probe/ArkCompiler: [ecmascript] PandaFileSnapshotInterfaces::ReadCrossBundleHspInfo failed
+11-20 00:39:25.213 16889 16889 W C01321/com.herdr.probe/JsRuntime: [CSM161]disCon
+11-20 00:39:25.214 16889 16889 W C01E00/com.herdr.probe/ResourceManager: update userId, currentUserId_= 0, userId= 100
+11-20 00:39:25.215 16889 16920 W C01653/com.herdr.probe/NativePreferences: LoadFromDisk: The settingXml /***/el1/***/i18*** load failed.
+11-20 00:39:25.217  4392  4392 W A01B00/com.ohos.sceneboard/SCB: [a92ab1263cce222 1a0da36 16a62ac]BundleManagerFwk --> getIconResourceFromFwk for com.herdr.probe entry undefined 0 false undefined undefined begin
+11-20 00:39:25.218  4392 13312 W A01B00/com.ohos.sceneboard/SCB: BundleManagerFwk --> getIconResource from bms getBundleResourceInfo for com.herdr.probe 0
+11-20 00:39:25.218 16889 16889 W C01301/com.herdr.probe/Ability: [resource_config_helper.cpp193]invalid source:
+11-20 00:39:25.218 16889 16889 W C01301/com.herdr.probe/Ability: [resource_config_helper.cpp193]invalid source:
+11-20 00:39:25.218 16889 16889 E C03D00/com.herdr.probe/JSLEAK_WATCHER_TS: user mode release hap is not allow
+11-20 00:39:25.219  4392 13312 W A01B00/com.ohos.sceneboard/SCB: GraphicUtils --> getHdsIcon bundleName: com.herdr.probe
+11-20 00:39:25.220  4392 13312 W A01B00/com.ohos.sceneboard/SCB: GraphicUtils --> com.herdr.probe - getHdsIcon, size: (64, 64), pixelFormat: 4, leftTopPixel is transparent: false, 235-99-37-255
+11-20 00:39:25.220  4392 13312 W C03960/com.ohos.sceneboard/HDS: [91]Mask size {512, 512}, bundleName: com.herdr.probe
+11-20 00:39:25.221 16889 16889 W C01317/com.herdr.probe/AppKit: [JAS1032]null stage
+11-20 00:39:25.221 16889 16889 W C01317/com.herdr.probe/AppKit: [JAS254]Not found AbilityStage.js
+11-20 00:39:25.221 16889 16889 W C01317/com.herdr.probe/AppKit: [JAS349]Not found AbilityStage.js
+11-20 00:39:25.230  4392 13312 W A01B00/com.ohos.sceneboard/SCB: GraphicUtils --> combinePic from HdsIcon, bundleName: com.herdr.probe, iconSizeOfGrid: 106.66666949236841, hasBorder: false
+11-20 00:39:25.236  4392  4392 W A01B00/com.ohos.sceneboard/SCB: BundleManagerFwk --> getIconResourceFromFwk for com.herdr.probe entry undefined  0 false  undefined undefined end
+11-20 00:39:25.236  4392  4392 W A01B00/com.ohos.sceneboard/SCB: MemoryCache --> setCacheIconPicTypeToMemory: cacheKey com.herdr.probe#entry0 iconType normal, foregroundLength:undefined, backgroundLength:undefined, combinePicLength:9470
+11-20 00:39:25.236  4392  4392 W A01B00/com.ohos.sceneboard/SCB: IconResourceManager: combinePicSrc is empty: false, bundleName: com.herdr.probe, combinePicLength:9470, lastClearAppResourceCacheTag:None
+11-20 00:39:25.250 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getForegroundApplications
+11-20 00:39:25.250 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: killProcessWithAccount
+11-20 00:39:25.251 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getBatteryStats
+11-20 00:39:25.251 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getHardwareUnitPowerPercent
+11-20 00:39:25.258 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: createA2dpSrcProfile
+11-20 00:39:25.260 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getState
+11-20 00:39:25.261 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getLocalName
+11-20 00:39:25.261 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getPairState
+11-20 00:39:25.261 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getPairedDevices
+11-20 00:39:25.261 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getProfileConnectionState
+11-20 00:39:25.261 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getRemoteDeviceName
+11-20 00:39:25.261 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getExternalStorageDir
+11-20 00:39:25.261 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getUserDesktopDir
+11-20 00:39:25.261 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getUserDocumentDir
+11-20 00:39:25.261 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getUserDownloadDir
+11-20 00:39:25.261 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getUserHomeDir
+11-20 00:39:25.262  1914  1914 E C00102/bluetooth_service/bt_ipc_host_stub: [-1](OnRemoteRequest)[PERMISSION] failed. code(77), callingName(com.herdr.probe)
+11-20 00:39:25.262 16889 16889 W C03F04/com.herdr.probe/MMG: [NMM:1466] Name mismatch: file.photoAccessHelperNative != file.photoAccessHelper
+11-20 00:39:25.264 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getPhotoAccessHelper
+11-20 00:39:25.269 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getCurrentLocation
+11-20 00:39:25.269 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getLastLocation
+11-20 00:39:25.269 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: on
+11-20 00:39:25.269 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: createAudioCapturer
+11-20 00:39:25.269 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getAudioManager
+11-20 00:39:25.269 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: createAVRecorder
+11-20 00:39:25.269 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: createAudioPlayer
+11-20 00:39:25.269 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getDeviceIds
+11-20 00:39:25.272 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getAddressesByName
+11-20 00:39:25.272 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getAllNets
+11-20 00:39:25.272 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getConnectionProperties
+11-20 00:39:25.272 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getDefaultNet
+11-20 00:39:25.272 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getNetCapabilities
+11-20 00:39:25.279 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: dialCall
+11-20 00:39:25.279 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getCallWaitingStatus
+11-20 00:39:25.281 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: addSimMessage
+11-20 00:39:25.281 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: delSimMessage
+11-20 00:39:25.281 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getAllSimMessages
+11-20 00:39:25.281 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getSmscAddr
+11-20 00:39:25.281 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: sendMessage
+11-20 00:39:25.281 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: sendShortMessage
+11-20 00:39:25.281 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: setSmscAddr
+11-20 00:39:25.282 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getAuthInstance
+11-20 00:39:25.282 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getAuthenticator
+11-20 00:39:25.282 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getUserAuthInstance
+11-20 00:39:25.285 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getCandidateConfigs
+11-20 00:39:25.285 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getCountryCode
+11-20 00:39:25.285 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getDeviceMacAddress
+11-20 00:39:25.285 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getIpInfo
+11-20 00:39:25.285 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getIpv6Info
+11-20 00:39:25.285 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getLinkedInfo
+11-20 00:39:25.285 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getScanAlwaysAllowed
+11-20 00:39:25.285 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getScanResults
+11-20 00:39:25.285 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getScanResultsSync
+11-20 00:39:25.285 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getSignalLevel
+11-20 00:39:25.285 16889 16889 E C02F36/com.herdr.probe/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getSupportedFeatures
+11-20 00:39:25.287 52534 52582 W C02100/large_model_engine/AI_LLM_SERVICE: [(OnForegroundApplicationChanged)]this appName is foreground Resume : [com.herdr.probe] 
+11-20 00:39:25.290 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe ability created
+11-20 00:39:25.290 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe debug layer: false
+11-20 00:39:25.295 16889 16889 W A00000/com.herdr.probe/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-20 00:39:25.298 16889 16889 E C01332/com.herdr.probe/UIAbility: [ui_ability_impl.cpp364]hasSaveData_: false
+11-20 00:39:25.298 16889 16889 W C01332/com.herdr.probe/UIAbility: [JUA1378]formatRegex: []
+11-20 00:39:25.298 16889 16971 E C01400/com.herdr.probe/OpenGLWrapper: Failed to find system config path
+11-20 00:39:25.298 16889 16971 E C01400/com.herdr.probe/OpenGLWrapper: LoadLayers failed.
+11-20 00:39:25.298 16889 16971 E C01400/com.herdr.probe/OpenGLWrapper: EglWrapperLayer Init Failed.
+11-20 00:39:25.300 16889 16889 E C04200/com.herdr.probe/WMS: SetWindowType: permission denied!
+11-20 00:39:25.301 16889 16889 W C0420A/com.herdr.probe/WMSLife: IsWindowSessionInvalid: id: 0 state_: 0
+11-20 00:39:25.301 16889 16889 W C04200/com.herdr.probe/WindowSceneSessionImpl: AdjustWindowAnimationFlag: session invalid!
+11-20 00:39:25.304 16889 16971 W C057C1/com.herdr.probe/BrokerRegistration: Unregister: libgame_acc_sched_client.z.so is dlclosed
+11-20 00:39:25.306 16889 16913 W C04208/com.herdr.probe/WMSLayout: NotifySingleHandTransformChange: id:123, uiContent is nullptr
+11-20 00:39:25.308 16889 16971 E C01400/com.herdr.probe/OpenGLWrapper: EglWrapperHookLayer init Failed!
+11-20 00:39:25.309 16889 16971 E C01400/com.herdr.probe/OpenGLWrapper: invalid display pointer.
+11-20 00:39:25.309 16889 16971 E C01400/com.herdr.probe/OpenGLWrapper: EGLDislay is invalid.
+11-20 00:39:25.309 16889 16971 W C01400/com.herdr.probe/OpenGLWrapper: ThreadPrivateDataCtl::SetError error = 12296.
+11-20 00:39:25.310 16889 16889 E C03900/com.herdr.probe/ACE_UIContent: [243]UIContent Can not set empty ui correction config!
+11-20 00:39:25.310 16889 16971 W C01409/com.herdr.probe/APS_MANAGER: redo Connect
+11-20 00:39:25.311 16889 16971 E C01409/com.herdr.probe/APS_MANAGER: [ApsManagerProxy::RegCommonCallback] return params error
+11-20 00:39:25.311 16889 16971 W C01409/com.herdr.probe/APS_MANAGER: RegCommonCallbackInner Register callback failed, delete callback
+11-20 00:39:25.311 16889 16971 E C01409/com.herdr.probe/APS_MANAGER: ApsGameFpsController::RegisterGameFpsListener delete callback
+11-20 00:39:25.317 16889 16889 W C04217/com.herdr.probe/WMSAttribute: ConnectServer: noload fail: libark_connect_inspector.z.so
+11-20 00:39:25.317 16889 16889 W C04217/com.herdr.probe/WMSAttribute: RegisterGetWMSWindowListCallback: callback has registered
+11-20 00:39:25.317 16889 16889 W C04218/com.herdr.probe/WMSPc: UpdateSidebarBlurStyleWhenColorModeChange: RSAnimatableProperty is null
+11-20 00:39:25.317 16889 16889 E C04200/com.herdr.probe/WMS: singleton_container.cpp GetSingleton: cant get OHOS::Rosen::WindowInfoReporter
+11-20 00:39:25.318 16889 16889 W A00000/com.herdr.probe/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-20 00:39:25.320 16889 16889 W C04201/com.herdr.probe/DMS: OnDisplayInfoChange: data is not changed.
+11-20 00:39:25.320 16889 16889 W C04200/com.herdr.probe/WindowSessionImpl: UpdateViewportConfig: uiContent is null!
+11-20 00:39:25.322  1102 13202 E C01723/resource_schedule_service/APP_NAP: [a92ab2263d4e6ba 0 0]appId:com.herdr.probe_BN9i24C5mafG1ToxP3f4b9wd/zgZ9cpJTkqUIaAoB+vB67Obda94YDf5g3QZ2s9lgy13LN4BTTVNRZokcFNVGuw= is not in system exemption list
+11-20 00:39:25.322 16889 16913 E C0420A/com.herdr.probe/WMSLife: NotifyUIExtHostRectChangeInGlobalDisplayListeners: uiContent is null
+11-20 00:39:25.322 16889 16913 W C04208/com.herdr.probe/WMSLayout: NotifySingleHandTransformChange: id:123, uiContent is nullptr
+11-20 00:39:25.323 16889 16889 W C04201/com.herdr.probe/DMS: OnDisplayInfoChange: data is not changed.
+11-20 00:39:25.325 16889 16889 E C01651/com.herdr.probe/data_share_manager_impl: RegisterClientDeathObserver: RegisterClientDeathObserver failed, bundleName is com.herdr.probe
+11-20 00:39:25.325 16889 16889 E C01651/com.herdr.probe/data_share_manager_impl: GetDataShareServiceProxy: RegisterClientDeathObserver failed
+11-20 00:39:25.325  9334  9736 E C04170/distributedsched/DSched_Service: DMSContinueSendMgr::SendContinueBroadcast CheckBroadcastCondition FOCUSED failed! status: [ missionId: 123 bundleName: com.herdr.probe moduleName: entry abilityName: EntryAbility isContinuable: 0 launchFlag: 0 isFocused: 1 continueState: 0 ]
+11-20 00:39:25.325 16889 16913 E C01651/com.herdr.probe/data_share_manager_impl: RegisterClientDeathObserver: RegisterClientDeathObserver failed, bundleName is 
+11-20 00:39:25.325 16889 16913 E C01651/com.herdr.probe/data_share_manager_impl: GetDataShareServiceProxy: RegisterClientDeathObserver failed
+11-20 00:39:25.325  9334  9741 E C04170/distributedsched/DSched_Service: DMSContinueRecomMgr::PublishContinueRecommend CheckBroadcastCondition FOCUSED failed! status: [ missionId: 123 bundleName: com.herdr.probe moduleName: entry abilityName: EntryAbility isContinuable: 0 launchFlag: 0 isFocused: 1 continueState: 0 ]
+11-20 00:39:25.326 16889 16889 E C01301/com.herdr.probe/Ability: [page_config_manager.cpp62]configJson_ is empty
+11-20 00:39:25.327 16889 16971 W A00000/com.herdr.probe/gpui_ohos::ohos::wgpu_context: Dual-source blending not available on this GPU. Subpixel text antialiasing will be disabled.
+11-20 00:39:25.328 16889 16889 W A00000/com.herdr.probe/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-20 00:39:25.329 16889 16889 E C04200/com.herdr.probe/IMockSessionManager: [nodict]Read result failed, code is: 4.
+11-20 00:39:25.330 16889 16889 E C04200/com.herdr.probe/IMockSessionManager: [nodict]Read result failed, code is: 4.
+11-20 00:39:25.330 16889 16913 E C0420A/com.herdr.probe/WMSLife: NotifyUIExtHostRectChangeInGlobalDisplayListeners: uiContent is null
+11-20 00:39:25.331 16889 16913 W C04201/com.herdr.probe/DMS: OnDisplayInfoChange: data is not changed.
+11-20 00:39:25.333  1102 13202 E C01723/resource_schedule_service/APP_NAP: [a92ab9263d51358 0 0]appId:com.herdr.probe_BN9i24C5mafG1ToxP3f4b9wd/zgZ9cpJTkqUIaAoB+vB67Obda94YDf5g3QZ2s9lgy13LN4BTTVNRZokcFNVGuw= is not in system exemption list
+11-20 00:39:25.333 16889 16889 E C03900/com.herdr.probe/Ace: [(-2:-1:undefined)] ConfigParserBase read system file failed
+11-20 00:39:25.333 16889 16889 W C03900/com.herdr.probe/Ace: [(-2:-1:undefined)] ArkUiFeatureParamManager failed to load xml file
+11-20 00:39:25.333 16889 16889 E C03900/com.herdr.probe/Ace: [(-2:-1:undefined)] ConfigParserBase read system UI correction config file failed
+11-20 00:39:25.333 16889 16889 W C03900/com.herdr.probe/Ace: [(-2:-1:undefined)] ArkUiFeatureParamManager failed to load UI correction config file
+11-20 00:39:25.333 16889 16997 W C057C1/com.herdr.probe/IPCWorkThread: ThreadHandler: proto:0 policy:0 name:OS_IPC_4_16997 invoker:2049999744
+11-20 00:39:25.333 16889 16914 W C04201/com.herdr.probe/DMS: OnDisplayInfoChange: data is not changed.
+11-20 00:39:25.340 52534 52582 W C02100/large_model_engine/AI_LLM_SERVICE: [(OnForegroundApplicationChanged)]this appName is foreground Resume : [com.herdr.probe] 
+11-20 00:39:25.342   988  1665 E C03D00/utils_base: Failed to remove root dir: /dev/memcg/100/com.herdr.probe_20020206: Resource busy 
+11-20 00:39:25.342   988  1665 E C02699/memmgrservice/MM: RemoveDirRecursively (Resource busy)remove(/dev/memcg/100/com.herdr.probe_20020206) fail
+11-20 00:39:25.344 16889 16889 W C03900/com.herdr.probe/Ace: [(-2:-1:undefined)] FeatureManager get config failed, key:UICorrectionStrategy ret:1
+11-20 00:39:25.344 16889 16889 W C03900/com.herdr.probe/Ace: [(-2:-1:undefined)] FeatureParamManager get UICorrectionStrategy from FeatureManager failed
+11-20 00:39:25.350 16889 16889 W C03900/com.herdr.probe/Ace: [(100000:100000:scope)] Invalid config:zh_CN-long-notround-horizontal-dark-tablet-xhdpi
+11-20 00:39:25.351 16889 16889 E C03934/com.herdr.probe/AceUIEvent: [(100000:100000:scope)] AceTransform load failed: Error loading shared library /system/lib64/libtransform_interaction_ext.z.so: No such file or directory
+11-20 00:39:25.351 16889 16889 W C03900/com.herdr.probe/Ace: [(100000:100000:scope)] not found systemTheme in HapModuleInfo, loading default OHOS_THEME
+11-20 00:39:25.351 16889 16889 W C03900/com.herdr.probe/Ace: [(100000:100000:scope)] GetAsset failed: resources/styles/default.json
+11-20 00:39:25.358 16889 16889 E C03952/com.herdr.probe/AceAppBar: [(100000:100000:scope)] read abc file success!
+11-20 00:39:25.362 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains icon_primary!
+11-20 00:39:25.362 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains icon_on_primary!
+11-20 00:39:25.362 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains interactive_hover!
+11-20 00:39:25.362 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains interactive_click!
+11-20 00:39:25.362 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains warning!
+11-20 00:39:25.362 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains window_left_screen!
+11-20 00:39:25.362 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains window_right_screen!
+11-20 00:39:25.362 16889 16889 E C03952/com.herdr.probe/AceAppBar: [(100000:100000:scope)] read abc file success!
+11-20 00:39:25.364 16889 16889 E C03952/com.herdr.probe/AceAppBar: [(100000:100000:scope)] read abc file success!
+11-20 00:39:25.368 16889 16889 W C02510/com.herdr.probe/load_hdi: OpenHdiServiceImpl failed to get symbol of 'MapperImplRelease', do_dlsym failed: Symbol not found: MapperImplRelease, version: null so=/vendor/lib64/passthrough/libmapper_service_1.3.z.so
+11-20 00:39:25.369 16889 16889 W C02510/com.herdr.probe/load_hdi: OpenHdiServiceImpl failed to get symbol of 'MetadataImplRelease', do_dlsym failed: Symbol not found: MetadataImplRelease, version: null so=/vendor/lib64/chipsetsdk/libmetadata_service_1.1.z.so
+11-20 00:39:25.374 16889 16889 W C03900/com.herdr.probe/Ace: [(100000:100000:scope)] GetAsset failed: manifest.json
+11-20 00:39:25.376 16889 16889 E C057C2/com.herdr.probe/IPCObjectProxy: PrintErrorDetailedInfo: failed, handle:0 error:7 desc:*.accessToken proxy:1974238592 time:97055949352031
+11-20 00:39:25.376 16889 16889 E C02D66/com.herdr.probe/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-20 00:39:25.377 16889 16889 W A00000/com.herdr.probe/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-20 00:39:25.378 16889 16889 W A00000/com.herdr.probe/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-20 00:39:25.379 16889 16889 W A00000/com.herdr.probe/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-20 00:39:25.379 16889 16889 W A00000/com.herdr.probe/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-20 00:39:25.379 16889 16889 W A00000/com.herdr.probe/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-20 00:39:25.379 16889 16889 W A00000/com.herdr.probe/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-20 00:39:25.379 16889 16889 W A00000/com.herdr.probe/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-20 00:39:25.380 16889 16889 W C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] Current focus view can not found!
+11-20 00:39:25.385 16889 16889 E C02B3F/com.herdr.probe/VIDEOPROCESSENGINE: [nodict][video_processing_client.cpp][GetFeatureParameter 100] proxy is null!
+11-20 00:39:25.385 16889 16889 W C01409/com.herdr.probe/APS_MANAGER: redo Connect
+11-20 00:39:25.386 16889 16889 W A00000/com.herdr.probe/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-20 00:39:25.390  1102 13196 W C01727/resource_schedule_service/SceneRecognizeExt: [a92ab6263d5f567 0 0][HandlePageReport]smart scan get config page info error, bundleName: com.herdr.probe
+11-20 00:39:25.393 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style 125829872 not contains image_pattern!
+11-20 00:39:25.394 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style 125829872 not contains app_theme_pattern!
+11-20 00:39:25.394 16889 16889 W C01E00/com.herdr.probe/ResourceManager: by id=125835722 limitPaths is empty
+11-20 00:39:25.394 16889 16889 E C01E00/com.herdr.probe/ResourceManager: ref <private> id not found
+11-20 00:39:25.394 16889 16889 W C01E00/com.herdr.probe/ResourceManager: by id=125835722 limitPaths is empty
+11-20 00:39:25.394 16889 16889 E C01E00/com.herdr.probe/ResourceManager: ref <private> id not found
+11-20 00:39:25.394 16889 16889 W C03937/com.herdr.probe/AceResource: [(100000:100000:scope)] Get pattern by name error, name=app_theme_pattern, bundleName: com.herdr.probe, moduleName: entry
+11-20 00:39:25.394 16889 16889 W C01E00/com.herdr.probe/ResourceManager: by id=125835722 limitPaths is empty
+11-20 00:39:25.394 16889 16889 E C01E00/com.herdr.probe/ResourceManager: ref <private> id not found
+11-20 00:39:25.394 16889 16889 W C01E00/com.herdr.probe/ResourceManager: by id=125835722 limitPaths is empty
+11-20 00:39:25.394 16889 16889 E C01E00/com.herdr.probe/ResourceManager: ref <private> id not found
+11-20 00:39:25.394 16889 16889 W C03937/com.herdr.probe/AceResource: [(100000:100000:scope)] Get pattern by name error, name=app_theme_pattern
+11-20 00:39:25.394 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style app_theme_pattern not contains app_theme_drag_distancethreshold!
+11-20 00:39:25.395 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style text_pattern not contains linear_split_child_min_size!
+11-20 00:39:25.395 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style text_pattern not contains menu_celia_ask_is_support!
+11-20 00:39:25.399 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style select_pattern not contains text_font_family_regular!
+11-20 00:39:25.399 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style select_pattern not contains menu_default_width!
+11-20 00:39:25.399 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style select_pattern not contains menu_min_width!
+11-20 00:39:25.399 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style select_pattern not contains menu_max_width!
+11-20 00:39:25.399 16889 16889 W C03926/com.herdr.probe/AceTheme: [(100000:100000:scope)] style select_pattern not contains menu_max_width_ratio!
+11-20 00:39:25.403 16889 16889 W C03F04/com.herdr.probe/MMG: [NMM:1439]key:default/ First: failed Error loading shared library lib.so: No such file or directory.Second: load module default/ failed..load  failed
+11-20 00:39:25.403 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe content rect: x=0 y=67 width=2002 height=1268
+11-20 00:39:25.430 16889 17086 E C01490/com.herdr.probe/HW_GPU_CPL: [nodict]sched_setscheduler set FIFO failed!
+11-20 00:39:25.518 16889 16997 W C01810/com.herdr.probe/SA_CLIENT: OnLoadSaSucInner SA:66134 spend 0ms
+11-20 00:39:25.728 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe window created
+11-20 00:39:25.728 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe scroll timer started (every 1s)
+11-20 00:39:25.728 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe font choice: candidates=["Noto Sans Mono", "Noto Sans Mono CJK SC", "DejaVu Sans Mono", "HarmonyOS Sans SC", "FZHeiT-SC", "Noto Sans CJK SC", "JetBrains Mono", "monospace"] picked=None mono_like=[] total_fonts=0
+11-20 00:39:25.737 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe font resolved: family="Noto Sans Mono" font_id=FontId(0) advances=[('i', 9.6), ('M', 9.6), ('W', 9.6), ('.', 9.6), ('0', 9.6)] monospace=true
+11-20 00:39:25.737 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe fit: ratio_w=0.6000 line_ratio=1.3620 by_width=23.00 by_height=19.23 font_size=19 available=1104.2x628.4
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe grid "01234567890123456789012345678901234567890123456789012345678901234567890123456789": runs=1 glyphs=80 width=933.3334 width_dev=1680.00 expected_dev=1680.00 max_pos_err_dev=0.0000 worst=[] is_emoji=[false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false]
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe grid "A你B🙂C": runs=1 glyphs=5 width=81.6667 width_dev=147.00 expected_dev=147.00 max_pos_err_dev=0.0000 worst=[] is_emoji=[false, false, false, false, false]
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe glyph '你' u+4f60: advance_dev=34.20 cells=1.6286 shaped_glyphs=1 glyph_ids=[7824] is_emoji=[false] notdef=false runs=1 fallback_font=Some(FontId(1))
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe glyph '🙂' u+1f642: advance_dev=42.58 cells=2.0278 shaped_glyphs=1 glyph_ids=[923] is_emoji=[true] notdef=false runs=1 fallback_font=Some(FontId(2))
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe metrics: font="Noto Sans Mono" font_id=FontId(0) font_size=19.00 scale=1.8000 em_dev=34.0 cell_w=11.6667 cell_h=26.1111 cell_w_dev=21.0 cell_h_dev=47.0 asc_dev=36.56 desc_dev=-10.02 advance_of=' '
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe metrics: grid_w=933.33 grid_h=626.67 window_w=1112.22 window_h=704.44 80cell_minus_window=-178.89 shaped80_dev=1641.60 expected80_dev=1680.00 drift_dev=-38.40 drift_per_col=-0.4800 cjk_adv_dev=34.20 cjk_over_cell=1.6286 emoji_adv_dev=42.58
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=0 x=85.556 x_dev=154.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=1 x=97.222 x_dev=175.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=2 x=108.889 x_dev=196.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=3 x=120.556 x_dev=217.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=4 x=132.222 x_dev=238.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=5 x=143.889 x_dev=259.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=6 x=155.556 x_dev=280.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=7 x=167.222 x_dev=301.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=8 x=178.889 x_dev=322.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=9 x=190.556 x_dev=343.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=10 x=202.222 x_dev=364.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=11 x=213.889 x_dev=385.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=12 x=225.556 x_dev=406.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=13 x=237.222 x_dev=427.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=14 x=248.889 x_dev=448.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=15 x=260.556 x_dev=469.00 frac=1.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=16 x=272.222 x_dev=490.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=17 x=283.889 x_dev=511.00 frac=0.0000
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=18 x=295.556 x_dev=532.00 frac=0.9999
+11-20 00:39:25.738 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=19 x=307.222 x_dev=553.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=20 x=318.889 x_dev=574.00 frac=0.0001
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=21 x=330.556 x_dev=595.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=22 x=342.222 x_dev=616.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=23 x=353.889 x_dev=637.00 frac=0.0001
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=24 x=365.556 x_dev=658.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=25 x=377.222 x_dev=679.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=26 x=388.889 x_dev=700.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=27 x=400.556 x_dev=721.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=28 x=412.222 x_dev=742.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=29 x=423.889 x_dev=763.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=30 x=435.556 x_dev=784.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=31 x=447.222 x_dev=805.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=32 x=458.889 x_dev=826.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=33 x=470.556 x_dev=847.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=34 x=482.222 x_dev=868.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=35 x=493.889 x_dev=889.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=36 x=505.556 x_dev=910.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=37 x=517.222 x_dev=931.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=38 x=528.889 x_dev=952.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=39 x=540.556 x_dev=973.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=40 x=552.222 x_dev=994.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=41 x=563.889 x_dev=1015.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=42 x=575.556 x_dev=1036.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=43 x=587.222 x_dev=1057.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=44 x=598.889 x_dev=1078.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=45 x=610.556 x_dev=1099.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=46 x=622.222 x_dev=1120.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=47 x=633.889 x_dev=1141.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=48 x=645.556 x_dev=1162.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=49 x=657.222 x_dev=1183.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=50 x=668.889 x_dev=1204.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=51 x=680.556 x_dev=1225.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=52 x=692.222 x_dev=1246.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=53 x=703.889 x_dev=1267.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=54 x=715.556 x_dev=1288.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=55 x=727.222 x_dev=1309.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=56 x=738.889 x_dev=1330.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=57 x=750.556 x_dev=1351.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=58 x=762.222 x_dev=1372.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=59 x=773.889 x_dev=1393.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=60 x=785.556 x_dev=1414.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=61 x=797.222 x_dev=1435.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=62 x=808.889 x_dev=1456.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=63 x=820.556 x_dev=1477.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=64 x=832.222 x_dev=1498.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=65 x=843.889 x_dev=1519.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=66 x=855.556 x_dev=1540.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=67 x=867.222 x_dev=1561.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=68 x=878.889 x_dev=1582.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=69 x=890.556 x_dev=1603.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=70 x=902.222 x_dev=1624.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=71 x=913.889 x_dev=1645.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=72 x=925.556 x_dev=1666.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=73 x=937.222 x_dev=1687.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=74 x=948.889 x_dev=1708.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=75 x=960.556 x_dev=1729.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=76 x=972.222 x_dev=1750.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=77 x=983.889 x_dev=1771.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=78 x=995.556 x_dev=1792.00 frac=0.9999
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=79 x=1007.222 x_dev=1813.00 frac=0.0000
+11-20 00:39:25.739 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe col=80 x=1018.889 x_dev=1834.00 frac=0.0000
+11-20 00:39:25.765 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 0 dirty_rows=0..=23 shaped_rows=24 cached_rows=0 bg_quads=324 texts=909 images=1 cells=321 prepaint_ms=19.23 paint_ms=7.09 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:25.765 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe app activated
+11-20 00:39:25.781 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 1 dirty_rows=0..=23 shaped_rows=0 cached_rows=24 bg_quads=324 texts=909 images=1 cells=321 prepaint_ms=0.86 paint_ms=1.30 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:25.800 16889 16889 W C03913/com.herdr.probe/AceText: [(100000:100000:scope)] destroy TxtParagraph with placeholderCnt_ 0, textAlign_ 0, count 0
+11-20 00:39:25.800 16889 16889 W C01408/com.herdr.probe/Text: generatePaintRegion: Call generatePaintRegion when paragraph is not formatted
+11-20 00:39:26.774 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 2 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=324 texts=854 images=1 cells=321 prepaint_ms=2.16 paint_ms=1.97 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:27.311 16889 16982 E C0470A/com.herdr.probe/GameServicePerf: [nodict]Read result failed, code is: 7.
+11-20 00:39:27.311 16889 16982 E C0470A/com.herdr.probe/GameNearby: [(HandleBufferData:68)]GameService-graphics: game opt disable
+11-20 00:39:27.773 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 3 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=336 texts=838 images=1 cells=333 prepaint_ms=1.27 paint_ms=3.05 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:28.377 16889 17052 E C02D66/com.herdr.probe/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-20 00:39:28.776 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 4 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=344 texts=914 images=1 cells=341 prepaint_ms=3.69 paint_ms=2.20 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:29.780 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 5 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=309 texts=908 images=1 cells=306 prepaint_ms=5.07 paint_ms=2.24 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:30.795 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 6 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=296 texts=926 images=1 cells=293 prepaint_ms=6.15 paint_ms=3.56 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:31.794 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 7 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=291 texts=988 images=1 cells=288 prepaint_ms=3.43 paint_ms=5.28 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:32.792 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 8 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=291 texts=961 images=1 cells=288 prepaint_ms=2.24 paint_ms=5.67 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:33.795 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 9 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=355 texts=940 images=1 cells=352 prepaint_ms=2.64 paint_ms=5.51 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:34.794 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 10 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=391 texts=973 images=1 cells=388 prepaint_ms=2.85 paint_ms=5.30 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:35.173 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 11 dirty_rows=23..=23 shaped_rows=0 cached_rows=24 bg_quads=391 texts=973 images=1 cells=388 prepaint_ms=2.01 paint_ms=2.74 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:35.258 16889 16889 E C02D66/com.herdr.probe/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-20 00:39:35.258 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe click event: count=1
+11-20 00:39:35.272 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 12 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=404 texts=971 images=1 cells=401 prepaint_ms=1.00 paint_ms=2.08 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:35.790 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 13 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=397 texts=952 images=1 cells=394 prepaint_ms=2.39 paint_ms=2.36 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:36.635 16889 16889 E C02D66/com.herdr.probe/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-20 00:39:36.636 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe click event: count=2
+11-20 00:39:36.655 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 14 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=325 texts=952 images=1 cells=322 prepaint_ms=0.82 paint_ms=1.93 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:36.788 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 15 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=324 texts=937 images=1 cells=321 prepaint_ms=1.00 paint_ms=2.12 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:37.791 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 16 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=324 texts=909 images=1 cells=321 prepaint_ms=0.89 paint_ms=4.62 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:37.960 16889 16889 W C02805/com.herdr.probe/ClientMsgHandler: [K:D:2261|165]The client receives a key, Fd:55
+11-20 00:39:37.968 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 17 dirty_rows=23..=23 shaped_rows=0 cached_rows=24 bg_quads=324 texts=909 images=1 cells=321 prepaint_ms=0.93 paint_ms=3.19 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:37.968 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe key event: key=a key_char=Some("a") modifiers=none held=false
+11-20 00:39:37.972 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 18 dirty_rows=23..=23 shaped_rows=0 cached_rows=24 bg_quads=324 texts=909 images=1 cells=321 prepaint_ms=0.75 paint_ms=2.80 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:38.067 16889 16889 W C02805/com.herdr.probe/ClientMsgHandler: [K:U:2262|165]The client receives a key, Fd:55
+11-20 00:39:38.789 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 19 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=324 texts=854 images=1 cells=321 prepaint_ms=1.40 paint_ms=3.12 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:39.791 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 20 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=336 texts=838 images=1 cells=333 prepaint_ms=3.26 paint_ms=2.28 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false
+11-20 00:39:40.791 16889 16889 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 21 dirty_rows=23..=23 shaped_rows=2 cached_rows=22 bg_quads=344 texts=914 images=1 cells=341 prepaint_ms=2.78 paint_ms=3.40 scale=1.8000 cell_w=11.6667 cell_h=26.1111 mode=cell debug=false

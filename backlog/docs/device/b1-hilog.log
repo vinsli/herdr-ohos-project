@@ -1,0 +1,400 @@
+11-19 23:59:15.921 39862 39862 W C02C02/PARAM: Selinux check name persist.sys.graphic.canvas_drawing_node_render_dma in u:object_r:persist_sys_param:s0 [39862 7788 7788] fai
+11-19 23:59:15.921 39862 39862 W C02C02/PARAM: SystemReadParam failed!name is:persist.sys.graphic.canvas_drawing_node_render_dma,err:1002
+11-19 23:59:15.935  4392 39933 W C01F10/com.ohos.sceneboard/CallManagerJsApi: [RegisterCallBack-(napi_call_manager.cpp:5478)] you are already registered!
+11-19 23:59:15.937  4392  1258 W C03F01/com.ohos.sceneboard/NAPI: [AddCleanupHook] AddCleanupHook Failed, data cannot register multiple times, enable cross-thread check for more information.
+11-19 23:59:15.937  4392  4392 W A01B00/com.ohos.sceneboard/SCB: AstcImagePackUtil --> getCacheIconPicTypeSync end--->bundleName: com.example.smoke
+11-19 23:59:15.937  4392  4392 W A01B00/com.ohos.sceneboard/SCB: BundleManagerFwk --> getIconResourceFromFwk for com.example.smoke entry EntryAbility  0 false  160 false end
+11-19 23:59:15.953  4392  4392 W A01B01/com.ohos.sceneboard/HOME: RdbOperation_RdbTaskPool --> appInstall updateNewInstalledApp bundleName:com.example.smoke updateRows:1
+11-19 23:59:15.953  4392  4392 W C03F01/com.ohos.sceneboard/NAPI: [AddCleanupHook] AddCleanupHook Failed, data cannot register multiple times, enable cross-thread check for more information.
+11-19 23:59:15.979 50637 39917 W C03960/com.huawei.hmos.settings/HDS: [91]Mask size {512, 512}, bundleName: com.example.smoke
+11-19 23:59:15.992 39720 39720 W C03F01/com.huawei.hmos.hsdr/NAPI: [AddCleanupHook] AddCleanupHook Failed, data cannot register multiple times, enable cross-thread check for more information.
+11-19 23:59:16.044  4392  4392 W A01C06/com.ohos.sceneboard/ICON: AppIconCommonEvent --> destroy, bundleName: com.example.smoke
+11-19 23:59:16.045  4392  4392 W A01B01/com.ohos.sceneboard/HOME: BadgeManager --> unRegisterBadgeListener bundle:com.example.smoke 0
+11-19 23:59:16.046  4392  4392 W A01C06/com.ohos.sceneboard/ICON: AppIconCommonView --> aboutToDisappear com.example.smoke.
+11-19 23:59:16.047   664   664 E C04300/storage_manager/StorageManager: [GetBundleStats:366] StorageStatusManager::GetBundleStats success for pkgName=com.example.smoke, userId=100, appIndex=0, appSize=19260416, cacheSize=30720, dataSize=458752
+11-19 23:59:16.064  1845 25859 W C01406/render_service/RSScreen: [comm][a92ab11cd40ed6b 28b62b 2ca3272][UL_POWER]RSScreen_0 SetPowerStatus: 0.
+11-19 23:59:16.188  1562  3195 W C02503/aptouch_daemon/DriverListener: operator()[154] [0]RegListeningPower b=1
+11-19 23:59:16.188  1845  1845 W C014A0/render_service/HDM[prevalidate]: [a92ab11cd40ed6b 2ff4fcc 337c564]HandleEvent:1070: prevalidate handleEvent[2], data: 0, 
+11-19 23:59:16.188  1845  1845 W C014A0/render_service/HDM[prevalidate]: [a92ab11cd40ed6b 3bb65f8 34b0d8a]HandleEvent:1070: prevalidate handleEvent[1], data: 0, 10, 10054, 20, 10054, 30, 10054, 45, 10054, 60, 10054, 90, 10054, 
+11-19 23:59:16.188  1845  1845 W C014A0/render_service/HDM[prevalidate]: [a92ab11cd40ed6b 1e282e4 242d106]HandleEvent:1070: prevalidate handleEvent[3], data: 9, 
+11-19 23:59:16.188  1845  1845 W C014A0/render_service/HDM[prevalidate]: [a92ab11cd40ed6b 1b0cb75 2521984]HandleEvent:1070: prevalidate handleEvent[3], data: 9, 
+11-19 23:59:16.195  1845 25859 W C01406/render_service/RSScreen: [comm][a92ab11cd40ed6b 28b62b 2ca3272][UL_POWER]RSScreen_0 SetPowerStatus: 0 done.
+11-19 23:59:16.197  5955  5955 W C02D08/neboard:EngineServiceAbility:1/NAPI_HISYSEVENT_ADAPTER: [a92ab11cd40ed6b f0d3f7 3e029ad]failed to parse js function line number.
+11-19 23:59:16.203  1845  2814 E C01400/render_service/DDGR_OH: [a92ab11cd40ed6b a13b52 d3bab1]TryReuseImage: cannot reuse on VMA allocation
+11-19 23:59:16.213  1845 40131 E C02D66/render_service/XPERF_SERVICE: [a92ab11cd40ed6b 1c262b9 a13b52][CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:16.287  1845  2814 E C01406/render_service/OHOS::RS: [a92ab11cd40ed6b 3f78652 1bf11ca]RSJankStats::SetReportRsSceneJankEnd error scene
+11-19 23:59:16.312  1845 40131 E C02D66/render_service/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:16.332  1845 40131 E C02D66/render_service/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:16.333  1845  2814 E C01401/render_service/Bufferqueue: <buffer_queue.cpp:1272-ReleaseBufferLocked>: cache not find the buffer(111084425), uniqueId: 7924214661150.
+11-19 23:59:16.337  6885 30361 E C01371/com.ohos.formrenderservice/form_render_record.cpp: [a92ab11cd40ed6b 283c251 35091a6][SetVisibleChange:1539]null eventHandler formId:1385306764
+11-19 23:59:16.337  6885 30361 E C01304/com.ohos.formrenderservice/AbilityManagerService: [a92ab11cd40ed6b 283c251 35091a6][form_render_service_mgr.cpp(SetVisibleChange:448)]SetVisibleChange 1385306764 failed.
+11-19 23:59:16.338  6885  7113 E C02D66/com.ohos.formrenderservice/XPERF_SERVICE: [a92ab11cd40ed6b 2771926 e3237][CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:16.341  6885 30361 E C01371/com.ohos.formrenderservice/form_render_record.cpp: [a92ab11cd40ed6b 53176c 5ca151][SetVisibleChange:1539]null eventHandler formId:1385306764
+11-19 23:59:16.341  6885 30361 E C01304/com.ohos.formrenderservice/AbilityManagerService: [a92ab11cd40ed6b 53176c 5ca151][form_render_service_mgr.cpp(SetVisibleChange:448)]SetVisibleChange 1385306764 failed.
+11-19 23:59:16.341  6885  7113 E C02D66/com.ohos.formrenderservice/XPERF_SERVICE: [a92ab11cd40ed6b 2006158 1b95a0b][CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:16.348  1845 40131 E C02D66/render_service/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:16.358  5955  5955 W C02D08/neboard:EngineServiceAbility:1/NAPI_HISYSEVENT_ADAPTER: [a92ab11cd40ed6b 257b83d 29fb3ed]failed to parse js function line number.
+11-19 23:59:16.360  1934 29439 E C01120/foundation/BMS: [a92ab11cd40ed6b 3b55a46 0]GetAppClonePreference no record for bundle com.example.smoke userId 100
+11-19 23:59:16.386  4392  4392 E C04201/com.ohos.sceneboard/DMS: operator(): [NAPI]this listener or env is nullptr
+11-19 23:59:16.386  4392  4392 E C04201/com.ohos.sceneboard/DMS: operator(): [NAPI]this listener or env is nullptr
+11-19 23:59:16.386  4392  4392 E C04201/com.ohos.sceneboard/DMS: operator(): [NAPI]this listener or env is nullptr
+11-19 23:59:16.386  4392  4392 E C04201/com.ohos.sceneboard/DMS: operator(): [NAPI]this listener or env is nullptr
+11-19 23:59:16.386  4392  4392 E C04201/com.ohos.sceneboard/DMS: operator(): [NAPI]this listener or env is nullptr
+11-19 23:59:16.388  4392  4392 E C04201/com.ohos.sceneboard/DMS: operator(): [NAPI]this listener or env is nullptr
+11-19 23:59:16.392  1562  3195 W C02503/aptouch_daemon/DriverListener: operator()[353] [0]RegListeningHpp2 b=0
+11-19 23:59:16.392  1562  3195 W C02503/aptouch_daemon/DriverListener: operator()[372] [0]RegListeningHpp3 b=0
+11-19 23:59:16.392  1562  3195 W C02503/aptouch_daemon/DriverListener: operator()[392] [0]RegListeningAppInfo b=0
+11-19 23:59:16.392  1562  3195 W C02503/aptouch_daemon/DriverListener: operator()[630] [0]RegListeningPhoneDetect b=0
+11-19 23:59:16.392  1562  3195 W C02503/aptouch_daemon/DriverListener: operator()[663] [0]RegListeningStylusSpace b=0
+11-19 23:59:16.394  1845 25859 W C057C3/render_service/IPCObjectStub: OnRemoteRequest: unknown code:62 desc:*.ClientToServiceConnection time:94646995365781
+11-19 23:59:16.394  4392  4392 W A04223/com.ohos.sceneboard/SCBMain: [a92ab11cd40ed6b 7b9c73 2268c99]startSceneFromOther:{persistentId:103, screenId: 0, bundleInfo:EntryAbility/com.example.smoke/entry/0, unclearableSession:undefined, callerPersistentId:0, callerAbilityName: , toPersistentId:0, launchType:0, isNewInstance:false, fullScreenStart:false, _windowMode:1, isAppUseControl:undefined, isUnclearableInRecent:undefined, focusedOnShow:true, isAtomicService:falseisStartupInstallFree:false, isNewAppInstance:false, appInstanceKey:}, startMode:1, forceStart:null, forceNewWant:null
+11-19 23:59:16.394  4392  4392 W A04204/com.ohos.sceneboard/WMSScb: [a92ab11cd40ed6b 7b9c73 2268c99]ExclusiveChecker --> Check exclusive for bundleName: com.example.smoke, mode: FULL_SCREEN
+11-19 23:59:16.399  6885 30361 E C01371/com.ohos.formrenderservice/form_render_record.cpp: [a92ab11cd40ed6b 1406126 397e7d3][SetVisibleChange:1539]null eventHandler formId:1385306764
+11-19 23:59:16.399  6885 30361 E C01304/com.ohos.formrenderservice/AbilityManagerService: [a92ab11cd40ed6b 1406126 397e7d3][form_render_service_mgr.cpp(SetVisibleChange:448)]SetVisibleChange 1385306764 failed.
+11-19 23:59:16.400  6885  7113 E C02D66/com.ohos.formrenderservice/XPERF_SERVICE: [a92ab11cd40ed6b 8bcf98 39f18b6][CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:16.403  4392  4392 W A0420A/com.ohos.sceneboard/WMSLife: [a92ab11cd40ed6b 7b9c73 2268c99]Request scene container session activation, name: EntryAbility/com.example.smoke/entry/0(persistentId: 103)(containerId: 8) isNewActive: false, isPersist: true, reason: 0
+11-19 23:59:16.404  4392  4392 W A04200/com.ohos.sceneboard/WMS: [a92ab11cd40ed6b 7b9c73 2268c99]SCBSCS --> [SCBSCS] border radius from topLeft: 0, topRight: 0, bottomLeft: 0, bottomRight: 0 to 38. reason: init, extra: EntryAbility/com.example.smoke/entry/0(persistentId: 103)(containerId: 8)
+11-19 23:59:16.404  4392  4392 W A04200/com.ohos.sceneboard/WMS: [a92ab11cd40ed6b 7b9c73 2268c99]SCBSCS --> [SCBSCS] sceneAlpha from 0 to 1. reason: init, extra: EntryAbility/com.example.smoke/entry/0(persistentId: 103)(containerId: 8)
+11-19 23:59:16.404  4392  4392 W A01B01/com.ohos.sceneboard/HOME: [a92ab11cd40ed6b 7b9c73 2268c99]PageDesktopModel: findTransitionController shortcutId empty bundleName:com.example.smoke
+11-19 23:59:16.404  4392  4392 W A01B01/com.ohos.sceneboard/HOME: [a92ab11cd40ed6b 7b9c73 2268c99]PageDesktopModel: findTransitionController bundleName: com.example.smoke, abilityName: EntryAbility, startType: 0, formCardId: undefined, cardId: undefined, extraId: undefined, appIndex: 0, shortcutId: undefined, appInstanceKey: %{public}s
+11-19 23:59:16.404  4392  4392 W A04444/com.ohos.sceneboard/WMSOTHER: [a92ab11cd40ed6b 7b9c73 2268c99]SCBTM --> Find controller success ? false, findData: {"bundleName":"com.example.smoke","abilityName":"EntryAbility","appIndex":0,"appIconId":"","iconRadius":0,"appIconNumber":0,"startAppType":0,"appInstanceKey":"","screenId":0,"isOpenFolder":false}
+11-19 23:59:16.404  4392  4392 W A04444/com.ohos.sceneboard/WMSOTHER: [a92ab11cd40ed6b 7b9c73 2268c99]SCBTM --> Find controller success ? false, findData: {"bundleName":"com.example.smoke","abilityName":"EntryAbility","appIndex":0,"appIconId":"","iconRadius":0,"appIconNumber":0,"startAppType":0,"appInstanceKey":"","screenId":0,"isOpenFolder":false}
+11-19 23:59:16.404  4392  4392 W A04444/com.ohos.sceneboard/WMSOTHER: [a92ab11cd40ed6b 7b9c73 2268c99]SCBTM --> Find controller success ? false, findData: {"bundleName":"com.example.smoke","abilityName":"EntryAbility","appIndex":0,"appIconId":"","iconRadius":0,"appIconNumber":0,"startAppType":2,"appInstanceKey":"","screenId":0,"isOpenFolder":false}
+11-19 23:59:16.404  4392  4392 W A04444/com.ohos.sceneboard/WMSOTHER: [a92ab11cd40ed6b 7b9c73 2268c99]SCBTM --> Find controller success ? false, findData: {"bundleName":"com.example.smoke","abilityName":"EntryAbility","appIndex":0,"appIconId":"","iconRadius":0,"appIconNumber":0,"startAppType":2,"appInstanceKey":"","screenId":0,"isOpenFolder":false}
+11-19 23:59:16.404  4392  4392 E A04200/com.ohos.sceneboard/WMS: [a92ab11cd40ed6b 7b9c73 2268c99]SCBSCS --> initCompanionIconInfo com.example.smoke,EntryAbility without transitionController
+11-19 23:59:16.404  4392  4392 W A04200/com.ohos.sceneboard/WMS: [a92ab11cd40ed6b 7b9c73 2268c99]SCBSCS --> initCompanionIconInfo companionIconInfo: com.example.smoke, EntryAbility, entry, iconId: undefined; persistentId: 103
+11-19 23:59:16.409  1845  2814 E C01400/render_service/DDGR_OH: TryReuseImage: cannot reuse on VMA allocation
+11-19 23:59:16.409  1845  2814 E C01400/render_service/DDGR_OH: TryReuseImage: cannot reuse on VMA allocation
+11-19 23:59:16.409  1845  2814 E C01400/render_service/DDGR_OH: TryReuseImage: cannot reuse on VMA allocation
+11-19 23:59:16.409  1845  2814 E C01400/render_service/DDGR_OH: TryReuseImage: cannot reuse on VMA allocation
+11-19 23:59:16.409 40317 40317 E C02C11/com.example.smoke/APPSPAWN: [appspawn_isolate.c:219]ioctl ADD_ISOLATE_DIR_CMD fail, errno 22
+11-19 23:59:16.409 40317 40317 E C02C11/com.example.smoke/APPSPAWN: [appspawn_isolate.c:249]Failed to set isolate dir, ret 218103808
+11-19 23:59:16.410  1845 25859 W C057C3/render_service/IPCObjectStub: OnRemoteRequest: unknown code:62 desc:*.ClientToServiceConnection time:94647011761875
+11-19 23:59:16.412  4392  4392 W C0393B/com.ohos.sceneboard/AceWindowScene: [a92ab11cd40ed6b 1e9c94a 7b9c73][(100000:100000:scope)] OnAttachToFrameNode id: 103, node id: 10016, name: com.example.smoke, state: 0, in recents: 0, appLockControl: 0, prelaunch: 0, isGamePrelaunch: 0, sessionHasPersistentSnapshot: 0
+11-19 23:59:16.412  1562  3195 W C02503/aptouch_daemon/DriverListener: operator()[392] [0]RegListeningAppInfo b=1
+11-19 23:59:16.416 40317 40317 W C02C11/com.example.smoke/APPSPAWN: errno:2 bind mount /chip_prod/lib64/passthrough to /mnt/sandbox/100/com.example.smoke/chip_prod/lib64/passthrough
+11-19 23:59:16.416 40317 40317 W C02C11/com.example.smoke/APPSPAWN: check dir /data/app/el1/public/aot_compiler/ark_cache/com.example.smoke failed,strerror:No such file or directory
+11-19 23:59:16.417 40317 40317 W C02C11/com.example.smoke/APPSPAWN: errno:2 bind mount /data/app/el1/bundle/100/hnp/com.example.smoke to /mnt/sandbox/100/com.example.smoke/data/app
+11-19 23:59:16.417 40317 40317 W C02C11/com.example.smoke/APPSPAWN: check dir /data/app/el1/bundle/100/hnp/com.example.smoke failed,strerror:No such file or directory
+11-19 23:59:16.418 40317 40317 W C02C11/com.example.smoke/APPSPAWN: errno:2 bind mount /data/preload/app to /mnt/sandbox/100/com.example.smoke/data/preload/app
+11-19 23:59:16.418 40317 40317 W C02C11/com.example.smoke/APPSPAWN: errno:2 bind mount /data/app/el1/bundle/100/hnp/com.example.smoke to /mnt/sandbox/100/com.example.smoke/data/app
+11-19 23:59:16.418 40317 40317 W C02C11/com.example.smoke/APPSPAWN: check dir /data/app/el1/bundle/100/hnp/com.example.smoke failed,strerror:No such file or directory
+11-19 23:59:16.419 40317 40317 E C02C11/com.example.smoke/APPSPAWN: [sandbox_common.cpp:719]read mount config failed, app name is com.example.smoke
+11-19 23:59:16.421  1845  2814 E C01400/render_service/DDGR_OH: TryReuseImage: cannot reuse on VMA allocation
+11-19 23:59:16.421  1845  2814 E C01400/render_service/DDGR_OH: TryReuseImage: cannot reuse on VMA allocation
+11-19 23:59:16.421  1845  2814 E C01400/render_service/DDGR_OH: TryReuseImage: cannot reuse on VMA allocation
+11-19 23:59:16.421  1845  2814 E C01400/render_service/DDGR_OH: TryReuseImage: cannot reuse on VMA allocation
+11-19 23:59:16.421 40317 40317 E C05A06/com.example.smoke/CODE_SIGN: [XpmIoctl]:Ioctl cmd 40087803 failed: Invalid argument (ignore)
+11-19 23:59:16.427  4392  4392 W A01B01/com.ohos.sceneboard/HOME: [a92ab11cd40ed6b 1e9c94a 7b9c73]BadgeManager --> registerBadgeListener bundle:com.example.smoke 0
+11-19 23:59:16.427 50637 29728 W C03F01/com.huawei.hmos.settings/NAPI: [AddCleanupHook] AddCleanupHook Failed, data cannot register multiple times, enable cross-thread check for more information.
+11-19 23:59:16.428 40317 40345 W C057C1/com.example.smoke/IPCWorkThread: ThreadHandler: proto:0 policy:1 name:OS_IPC_0_40345 invoker:2048995968
+11-19 23:59:16.429 40317 40346 W C057C1/com.example.smoke/IPCWorkThread: ThreadHandler: proto:0 policy:0 name:OS_IPC_1_40346 invoker:1973819392
+11-19 23:59:16.429  4392  4392 W A01C06/com.ohos.sceneboard/ICON: [a92ab11cd40ed6b 1e9c94a 7b9c73]AppIconCommonView --> isShowInstallImage, bundleName:com.example.smoke, itemShow:false
+11-19 23:59:16.430  4392  4392 E A01C06/com.ohos.sceneboard/ICON: [a92ab11cd40ed6b 1e9c94a 7b9c73]AppIconCommonEvent --> get image error: Failed to create image loader., bunldName: com.example.smoke, isOuterDesktop: false!
+11-19 23:59:16.436 40317 40351 W C057C1/com.example.smoke/IPCWorkThread: ThreadHandler: proto:0 policy:0 name:OS_IPC_2_40351 invoker:1969527808
+11-19 23:59:16.437 40317 40317 E C01321/com.example.smoke/JsRuntime: [js_runtime.cpp993]verify access token failed: -1
+11-19 23:59:16.440 50637 29728 E C03F00/com.huawei.hmos.settings/ArkCompiler:     at func_main_0 (../../../vendor/huawei/foundation/ace/ace_engine_ext/framework/js/napi/hdsBaseComponent.js:98:1)
+11-19 23:59:16.440 40317 40317 E C03F00/com.example.smoke/ArkCompiler: [ecmascript] PandaFileSnapshotInterfaces::ReadCrossBundleHspInfo failed
+11-19 23:59:16.444 40317 40317 W C01321/com.example.smoke/JsRuntime: [CSM161]disCon
+11-19 23:59:16.446  4392  4392 W A01B00/com.ohos.sceneboard/SCB: [a92ab11cd40ed6b 315502f 3982e29]BundleManagerFwk --> getIconResourceFromFwk for com.example.smoke entry undefined 0 false undefined undefined begin
+11-19 23:59:16.447 40317 40317 W C01E00/com.example.smoke/ResourceManager: update userId, currentUserId_= 0, userId= 100
+11-19 23:59:16.447  4392 37720 W A01B00/com.ohos.sceneboard/SCB: BundleManagerFwk --> getIconResource from bms getBundleResourceInfo for com.example.smoke 0
+11-19 23:59:16.450 40317 40353 W C01653/com.example.smoke/NativePreferences: LoadFromDisk: The settingXml /***/el1/***/i18*** load failed.
+11-19 23:59:16.452 40317 40317 W C01301/com.example.smoke/Ability: [resource_config_helper.cpp193]invalid source:
+11-19 23:59:16.452 40317 40317 W C01301/com.example.smoke/Ability: [resource_config_helper.cpp193]invalid source:
+11-19 23:59:16.452  4392 37720 W A01B00/com.ohos.sceneboard/SCB: GraphicUtils --> getHdsIcon bundleName: com.example.smoke
+11-19 23:59:16.452  4392 37720 W A01B00/com.ohos.sceneboard/SCB: GraphicUtils --> com.example.smoke - getHdsIcon, size: (64, 64), pixelFormat: 4, leftTopPixel is transparent: false, 235-99-37-255
+11-19 23:59:16.452  4392 37720 W C03960/com.ohos.sceneboard/HDS: [91]Mask size {512, 512}, bundleName: com.example.smoke
+11-19 23:59:16.456 40317 40317 W C01317/com.example.smoke/AppKit: [JAS1032]null stage
+11-19 23:59:16.456 40317 40317 W C01317/com.example.smoke/AppKit: [JAS254]Not found AbilityStage.js
+11-19 23:59:16.456 40317 40317 W C01317/com.example.smoke/AppKit: [JAS349]Not found AbilityStage.js
+11-19 23:59:16.463  4392 39933 W A01B00/com.ohos.sceneboard/SCB: GraphicUtils --> combinePic from HdsIcon, bundleName: com.example.smoke, iconSizeOfGrid: 106.66666949236841, hasBorder: false
+11-19 23:59:16.470  4392  4392 W A01B00/com.ohos.sceneboard/SCB: BundleManagerFwk --> getIconResourceFromFwk for com.example.smoke entry undefined  0 false  undefined undefined end
+11-19 23:59:16.470  4392  4392 W A01B00/com.ohos.sceneboard/SCB: MemoryCache --> setCacheIconPicTypeToMemory: cacheKey com.example.smoke#entry0 iconType normal, foregroundLength:undefined, backgroundLength:undefined, combinePicLength:9470
+11-19 23:59:16.470  4392  4392 W A01B00/com.ohos.sceneboard/SCB: IconResourceManager: combinePicSrc is empty: false, bundleName: com.example.smoke, combinePicLength:9470, lastClearAppResourceCacheTag:None
+11-19 23:59:16.475 40048 40048 W C03F04/om.huawei.hms.analyticsservice/MMG: [NMM:1439]key:default/yundun First: failed do_dlsym failed: Symbol not found: napi_onLoad, version: null so=/system/lib64/module/app/ability/libsendablecontextmanager_napi.z.so.Second: failed /system/lib64/module/libyundun_napi.z.so not exist.load /system/etc/abc/yundun.abc failed
+11-19 23:59:16.485 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getForegroundApplications
+11-19 23:59:16.485 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: killProcessWithAccount
+11-19 23:59:16.486 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getBatteryStats
+11-19 23:59:16.486 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getHardwareUnitPowerPercent
+11-19 23:59:16.493 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: createA2dpSrcProfile
+11-19 23:59:16.494 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getState
+11-19 23:59:16.496 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getLocalName
+11-19 23:59:16.496 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getPairState
+11-19 23:59:16.496 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getPairedDevices
+11-19 23:59:16.496 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getProfileConnectionState
+11-19 23:59:16.496 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getRemoteDeviceName
+11-19 23:59:16.496 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getExternalStorageDir
+11-19 23:59:16.496  1914  1914 E C00102/bluetooth_service/bt_ipc_host_stub: [-1](OnRemoteRequest)[PERMISSION] failed. code(77), callingName(com.example.smoke)
+11-19 23:59:16.496 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getUserDesktopDir
+11-19 23:59:16.496 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getUserDocumentDir
+11-19 23:59:16.496 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getUserDownloadDir
+11-19 23:59:16.496 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getUserHomeDir
+11-19 23:59:16.497 40317 40317 W C03F04/com.example.smoke/MMG: [NMM:1466] Name mismatch: file.photoAccessHelperNative != file.photoAccessHelper
+11-19 23:59:16.499 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getPhotoAccessHelper
+11-19 23:59:16.504 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getCurrentLocation
+11-19 23:59:16.504 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getLastLocation
+11-19 23:59:16.504 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: on
+11-19 23:59:16.504 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: createAudioCapturer
+11-19 23:59:16.504 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getAudioManager
+11-19 23:59:16.504 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: createAVRecorder
+11-19 23:59:16.504 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: createAudioPlayer
+11-19 23:59:16.505 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getDeviceIds
+11-19 23:59:16.507 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getAddressesByName
+11-19 23:59:16.507 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getAllNets
+11-19 23:59:16.507 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getConnectionProperties
+11-19 23:59:16.507 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getDefaultNet
+11-19 23:59:16.507 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getNetCapabilities
+11-19 23:59:16.516 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: dialCall
+11-19 23:59:16.516 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getCallWaitingStatus
+11-19 23:59:16.518 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: addSimMessage
+11-19 23:59:16.518 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: delSimMessage
+11-19 23:59:16.518 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getAllSimMessages
+11-19 23:59:16.518 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getSmscAddr
+11-19 23:59:16.518 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: sendMessage
+11-19 23:59:16.518 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: sendShortMessage
+11-19 23:59:16.518 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: setSmscAddr
+11-19 23:59:16.519 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getAuthInstance
+11-19 23:59:16.519 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getAuthenticator
+11-19 23:59:16.519 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getUserAuthInstance
+11-19 23:59:16.521 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getCandidateConfigs
+11-19 23:59:16.521 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getCountryCode
+11-19 23:59:16.521 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getDeviceMacAddress
+11-19 23:59:16.521 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getIpInfo
+11-19 23:59:16.521 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getIpv6Info
+11-19 23:59:16.521 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getLinkedInfo
+11-19 23:59:16.521 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getScanAlwaysAllowed
+11-19 23:59:16.521 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getScanResults
+11-19 23:59:16.521 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getScanResultsSync
+11-19 23:59:16.521 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getSignalLevel
+11-19 23:59:16.521 40317 40317 E C02F36/com.example.smoke/VIRUS_PROTECTION_SERVICE: [nodict][line: 41, in function: SplitClassFunc] WrapperTag: pure function name: getSupportedFeatures
+11-19 23:59:16.524  1562  3195 W C02503/aptouch_daemon/DriverListener: operator()[630] [0]RegListeningPhoneDetect b=1
+11-19 23:59:16.524 52534 20306 W C02100/large_model_engine/AI_LLM_SERVICE: [(OnForegroundApplicationChanged)]this appName is foreground Resume : [com.example.smoke] 
+11-19 23:59:16.525 40317 40317 I A01999/com.example.smoke/NativeAbility: onCreate - moduleName: "gpui_demo"
+11-19 23:59:16.526 40317 40317 I A01999/com.example.smoke/WindowManager: WindowManager initialized
+11-19 23:59:16.526 40317 40317 I A01999/com.example.smoke/ProcessInitializer: Registered createSubWindow TSFN
+11-19 23:59:16.526 40317 40317 I A01999/com.example.smoke/ProcessInitializer: Process initialization complete
+11-19 23:59:16.526  1845 25859 W C057C3/render_service/IPCObjectStub: OnRemoteRequest: unknown code:62 desc:*.ClientToServiceConnection time:94647127325469
+11-19 23:59:16.526 40317 40317 I A01999/com.example.smoke/NativeAbility: Bridge session created: bridge-1795103956526-1
+11-19 23:59:16.531 40317 40418 I A00000/com.example.smoke/gpui_ohos::ohos::wgpu_context: OHOS WGPU backends configured: Backends(GL)
+11-19 23:59:16.532 40317 40418 W C03F07/MUSL-LDSO: load libEGL.so.1 failed, namespace=ndk no inherits, errno=2
+11-19 23:59:16.532 40317 40418 W C03F07/MUSL-LDSO: load libEGL.so.1 failed, namespace=moduleNs_default, errno=2
+11-19 23:59:16.532 40317 40418 W C03F07/MUSL-LDSO: dlopen_impl load library header failed for libEGL.so.1 caller namespace : moduleNs_default
+11-19 23:59:16.532 40317 40317 I A00000/com.example.smoke/gpui_ohos::ohos::display: OHOS available display area: Bounds { origin: Point { x: 0px, y: 0px }, size: Size { 1831.1112px × 1307.7778px } }
+11-19 23:59:16.533 40317 40317 W A00000/com.example.smoke/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-19 23:59:16.537 40317 40317 E C01332/com.example.smoke/UIAbility: [ui_ability_impl.cpp364]hasSaveData_: false
+11-19 23:59:16.537 40317 40317 W C01332/com.example.smoke/UIAbility: [JUA1378]formatRegex: []
+11-19 23:59:16.538 40317 40317 E C04200/com.example.smoke/WMS: SetWindowType: permission denied!
+11-19 23:59:16.539 40317 40418 E C01400/com.example.smoke/OpenGLWrapper: Failed to find system config path
+11-19 23:59:16.539 40317 40317 W C0420A/com.example.smoke/WMSLife: IsWindowSessionInvalid: id: 0 state_: 0
+11-19 23:59:16.539 40317 40317 W C04200/com.example.smoke/WindowSceneSessionImpl: AdjustWindowAnimationFlag: session invalid!
+11-19 23:59:16.540 40317 40418 E C01400/com.example.smoke/OpenGLWrapper: LoadLayers failed.
+11-19 23:59:16.540 40317 40418 E C01400/com.example.smoke/OpenGLWrapper: EglWrapperLayer Init Failed.
+11-19 23:59:16.544 40317 40351 W C04208/com.example.smoke/WMSLayout: NotifySingleHandTransformChange: id:103, uiContent is nullptr
+11-19 23:59:16.544 40317 40317 E C03900/com.example.smoke/ACE_UIContent: [243]UIContent Can not set empty ui correction config!
+11-19 23:59:16.550 40317 40418 W C057C1/com.example.smoke/BrokerRegistration: Unregister: libgame_acc_sched_client.z.so is dlclosed
+11-19 23:59:16.554 40317 40418 E C01400/com.example.smoke/OpenGLWrapper: EglWrapperHookLayer init Failed!
+11-19 23:59:16.554 40317 40418 E C01400/com.example.smoke/OpenGLWrapper: invalid display pointer.
+11-19 23:59:16.554 40317 40418 E C01400/com.example.smoke/OpenGLWrapper: EGLDislay is invalid.
+11-19 23:59:16.554 40317 40418 W C01400/com.example.smoke/OpenGLWrapper: ThreadPrivateDataCtl::SetError error = 12296.
+11-19 23:59:16.556 40317 40418 W C01409/com.example.smoke/APS_MANAGER: redo Connect
+11-19 23:59:16.556 40317 40317 W C04217/com.example.smoke/WMSAttribute: RegisterGetWMSWindowListCallback: callback has registered
+11-19 23:59:16.556 40317 40317 W C04218/com.example.smoke/WMSPc: UpdateSidebarBlurStyleWhenColorModeChange: RSAnimatableProperty is null
+11-19 23:59:16.556 40317 40317 E C04200/com.example.smoke/WMS: singleton_container.cpp GetSingleton: cant get OHOS::Rosen::WindowInfoReporter
+11-19 23:59:16.556 40317 40418 E C057C2/com.example.smoke/IPCObjectProxy: PrintErrorDetailedInfo: failed, handle:21 error:29201 desc:(subErr:4 SubErrDesc:outer:operation not permitted) *.IApsManager proxy:1977542912 time:94647157685469
+11-19 23:59:16.556 40317 40418 E C01409/com.example.smoke/APS_MANAGER: [ApsManagerProxy::RegCommonCallback] SendRequest is failed, error code: <private>
+11-19 23:59:16.556 40317 40418 W C01409/com.example.smoke/APS_MANAGER: RegCommonCallbackInner Register callback failed, delete callback
+11-19 23:59:16.556 40317 40418 W C01409/com.example.smoke/APS_MANAGER: [ApsManagerProxy::RegisterGameFpsListener] Send Request faild code = 29201
+11-19 23:59:16.556 40317 40418 E C01409/com.example.smoke/APS_MANAGER: ApsGameFpsController::RegisterGameFpsListener delete callback
+11-19 23:59:16.557 40317 40317 W A00000/com.example.smoke/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-19 23:59:16.557 40317 40317 I A01999/com.example.smoke/WindowManager: UIAbility stage registered: id=0 transparent=false
+11-19 23:59:16.558 40317 40317 I A01999/com.example.smoke/NativeAbility: onWindowStageCreate: windowId=0 transparent=false
+11-19 23:59:16.559 40317 40317 W C04201/com.example.smoke/DMS: OnDisplayInfoChange: data is not changed.
+11-19 23:59:16.559 40317 40317 W C04200/com.example.smoke/WindowSessionImpl: UpdateViewportConfig: uiContent is null!
+11-19 23:59:16.560  1102 35247 E C01723/resource_schedule_service/APP_NAP: [a92ab41cd488aa6 0 0]appId:com.example.smoke_BDiRtDI4JmwYMZi3nNh21Puvh0qMLZq+5cuhgrzZ9WIyfQNKc3NfFVu9iRw+C0F2ddJ3/T6JZxWNP1H+UpRa0hA= is not in system exemption list
+11-19 23:59:16.561 40317 40351 E C0420A/com.example.smoke/WMSLife: NotifyUIExtHostRectChangeInGlobalDisplayListeners: uiContent is null
+11-19 23:59:16.561 40317 40351 W C04208/com.example.smoke/WMSLayout: NotifySingleHandTransformChange: id:103, uiContent is nullptr
+11-19 23:59:16.561 40317 40436 W C057C1/com.example.smoke/IPCWorkThread: ThreadHandler: proto:0 policy:0 name:OS_IPC_3_40436 invoker:1978083712
+11-19 23:59:16.562 52534 20306 W C02100/large_model_engine/AI_LLM_SERVICE: [(OnForegroundApplicationChanged)]this appName is foreground Resume : [com.example.smoke] 
+11-19 23:59:16.563 40317 40317 W C04201/com.example.smoke/DMS: OnDisplayInfoChange: data is not changed.
+11-19 23:59:16.564  1845 25859 W C057C3/render_service/IPCObjectStub: OnRemoteRequest: unknown code:62 desc:*.ClientToServiceConnection time:94647164961094
+11-19 23:59:16.564   988  1665 E C03D00/utils_base: Failed to remove root dir: /dev/memcg/100/com.example.smoke_20020205: Resource busy 
+11-19 23:59:16.564   988  1665 E C02699/memmgrservice/MM: RemoveDirRecursively (Resource busy)remove(/dev/memcg/100/com.example.smoke_20020205) fail
+11-19 23:59:16.564  4392  4392 E C057C8/com.ohos.sceneboard/napi_remoteObject: [a92ab71cd4873d7 2641a2 2fae639]NAPI_ohos_rpc_CreateJsRemoteObject: RemoteObject is null time:94647165127344
+11-19 23:59:16.564  4392  4392 E C057C8/com.ohos.sceneboard/NAPI_MessageSequenceRead: [a92ab71cd4873d7 2641a2 2fae639]JS_readRemoteObject: remote object is null time:94647165139062
+11-19 23:59:16.564 40317 40317 E C01651/com.example.smoke/data_share_manager_impl: RegisterClientDeathObserver: RegisterClientDeathObserver failed, bundleName is com.example.smoke
+11-19 23:59:16.564 40317 40317 E C01651/com.example.smoke/data_share_manager_impl: GetDataShareServiceProxy: RegisterClientDeathObserver failed
+11-19 23:59:16.565  1845 25859 W C057C3/render_service/IPCObjectStub: OnRemoteRequest: unknown code:62 desc:*.ClientToServiceConnection time:94647165929375
+11-19 23:59:16.566 40317 40317 E C01301/com.example.smoke/Ability: [page_config_manager.cpp62]configJson_ is empty
+11-19 23:59:16.566 40317 40418 I A00000/com.example.smoke/wgpu_hal::gles::egl: EGL says it can present to the window but not natively
+11-19 23:59:16.567 40317 40317 I A01999/com.example.smoke/WindowManager: Last focused window updated: id=0
+11-19 23:59:16.567  1562  3195 W C02503/aptouch_daemon/DriverListener: operator()[392] [0]RegListeningAppInfo b=0
+11-19 23:59:16.568 40317 40317 W A00000/com.example.smoke/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-19 23:59:16.568  9334  9741 E C04170/distributedsched/DSched_Service: DMSContinueRecomMgr::PublishContinueRecommend CheckBroadcastCondition FOCUSED failed! status: [ missionId: 103 bundleName: com.example.smoke moduleName: entry abilityName: EntryAbility isContinuable: 0 launchFlag: 0 isFocused: 1 continueState: 0 ]
+11-19 23:59:16.568 40317 40317 E C04200/com.example.smoke/IMockSessionManager: [nodict]Read result failed, code is: 4.
+11-19 23:59:16.568 40317 40317 E C04200/com.example.smoke/IMockSessionManager: [nodict]Read result failed, code is: 4.
+11-19 23:59:16.568 40317 40351 E C01651/com.example.smoke/data_share_manager_impl: RegisterClientDeathObserver: RegisterClientDeathObserver failed, bundleName is com.example.smoke
+11-19 23:59:16.568 40317 40351 E C01651/com.example.smoke/data_share_manager_impl: GetDataShareServiceProxy: RegisterClientDeathObserver failed
+11-19 23:59:16.569 40317 40351 E C0420A/com.example.smoke/WMSLife: NotifyUIExtHostRectChangeInGlobalDisplayListeners: uiContent is null
+11-19 23:59:16.569  1102 35246 E C01723/resource_schedule_service/APP_NAP: [a92ab01cd48af11 0 0]appId:com.example.smoke_BDiRtDI4JmwYMZi3nNh21Puvh0qMLZq+5cuhgrzZ9WIyfQNKc3NfFVu9iRw+C0F2ddJ3/T6JZxWNP1H+UpRa0hA= is not in system exemption list
+11-19 23:59:16.569  9334  9736 E C04170/distributedsched/DSched_Service: DMSContinueSendMgr::SendContinueBroadcast CheckBroadcastCondition FOCUSED failed! status: [ missionId: 103 bundleName: com.example.smoke moduleName: entry abilityName: EntryAbility isContinuable: 0 launchFlag: 0 isFocused: 1 continueState: 0 ]
+11-19 23:59:16.569 40317 40351 W C04201/com.example.smoke/DMS: OnDisplayInfoChange: data is not changed.
+11-19 23:59:16.572 40317 40317 E C03900/com.example.smoke/Ace: [(-2:-1:undefined)] ConfigParserBase read system file failed
+11-19 23:59:16.572 40317 40317 W C03900/com.example.smoke/Ace: [(-2:-1:undefined)] ArkUiFeatureParamManager failed to load xml file
+11-19 23:59:16.572 40317 40317 E C03900/com.example.smoke/Ace: [(-2:-1:undefined)] ConfigParserBase read system UI correction config file failed
+11-19 23:59:16.572 40317 40317 W C03900/com.example.smoke/Ace: [(-2:-1:undefined)] ArkUiFeatureParamManager failed to load UI correction config file
+11-19 23:59:16.572 40317 40418 I A00000/com.example.smoke/gpui_ohos::ohos::wgpu_context: Selected GPU adapter: "Maleoon 916" (Gl)
+11-19 23:59:16.572 40317 40418 W A00000/com.example.smoke/gpui_ohos::ohos::wgpu_context: Dual-source blending not available on this GPU. Subpixel text antialiasing will be disabled.
+11-19 23:59:16.574 50637 50637 E C03F01/com.huawei.hmos.settings/NAPI: [EvaluateWorkerGC] ArkIdleMonitor: tid: 6939 is dead!
+11-19 23:59:16.582 40317 40317 W C03900/com.example.smoke/Ace: [(-2:-1:undefined)] FeatureManager get config failed, key:UICorrectionStrategy ret:1
+11-19 23:59:16.582 40317 40317 W C03900/com.example.smoke/Ace: [(-2:-1:undefined)] FeatureParamManager get UICorrectionStrategy from FeatureManager failed
+11-19 23:59:16.588 40317 40317 W C03900/com.example.smoke/Ace: [(100000:100000:scope)] Invalid config:zh_CN-long-notround-horizontal-dark-tablet-xhdpi
+11-19 23:59:16.589 40317 40317 E C03934/com.example.smoke/AceUIEvent: [(100000:100000:scope)] AceTransform load failed: Error loading shared library /system/lib64/libtransform_interaction_ext.z.so: No such file or directory
+11-19 23:59:16.589 40317 40317 W C03900/com.example.smoke/Ace: [(100000:100000:scope)] not found systemTheme in HapModuleInfo, loading default OHOS_THEME
+11-19 23:59:16.590 40317 40317 W C03900/com.example.smoke/Ace: [(100000:100000:scope)] GetAsset failed: resources/styles/default.json
+11-19 23:59:16.597 40317 40317 E C03952/com.example.smoke/AceAppBar: [(100000:100000:scope)] read abc file success!
+11-19 23:59:16.600 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains icon_primary!
+11-19 23:59:16.600 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains icon_on_primary!
+11-19 23:59:16.600 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains interactive_hover!
+11-19 23:59:16.600 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains interactive_click!
+11-19 23:59:16.600 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains warning!
+11-19 23:59:16.600 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains window_left_screen!
+11-19 23:59:16.600 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style container_modal_pattern not contains window_right_screen!
+11-19 23:59:16.600 40317 40317 E C03952/com.example.smoke/AceAppBar: [(100000:100000:scope)] read abc file success!
+11-19 23:59:16.602 40317 40317 E C03952/com.example.smoke/AceAppBar: [(100000:100000:scope)] read abc file success!
+11-19 23:59:16.606 40317 40317 W C02510/com.example.smoke/load_hdi: OpenHdiServiceImpl failed to get symbol of 'MapperImplRelease', do_dlsym failed: Symbol not found: MapperImplRelease, version: null so=/vendor/lib64/passthrough/libmapper_service_1.3.z.so
+11-19 23:59:16.607 40317 40317 W C02510/com.example.smoke/load_hdi: OpenHdiServiceImpl failed to get symbol of 'MetadataImplRelease', do_dlsym failed: Symbol not found: MetadataImplRelease, version: null so=/vendor/lib64/chipsetsdk/libmetadata_service_1.1.z.so
+11-19 23:59:16.612 40317 40317 W C03900/com.example.smoke/Ace: [(100000:100000:scope)] GetAsset failed: manifest.json
+11-19 23:59:16.614 40317 40317 E C057C2/com.example.smoke/IPCObjectProxy: PrintErrorDetailedInfo: failed, handle:0 error:7 desc:*.accessToken proxy:1974222208 time:94647215321094
+11-19 23:59:16.614 40317 40317 E C02D66/com.example.smoke/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:16.615 40317 40317 W A00000/com.example.smoke/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-19 23:59:16.616 40317 40317 W A00000/com.example.smoke/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-19 23:59:16.617 40317 40317 D A01999/com.example.smoke/WindowManager: [THROTTLE-IN] wid=0 kind=size
+11-19 23:59:16.617 40317 40317 D A01999/com.example.smoke/WindowManager: [THROTTLE-OUT] wid=0 kind=size edge=leading
+11-19 23:59:16.617 40317 40317 I A00000/com.example.smoke/gpui_ohos::ohos::platform: OHOS thermal level 0 mapped to Nominal
+11-19 23:59:16.617 40317 40317 D A01999/com.example.smoke/WindowManager: [THROTTLE-IN] wid=0 kind=rect
+11-19 23:59:16.617 40317 40317 D A01999/com.example.smoke/WindowManager: [THROTTLE-OUT] wid=0 kind=rect edge=leading
+11-19 23:59:16.617 40317 40317 W A00000/com.example.smoke/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-19 23:59:16.617 40317 40317 W A00000/com.example.smoke/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-19 23:59:16.617 40317 40317 W A00000/com.example.smoke/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-19 23:59:16.617 40317 40317 W A00000/com.example.smoke/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-19 23:59:16.617 40317 40317 W A00000/com.example.smoke/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-19 23:59:16.618 40317 40317 D A01999/com.example.smoke/WindowManager: [THROTTLE-IN] wid=0 kind=rect
+11-19 23:59:16.618 40317 40317 W C0391C/com.example.smoke/AceFocus: [(100000:100000:scope)] Current focus view can not found!
+11-19 23:59:16.619 40317 40317 I A01999/com.example.smoke/MainPage: === MainPage aboutToAppear START ===
+11-19 23:59:16.619 40317 40317 I A01999/com.example.smoke/MainPage: Initializing MAIN WINDOW
+11-19 23:59:16.619 40317 40317 I A01999/com.example.smoke/MainPage: Resolved moduleName: gpui_demo
+11-19 23:59:16.619 40317 40317 I A01999/com.example.smoke/MainPage: Loading native module: gpui_demo
+11-19 23:59:16.619 40317 40317 I A01999/com.example.smoke/MainPage: Native module loaded successfully
+11-19 23:59:16.621 40317 40317 D A01999/com.example.smoke/WindowManager: applyTransparentBackground: windowId=0 isTransparent=false
+11-19 23:59:16.623 40317 40317 W C01409/com.example.smoke/APS_MANAGER: redo Connect
+11-19 23:59:16.624 40317 40317 W A00000/com.example.smoke/gpui_ohos::ohos::platform: OhosPlatform: No active windows to handle event
+11-19 23:59:16.625 40317 40317 I A01999/com.example.smoke/MenuBar: setMenuClickHandler registered for windowId=
+11-19 23:59:16.629  1102 35247 W C01727/resource_schedule_service/SceneRecognizeExt: [a92abc1cd499a7c 0 0][HandlePageReport]smart scan get config page info error, bundleName: com.example.smoke
+11-19 23:59:16.632 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style 125829872 not contains image_pattern!
+11-19 23:59:16.632 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style 125829872 not contains app_theme_pattern!
+11-19 23:59:16.632 40317 40317 W C01E00/com.example.smoke/ResourceManager: by id=125835722 limitPaths is empty
+11-19 23:59:16.632 40317 40317 E C01E00/com.example.smoke/ResourceManager: ref <private> id not found
+11-19 23:59:16.632 40317 40317 W C01E00/com.example.smoke/ResourceManager: by id=125835722 limitPaths is empty
+11-19 23:59:16.632 40317 40317 E C01E00/com.example.smoke/ResourceManager: ref <private> id not found
+11-19 23:59:16.632 40317 40317 W C03937/com.example.smoke/AceResource: [(100000:100000:scope)] Get pattern by name error, name=app_theme_pattern, bundleName: com.example.smoke, moduleName: entry
+11-19 23:59:16.632 40317 40317 W C01E00/com.example.smoke/ResourceManager: by id=125835722 limitPaths is empty
+11-19 23:59:16.632 40317 40317 E C01E00/com.example.smoke/ResourceManager: ref <private> id not found
+11-19 23:59:16.632 40317 40317 W C01E00/com.example.smoke/ResourceManager: by id=125835722 limitPaths is empty
+11-19 23:59:16.632 40317 40317 E C01E00/com.example.smoke/ResourceManager: ref <private> id not found
+11-19 23:59:16.632 40317 40317 W C03937/com.example.smoke/AceResource: [(100000:100000:scope)] Get pattern by name error, name=app_theme_pattern
+11-19 23:59:16.632 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style app_theme_pattern not contains app_theme_drag_distancethreshold!
+11-19 23:59:16.634 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style text_pattern not contains linear_split_child_min_size!
+11-19 23:59:16.634 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style text_pattern not contains menu_celia_ask_is_support!
+11-19 23:59:16.637 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style select_pattern not contains text_font_family_regular!
+11-19 23:59:16.637 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style select_pattern not contains menu_default_width!
+11-19 23:59:16.637 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style select_pattern not contains menu_min_width!
+11-19 23:59:16.637 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style select_pattern not contains menu_max_width!
+11-19 23:59:16.637 40317 40317 W C03926/com.example.smoke/AceTheme: [(100000:100000:scope)] style select_pattern not contains menu_max_width_ratio!
+11-19 23:59:16.642 40317 40317 W C03F04/com.example.smoke/MMG: [NMM:1439]key:default/ First: failed Error loading shared library lib.so: No such file or directory.Second: load module default/ failed..load  failed
+11-19 23:59:16.670 40317 40509 E C01490/com.example.smoke/HW_GPU_CPL: [nodict]sched_setscheduler set FIFO failed!
+11-19 23:59:16.800  1845  1845 E C01406/render_service/OHOS::RS: RSSurfaceRenderNode::SetClonedNodeInfo invalid clonedNodeId
+11-19 23:59:16.814  1845 32156 W C057C3/render_service/IPCObjectStub: OnRemoteRequest: unknown code:62 desc:*.ClientToServiceConnection time:94647414823125
+11-19 23:59:16.819 40215 40215 E C02401/com.huawei.hms.iapservice/USER_AUTH_NAPI: [GetAvailableStatusV9@0146:74] fail
+11-19 23:59:16.820 50637 50637 E A03D00/com.huawei.hmos.settings/JSAPP: [IAPNAPI] isBiometricPaymentEnabled err, code: 801
+11-19 23:59:16.967 40317 40317 I A00000/com.example.smoke/gpui_ohos::ohos::window: OHOS window 0 requested decorations: Server
+11-19 23:59:16.967 40317 40317 I A00000/com.example.smoke/gpui_ohos::ohos::window: OHOS accessibility adapter registered window=0
+11-19 23:59:16.981 40317 40317 I A00000/com.example.smoke/gpui_ohos::ohos::window: OHOS window 0 requested decorations: Server
+11-19 23:59:16.988 40317 40317 D A01999/com.example.smoke/WindowManager: [THROTTLE-OUT] wid=0 kind=rect edge=trailing
+11-19 23:59:16.989 40317 40317 I A03D00/com.example.smoke/JSAPP: [Menubar] onMenubarJsonChange: items=1, submenuItems=1, details=Demo: [Count menu action,Unavailable action]
+11-19 23:59:16.991 40317 40317 D A01999/com.example.smoke/WindowManager: serializeOp: window 0 queued (had prior=false)
+11-19 23:59:16.992 40317 40317 I A00000/com.example.smoke/gpui_ohos::ohos::window: OHOS window 0 applied decorations: Server
+11-19 23:59:16.992 40317 40317 I A00000/com.example.smoke/gpui_ohos::ohos::window: OHOS window 0 applied decorations: Server
+11-19 23:59:16.992 40317 40317 I A00000/com.example.smoke/gpui_ohos::ohos::platform: OHOS thermal level 0 mapped to Nominal
+11-19 23:59:16.993 40317 40317 I A01999/com.example.smoke/WindowManager: setWindowTitle 0 title="" OK
+11-19 23:59:16.993 40317 40317 I A01999/com.example.smoke/WindowManager: setWindowTitle 0 title="" OK
+11-19 23:59:17.012 40317 40317 W C03913/com.example.smoke/AceText: [(100000:100000:scope)] destroy TxtParagraph with placeholderCnt_ 0, textAlign_ 0, count 0
+11-19 23:59:17.015 40317 40317 W C01408/com.example.smoke/Text: generatePaintRegion: Call generatePaintRegion when paragraph is not formatted
+11-19 23:59:17.016 40317 40406 I A00000/com.example.smoke/gpui_ohos::ohos::platform: OHOS bundle code directory: /data/storage/el1/bundle
+11-19 23:59:17.016 40317 40317 I A01999/com.example.smoke/WindowManager: setDecorationFlags: UIAbility main window (id=0) no-op
+11-19 23:59:17.016 40317 40317 I A01999/com.example.smoke/WindowManager: setDecorationFlags: UIAbility main window (id=0) no-op
+11-19 23:59:17.017  1845 39835 E C02D66/render_service/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:17.021 40317 40317 I A00000/com.example.smoke/gpui_ohos::ohos::display: OHOS available display area: Bounds { origin: Point { x: 0px, y: 0px }, size: Size { 1831.1112px × 1307.7778px } }
+11-19 23:59:17.022 40317 40317 I A00000/com.example.smoke/gpui_ohos::ohos::display: OHOS available display area: Bounds { origin: Point { x: 0px, y: 0px }, size: Size { 1831.1112px × 1307.7778px } }
+11-19 23:59:17.022 40317 40317 I A00000/com.example.smoke/gpui_ohos::ohos::platform: OHOS displays enumerated: 1
+11-19 23:59:17.035  1845 40131 E C02D66/render_service/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:17.813 40566 40566 W C03F01/uawei.hmsapp.totemweather:form/NAPI: [AddCleanupHook] AddCleanupHook Failed, data cannot register multiple times, enable cross-thread check for more information.
+11-19 23:59:17.866  6885 40667 W C03900/com.ohos.formrenderservice/Ace: [(-1:-1:undefined)] JS module not exist in extra, name: HdsVisualComponent
+11-19 23:59:17.867  6885 40667 W C03900/com.ohos.formrenderservice/Ace: [(-1:-1:undefined)] JS module not exist in extra, name: SymbolGlyph
+11-19 23:59:17.869  6885 40667 E C03F00/com.ohos.formrenderservice/ArkCompiler: ReferenceError: NativeCustomSpan is not defined
+11-19 23:59:17.869  6885 40667 E C03F00/com.ohos.formrenderservice/ArkCompiler:     at func_main_0 (/usr1/hmos_for_system/src/increment/sourcecode/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/engine/jsEnumStyle.js:4751:1)
+11-19 23:59:17.873  6885 40667 E C03F00/com.ohos.formrenderservice/ArkCompiler: ReferenceError: NativeGestureStyle is not defined
+11-19 23:59:17.873  6885 40667 E C03F00/com.ohos.formrenderservice/ArkCompiler:     at func_main_0 (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_pc_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:21690:1)
+11-19 23:59:17.874  6885 40667 E C03F00/com.ohos.formrenderservice/ArkCompiler: [ecmascript] PandaFileSnapshotInterfaces::ReadCrossBundleHspInfo failed
+11-19 23:59:17.876  6885 40667 W C039FF/com.ohos.formrenderservice/FormRenderer: InitUIContent width = 700.199951 , height = 298.799988, borderWidth = 0.000000, formViewScale = 1.000000. formJsInfo.formData.size = 13833. formJsInfo.imageDataMap.size = 1, formId: 1385306764
+11-19 23:59:17.879  6885 40667 W C03925/com.ohos.formrenderservice/AceRouter: [(100005:100005:scope)] failed to get app iconId
+11-19 23:59:17.879  6885 40667 E C03934/com.ohos.formrenderservice/AceUIEvent: [(100005:100005:scope)] AceTransform load failed: Error loading shared library /system/lib64/libtransform_interaction_ext.z.so: No such file or directory
+11-19 23:59:17.883  6885 40667 W C03900/com.ohos.formrenderservice/Ace: [(100005:100005:scope)] not found systemTheme in HapModuleInfo, loading default OHOS_THEME
+11-19 23:59:17.884  6885 40667 W C03900/com.ohos.formrenderservice/Ace: [(100005:100005:scope)] GetAsset failed: resources/styles/default.json
+11-19 23:59:17.889  6885 40667 W C03900/com.ohos.formrenderservice/Ace: [(100005:100005:scope)] [Engine Log] can't find this page ets/widget/HoursCard.abc path
+11-19 23:59:17.902  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag city changed with form=,city={"cityCode":"57463","cityId":1,"cityLevel":3,"cityName":"*台*","countryCode":"CN","isCurrent":true,"isDays":false,"isDouble":false,"isHome":false,"isTravelMode":false,"secondCountryCode":"CN","secondHome":false,"secondLocation":false,"secondTimeZoneOffset":999,"systemTimeZone":"Asia/Shanghai","timeZone":"Asia/Shanghai","timeZoneOffset":-8}
+11-19 23:59:17.903  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag hours changed with form=1385306764,size=6,begin={"hourTime":"半夜12:00","temperature":"3","weatherIcon":33,"weatherIconSrc":125833221,"weatherType":"晴"}
+11-19 23:59:17.905  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag aboutToAppear execute with form=1385306764.
+11-19 23:59:17.905  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag doPostCardAction with form=1385306764,param={"cityId":"1","cityCode":"57463","extend":"","fromBrief":"false","formName":"weather","sheetPage":6,"choiceType":0,"selectedIndex":1,"haFormName":"weatherGlow","isCurrent":"true","smartSettings":"auto","formLocation":0}
+11-19 23:59:17.905  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag getFormLinkParams with form=1385306764,param={"cityId":"1","cityCode":"57463","extend":"","fromBrief":"false","formName":"weather","sheetPage":6,"choiceType":0,"selectedIndex":1,"haFormName":"weatherGlow","isCurrent":"true","smartSettings":"auto","formLocation":0}
+11-19 23:59:17.906  6885 40667 W C03926/com.ohos.formrenderservice/AceTheme: [(100005:100005:scope)] style 125829872 not contains app_theme_pattern!
+11-19 23:59:17.906  6885 40667 W C01E00/com.ohos.formrenderservice/ResourceManager: by id=125835722 limitPaths is empty
+11-19 23:59:17.906  6885 40667 E C01E00/com.ohos.formrenderservice/ResourceManager: ref <private> id not found
+11-19 23:59:17.906  6885 40667 W C01E00/com.ohos.formrenderservice/ResourceManager: by id=125835722 limitPaths is empty
+11-19 23:59:17.906  6885 40667 E C01E00/com.ohos.formrenderservice/ResourceManager: ref <private> id not found
+11-19 23:59:17.906  6885 40667 W C03937/com.ohos.formrenderservice/AceResource: [(100005:100005:scope)] Get pattern by name error, name=app_theme_pattern, bundleName: com.huawei.hmsapp.totemweather, moduleName: product
+11-19 23:59:17.906  6885 40667 W C01E00/com.ohos.formrenderservice/ResourceManager: by id=125835722 limitPaths is empty
+11-19 23:59:17.906  6885 40667 E C01E00/com.ohos.formrenderservice/ResourceManager: ref <private> id not found
+11-19 23:59:17.906  6885 40667 W C01E00/com.ohos.formrenderservice/ResourceManager: by id=125835722 limitPaths is empty
+11-19 23:59:17.906  6885 40667 E C01E00/com.ohos.formrenderservice/ResourceManager: ref <private> id not found
+11-19 23:59:17.906  6885 40667 W C03937/com.ohos.formrenderservice/AceResource: [(100005:100005:scope)] Get pattern by name error, name=app_theme_pattern
+11-19 23:59:17.906  6885 40667 W C03926/com.ohos.formrenderservice/AceTheme: [(100005:100005:scope)] style app_theme_pattern not contains app_theme_drag_distancethreshold!
+11-19 23:59:17.907  6885 40667 W C03926/com.ohos.formrenderservice/AceTheme: [(100005:100005:scope)] style text_pattern not contains linear_split_child_min_size!
+11-19 23:59:17.907  6885 40667 W C03926/com.ohos.formrenderservice/AceTheme: [(100005:100005:scope)] style text_pattern not contains menu_celia_ask_is_support!
+11-19 23:59:17.908  6885 40667 W C03926/com.ohos.formrenderservice/AceTheme: [(100005:100005:scope)] style 125829872 not contains divider_pattern!
+11-19 23:59:17.908  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: SunsetCoasterCardTag getParams param={"cityId":"1","cityCode":"57463","formName":"weather","haFormName":"weatherGlow","sheetPage":6,"actionType":"clockGlowSpot","spotInfo":"{\"id\":\"9907303129720885632\",\"lat\":\"\",\"lon\":\"\",\"title\":\"北京丰台区东高地公园\",\"updateTime\":1795098380669}"}
+11-19 23:59:17.908  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: SunsetCoasterCardTag getFormLinkParams with form=1385306764,param={"cityId":"1","cityCode":"57463","formName":"weather","haFormName":"weatherGlow","sheetPage":6,"actionType":"clockGlowSpot","spotInfo":"{\"id\":\"9907303129720885632\",\"lat\":\"\",\"lon\":\"\",\"title\":\"北京丰台区东高地公园\",\"updateTime\":1795098380669}"}
+11-19 23:59:17.908  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: SunsetCoasterCardTag getParams param={"cityId":"1","cityCode":"57463","formName":"weather","haFormName":"weatherGlow","sheetPage":6,"choiceType":0,"selectedIndex":1,"doReminder":1,"glowIndex":1,"glowType":0}
+11-19 23:59:17.908  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: SunsetCoasterCardTag getFormLinkParams with form=1385306764,param={"cityId":"1","cityCode":"57463","formName":"weather","haFormName":"weatherGlow","sheetPage":6,"choiceType":0,"selectedIndex":1,"doReminder":1,"glowIndex":1,"glowType":0}
+11-19 23:59:17.909  6885 40667 E C02D66/com.ohos.formrenderservice/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:17.917  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: SunsetCoasterCardTag loadingStatus=1,image={"id":150997168,"type":20000,"params":[],"bundleName":"com.huawei.hmsapp.totemweather","moduleName":"product"},form=1385306764
+11-19 23:59:17.917  6885 40667 W C03926/com.ohos.formrenderservice/AceTheme: [(100005:100005:scope)] style 125829872 not contains image_pattern!
+11-19 23:59:17.919  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag city changed with form=1385306764,city={"cityCode":"57463","cityId":1,"cityLevel":3,"cityName":"*台*","countryCode":"CN","isCurrent":true,"isDays":false,"isDouble":false,"isHome":false,"isTravelMode":false,"secondCountryCode":"CN","secondHome":false,"secondLocation":false,"secondTimeZoneOffset":999,"systemTimeZone":"Asia/Shanghai","timeZone":"Asia/Shanghai","timeZoneOffset":-8}
+11-19 23:59:17.920  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag hours changed with form=1385306764,size=6,begin={"hourTime":"半夜12:00","temperature":"3","weatherIcon":33,"weatherIconSrc":125833221,"weatherType":"晴"}
+11-19 23:59:17.934  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag doPostCardAction with form=1385306764,param={"cityId":"1","cityCode":"57463","extend":"","fromBrief":"false","formName":"weather","sheetPage":6,"choiceType":0,"selectedIndex":1,"haFormName":"weatherGlow","isCurrent":"true","smartSettings":"auto","formLocation":0}
+11-19 23:59:17.934  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag getFormLinkParams with form=1385306764,param={"cityId":"1","cityCode":"57463","extend":"","fromBrief":"false","formName":"weather","sheetPage":6,"choiceType":0,"selectedIndex":1,"haFormName":"weatherGlow","isCurrent":"true","smartSettings":"auto","formLocation":0}
+11-19 23:59:17.935  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: SunsetCoasterCardTag getParams param={"cityId":"1","cityCode":"57463","formName":"weather","haFormName":"weatherGlow","sheetPage":6,"actionType":"clockGlowSpot","spotInfo":"{\"id\":\"9907303129720885632\",\"lat\":\"\",\"lon\":\"\",\"title\":\"北京丰台区东高地公园\",\"updateTime\":1795098380669}"}
+11-19 23:59:17.935  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: SunsetCoasterCardTag getFormLinkParams with form=1385306764,param={"cityId":"1","cityCode":"57463","formName":"weather","haFormName":"weatherGlow","sheetPage":6,"actionType":"clockGlowSpot","spotInfo":"{\"id\":\"9907303129720885632\",\"lat\":\"\",\"lon\":\"\",\"title\":\"北京丰台区东高地公园\",\"updateTime\":1795098380669}"}
+11-19 23:59:17.935  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: SunsetCoasterCardTag getParams param={"cityId":"1","cityCode":"57463","formName":"weather","haFormName":"weatherGlow","sheetPage":6,"choiceType":0,"selectedIndex":1,"doReminder":1,"glowIndex":1,"glowType":0}
+11-19 23:59:17.935  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: SunsetCoasterCardTag getFormLinkParams with form=1385306764,param={"cityId":"1","cityCode":"57463","formName":"weather","haFormName":"weatherGlow","sheetPage":6,"choiceType":0,"selectedIndex":1,"doReminder":1,"glowIndex":1,"glowType":0}
+11-19 23:59:18.127  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag city changed with form=1385306764,city={"cityCode":"57463","cityId":1,"cityLevel":3,"cityName":"*台*","countryCode":"CN","isCurrent":true,"isDays":false,"isDouble":false,"isHome":false,"isTravelMode":false,"secondCountryCode":"CN","secondHome":false,"secondLocation":false,"secondTimeZoneOffset":999,"systemTimeZone":"Asia/Shanghai","timeZone":"Asia/Shanghai","timeZoneOffset":-8}
+11-19 23:59:18.128  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag hours changed with form=1385306764,size=6,begin={"hourTime":"半夜12:00","temperature":"3","weatherIcon":33,"weatherIconSrc":125833221,"weatherType":"晴"}
+11-19 23:59:18.139  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag doPostCardAction with form=1385306764,param={"cityId":"1","cityCode":"57463","extend":"","fromBrief":"false","formName":"weather","haFormName":"hoursCard","isCurrent":"true","smartSettings":"auto","formLocation":0}
+11-19 23:59:18.139  6885 40667 W A03D00/com.ohos.formrenderservice/JSAPP: WeatherCardMultiHoursTag getFormLinkParams with form=1385306764,param={"cityId":"1","cityCode":"57463","extend":"","fromBrief":"false","formName":"weather","haFormName":"hoursCard","isCurrent":"true","smartSettings":"auto","formLocation":0}
+11-19 23:59:18.557  5105 56734 W C0470A/gameservice_server/GameNearby: [(HandleGameRenderPropertyChange:905)]gameProperty-change, pid=40317 not in cache
+11-19 23:59:18.557 40317 40428 E C0470A/com.example.smoke/GameServicePerf: [nodict]Read result failed, code is: 7.
+11-19 23:59:18.557 40317 40428 E C0470A/com.example.smoke/GameNearby: [(HandleBufferData:68)]GameService-graphics: game opt disable
+11-19 23:59:19.338  6885 40677 E C02D66/com.ohos.formrenderservice/XPERF_SERVICE: [a92ab11cd40ed6b 3fa791e 3ee53a4][CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:19.615 40317 40440 E C02D66/com.example.smoke/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-19 23:59:21.893 40624 40624 W C03F04/om.huawei.hms.analyticsservice/MMG: [NMM:1439]key:default/yundun First: failed do_dlsym failed: Symbol not found: napi_onLoad, version: null so=/system/lib64/module/app/ability/libsendablecontextmanager_napi.z.so.Second: failed /system/lib64/module/libyundun_napi.z.so not exist.load /system/etc/abc/yundun.abc failed
+11-19 23:59:23.673 40566 40661 E C03F01/uawei.hmsapp.totemweather:form/NAPI: [687469772074786 35646f6 8195b1][EvaluateWorkerGC] ArkIdleMonitor: tid: 12 is dead!

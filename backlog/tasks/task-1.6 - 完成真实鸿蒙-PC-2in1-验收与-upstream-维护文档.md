@@ -4,6 +4,7 @@ title: 完成真实鸿蒙 PC/2in1 验收与 upstream 维护文档
 status: To Do
 assignee: []
 created_date: '2026-11-19T03:38:00Z'
+updated_date: '2026-11-21T01:44:00Z'
 labels:
   - ohos
   - gpui
@@ -28,6 +29,16 @@ ordinal: 7000
 - [ ] #2 远端 core 重启、网络断开和 Ability 恢复场景有结果记录
 - [ ] #3 维护文档记录 upstream 同步方式和 OHOS 补丁边界
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+## 参考文档（开工先读，索引见 backlog/docs/README.md）
+
+- 现成的复核清单（验收时改成本版本）：backlog/docs/selftest-1.1.md
+- 环境与设备行为：backlog/docs/device/setup.md
+- 总判断与条件表：backlog/docs/device/spike-report.md
+<!-- SECTION:NOTES:END -->
 
 ## Spec
 

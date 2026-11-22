@@ -1,0 +1,502 @@
+11-18 21:41:52.857     0     0 I I00000/HiLog: ========Zeroth log of type: init
+11-18 21:41:52.784   633   633 I I02C01/hmos_cust_carrier_mount/CustCarrierMount: MountCarrierToShared start
+11-18 21:41:52.784   633   633 I I02C01/hmos_cust_carrier_mount/CustCarrierMount: success to mount carrier to shared
+11-18 21:41:52.784   633   633 I I02C01/hmos_cust_carrier_mount/CustCarrierMount: MountCarrierToShared start
+11-18 21:41:52.784   633   633 I I02C01/hmos_cust_carrier_mount/CustCarrierMount: success to mount ANCO_APP_DATA to shared
+11-18 21:41:54.972  1172  1172 E I04301/light_sensor/LIGHT_SENSOR: AlsGetDetailInfo: readBytes fail, readBytes 12
+11-18 21:41:54.972  1172  1172 E I04301/light_sensor/LIGHT_SENSOR: AlsGetDetailInfo: readBytes fail, readBytes 13
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/fc_params.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/gru_params.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_conv1.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile1.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile2_depthwise.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile3.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/fc_params_unlevel.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/gru_params_unlevel.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_conv1_unlevel.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile1_unlevel.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile2_depthwise_unlevel.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile3_unlevel.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/fc_params_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/gru_params_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_conv1_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile1_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile2_depthwise_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile3_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/fc_params_unlevel_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/gru_params_unlevel_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_conv1_unlevel_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile1_unlevel_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile2_depthwise_unlevel_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: ProcessXml Get lushan xml fail, file name = /chip_prod/etc/sensors/lushan/rotate_mobile3_unlevel_unfold.xml
+11-18 21:41:54.973  1172  1172 E I04301/light_sensor/LU_SHAN: Failed to open /dev/lushan for finish, fd = -1  reason No such file or directory
+11-18 21:41:55.328  1415  1415 W I02C01/hmos_cust_carrier_mount/CustCarrierMount: not exsit CUST_GLOBAL_CARRIER_DIR or COTA_PARAM_CARRIER_DIR
+11-21 02:53:05.035  1939  4320 I C05101/file_guard/FileGuard: [HandleDriverEvents:444]handler driver msg, type=0, cmd=122
+11-21 02:53:05.035  1939  4320 I C05101/file_guard/FileGuard: [GetProcUidByPid:39]check uid:2000
+11-21 02:53:05.035  1939  4320 I C05101/file_guard/FileGuard: [HandleDriverEventsThread:527]HandleDriverEvents success, msg tp 1795200785035
+11-21 02:53:05.035 57237 46341 I C02D13/hdcd/HDC_LOG: [FinishShellProc:131] FinishShellProc finish pipeRead fd:31 pid:46340 count:1
+11-21 02:53:05.035 57237 46341 I C02D13/hdcd/HDC_LOG: [TaskFinish:55] HdcTaskBase::TaskFinish notify begin type:0 cid:4039932226 sid:249******121(L:10)
+11-21 02:53:05.036 57237 46341 I C02D13/hdcd/HDC_LOG: [TaskFinish:58] HdcTaskBase::TaskFinish notify end type:0 cid:4039932226 sid:249******121(L:10)
+11-21 02:53:05.037 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:4039932226 command:2
+11-21 02:53:05.037 57237 57241 W C02D13/hdcd/HDC_LOG: [BeginRemoveTask:163] BeginRemoveTask taskType:0 channelId:4039932226
+11-21 02:53:05.037 57237 57241 W C02D13/hdcd/HDC_LOG: [ClearOwnTasks:193] ClearOwnTasks OP_CLEAR finish, sessionId:249******121(L:10) channelIDInput:4039932226
+11-21 02:53:05.037 57237 57241 W C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:118] taskClassDeleteRetry start clear task, taskType:0 cid:4039932226 sid:249******121(L:10)
+11-21 02:53:05.037 57237 57241 I C02D13/hdcd/HDC_LOG: [DoRelease:111] DoRelease rc:-3 pid:46340
+11-21 02:53:05.037 57237 57241 I C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:129] TaskDelay task remove retry count 0/30, taskType:0 channelId:4039932226, sessionId:249******121(L:10)
+11-21 02:53:05.037 57237 57241 I C02D13/hdcd/HDC_LOG: [~HdcDaemonUnity:35] ~HdcDaemonUnity cid:4039932226 sid:249******121(L:10)
+11-21 02:53:05.037 57237 57241 I C02D13/hdcd/HDC_LOG: [~HdcTaskBase:40] ~HdcTaskBase type:0 cid:4039932226 sid:249******121(L:10)
+11-21 02:53:05.037 57237 57241 W C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:137] TaskDelay task remove finish, channelId:4039932226
+11-21 02:53:05.037 57237 57241 I C02D13/hdcd/HDC_LOG: [DispUvStreamInfo:1072] before uv handle close, the uv handle type is 13
+11-21 02:53:05.044 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:4039932226 command:2
+11-21 02:53:05.058  1146  5827 W C02160/hiaiserver/RUNTIME: DeviceOpen:363 Device open success.
+11-21 02:53:05.061  1146  5827 W C02160/hiaiserver/RUNTIME: DeviceClose:377 Device close success
+11-21 02:53:05.093  1914 40033 I C00102/bluetooth_service/bt_server_ble_central_manager: [13]OnScanCallback: pid:1964 uid:7680 address:54:52:**:**:**:6D passed filter.
+11-21 02:53:05.100  4392 44174 E C01650/com.ohos.sceneboard/Config: Log:Error(1) errno is:0 no such table: api***ats in "INSERT INTO api***ats(api***,kit***,met***) VALUES (?,?,?)".
+11-21 02:53:05.100  4392 44174 E C01650/com.ohos.sceneboard/SqliteStatement: PrintInfoForDbError:DbError errCode:27394103 errno:0 DbName: app***.db 
+11-21 02:53:05.101  4392 44174 E C02D07/com.ohos.sceneboard/ApiStatsStorage: failed to backup api metric, kitName=NearlinkKit, apiName=RemoteDevice.getConnectionState,                     ret=-1
+11-21 02:53:05.114  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:05.119  1914 40013 I C00102/bluetooth_service/bt_server_ble_central_manager: [13]OnScanCallback: pid:1964 uid:7680 address:F9:F6:**:**:**:D7 passed filter.
+11-21 02:53:05.147  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:05.153  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: DumpData# DNS:0,0,0 WifiId:0,2,2,0,0,24019,19215,0,0,0,0,-33,-79,45,67,1, Flag2:[1,1,1,1],[126,126,126,146],[-33,-33,-33,-33,-33,-33,-33,-33,-33,-33],0,11,2,5,4, UID:1051 ChId:2 Tcp:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0 UID:0 ChId:2 Tcp:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0 UID:20020206 ChId:2 Tcp:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0 Mov:0
+11-21 02:53:05.153  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: AdaBoostPredict# Ada,index:2,NisPsSlow:0,NProba:315,rssi:-40,noise:-79,chload:67,uldelay:1,rtt:0
+11-21 02:53:05.153  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: AdaBoostPredict# Ada_app,index:2,NisPsSlow:0,NProba:315,rssi:-40,noise:-79,chload:67,uldelay:1,rtt:0
+11-21 02:53:05.154  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: networkQoeChanged:20020206,0,4,0,0,315,0,0,1,2,2,2,4,0,0,315,0,-33,4,0,0,2401900,1921500,11,10,0,0,0,[2,-79,67,1]
+11-21 02:53:05.154  1219  2484 I C015B5/netmanager/NetMgrEnhanced: network type 3g 2g unknown: true slotId: 0
+11-21 02:53:05.178  2259 12097 I C04619/CollaborationFwk/Detect: CheckTimout# DetectTimer check, key: 24_****0_0, now: 191476175, recentActiveTime: 0, recentFarTime: 0, timeout: 0, farTimeout: 0
+11-21 02:53:05.343  1102 41230 I C02948/resource_schedule_service/ThermalAware: [a92ab1970240da4 1afce98 345ccc6][settings_data_listener.cpp] settings.thermal.thermal_log_state, value 19#40#262144#0#0#0
+11-21 02:53:05.346  1102 46232 I C01702/resource_schedule_service/CGS: [a92ab1970240da4 17951d1 37b668]CgroupSuppressionDecider isSuppressionState_:0, cpuLoadPercent:7, thermalLevel:0, isBootCompleted:0, isContinuousStartUp:0,
+11-21 02:53:05.347  1970 39048 I C01651/distributeddata/DataShareServiceStub: [a92ab1970240da4 20e73f2 1afce98]OnRemoteRequest: code:21, callingPid:1102
+11-21 02:53:05.351  1970 39048 I C01651/distributeddata/DataShareServiceStub: [a92ab1970240da4 20e73f2 1afce98]OnUpdateEx: Update uri:******_log_state, e:0, s:1
+11-21 02:53:05.351  1934  3413 I C01312/foundation/DbObsMgr: [a92ab1970240da4 1e8ac04 2bf1ac][dataobs_mgr_inner.cpp155]notify uri:datash***state obsList:p:669Id:466,
+11-21 02:53:05.351  1102 41230 I C02948/resource_schedule_service/ThermalAware: [a92ab1970240da4 1afce98 345ccc6][thermal_aware_event_handler.cpp] continuous startup change to: 0
+11-21 02:53:05.357  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:05.359   669 37228 E C01651/hiview/datashare_result_set: [a92ab1970240da4 d2a85e 1e8ac04]GoToRow: pos oor 357, 357
+11-21 02:53:05.442  1914 40029 I C00102/bluetooth_service/bt_server_ble_central_manager: [13]OnScanCallback: pid:1964 uid:7680 address:6F:31:**:**:**:51 passed filter.
+11-21 02:53:05.444  1914 40029 I C00102/bluetooth_service/bt_server_ble_central_manager: [13]OnScanCallback: pid:1964 uid:7680 address:5F:2E:**:**:**:85 passed filter.
+11-21 02:53:05.447  1914 40029 I C00102/bluetooth_service/bt_server_ble_central_manager: [13]OnScanCallback: pid:1964 uid:7680 address:C8:0F:**:**:**:A2 passed filter.
+11-21 02:53:05.531  1562  3195 E A03101/aptouch_daemon/afehal: thp_afe_force_exit_idle IN
+11-21 02:53:05.534  1562  3195 E A03101/aptouch_daemon/afehal: thp_afe_force_exit_idle OUT
+11-21 02:53:05.534  1562  3195 I C02503/aptouch_daemon/TsaFrame: UpdateWorkMode[1151] ForceExitIdle, ret=[0]
+11-21 02:53:05.552  1562  3195 W C02503/aptouch_daemon/TsaFrame: [0]idle out.
+11-21 02:53:05.657  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:05.658  1686 30233 I C057A3/softbus_server/DiscBle: SharePolicyReport# policy report to share
+11-21 02:53:05.658  2259 35297 I C04614/CollaborationFwk/ShareService: [SoftbusAdapter.cpp:64] GetCustInfo# get custRequest:
+11-21 02:53:05.658  2259 35297 I C04614/CollaborationFwk/ShareService: [SoftbusAdapter.cpp:46] GetAbility# get ability:8
+11-21 02:53:05.658  2259 35297 I C04614/CollaborationFwk/ShareService: [SwingManager.cpp:621] IsSwingDevice# OnPolicyReport isSwing:0
+11-21 02:53:05.658  2259 35297 I C04614/CollaborationFwk/ShareService: [ParameterGenerator.cpp:397] IsSameAccountHashWithLocal# peer no account
+11-21 02:53:05.658  2259 35297 I C04614/CollaborationFwk/ShareService: [ParameterGenerator.cpp:442] GetRequestOrReplyUserProfile# custRequest: is old device with no user profile
+11-21 02:53:05.658  2259 35297 E C05701/CollaborationFwk/CommSvc: GetService# SoftBusServer GetService inner enter.
+11-21 02:53:05.659  1686 30233 I C057A3/softbus_server/DiscBle: ShareBleSetPublishPolicy# share process reject reply
+11-21 02:53:05.659  2259 35297 I C04610/CollaborationFwk/BeDiscoverSide.cpp: [comm]OnPolicyReportEvent: detectable: 3 policy reject, result: 0
+11-21 02:53:05.695  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:05.816  1102 41224 I C01731/resource_schedule_service/SUSPEND_MSG: [a92ab59711c704d 0 0]SaCtrlStop ctrlInfo: saId:3703, saName:inputmethod_service, saUid:3820, uid:20020039, bundleName:, pid:5037, delayTime:-1, pT:-1, eT:2, isApplyResource:0, forceFreeze:0, resourceFlags:0
+11-21 02:53:05.816  1102 40104 I C01702/resource_schedule_service/CgroupSchedEnhance: [a92ab59711c704d 0 0]HandleResTypeSAControlAppEvent pid=5037 saName = inputmethod_service 1
+11-21 02:53:05.820   856 60765 I C01707/concurrent_task_service/CONCUR: [a92ab59711c704d 0 0][ProcMgr] auth extProcStatus 3 for pid 5037 success with ret = 0
+11-21 02:53:05.820  1102 40104 I C01702/resource_schedule_service/CgroupAdjuster: [a92ab59711c704d 0 0]ApplyProcessGroup:5037's cgroup from 4 to 1. Reason:20008. Event:1
+11-21 02:53:05.820  1102 46244 I C01704/resource_schedule_service/TagSched: [a92ab59711c704d 0 0][ReportCgroupInfo]ReportCgroupInfo: pid:5037 from 4 to 1 withSuppressType: 0
+11-21 02:53:05.821  1102 38844 I C01706/resource_schedule_service/ueaServer-IntelliSenseServer: [a92ab59711c704d 0 0]pid: 5037 Get ReportCgroupChange: oldGroup: 4 to 1
+11-21 02:53:05.826   856 60765 I C01707/concurrent_task_service/CONCUR: [a92ab59711c704d 0 0][ProcMgr] auth status 4 for app 5037, ret = 0
+11-21 02:53:05.826   856 60765 I C01707/concurrent_task_service/CONCUR: [a92ab59711c704d 0 0]app 5037 background
+11-21 02:53:05.827  1632 31839 I C01560/wifi_manager_service/StaStateMachine: SignalPoll,bssid:02:77:**:**:**:79,ssid:Mus*****_5G,networkId:1,band:2,freq:5220,rssi:-33,noise:-78,chload:87,snr:46,ulDelay:1,txLinkSpeed:24019,rxLinkSpeed:19215,txBytes:69776748,rxBytes:1634369382,txFailed:0,txPackets:192270,rxPackets:1213536,wifiCategory:3, wifiLinkType:0,GetWifiStandard:7,rxmax:2401,txmax:2401,connState:4,detState:10,lastSignal:4,chloadSelf:0,c0Rssi:0,c1Rssi:0
+11-21 02:53:05.828  1632 31839 I C01560/wifi_manager_service/WifiNetworkMgrExtChr: WifiNetworkMgrExtChr GetInstance
+11-21 02:53:05.830  4392  4392 I A01A00/com.ohos.sceneboard/SYS_UI: wifiIconPC: wifiIconPC :  onStreamChange data : 1
+11-21 02:53:05.831  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_InputPanel: syncInner
+11-21 02:53:05.831  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_DictLoadManager: no need to sync user dict, last sync was recent.
+11-21 02:53:05.831  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_DictLoadManager: Sync time is already set, no need to sync.
+11-21 02:53:05.831  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_KbdHwIdManager: check accountList, accountList.length: 2
+11-21 02:53:05.835  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_WorkSchedulerUtil: time gap not satisfied: 13961217
+11-21 02:53:05.835  5037  5037 W A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_BackgroundTaskManage: skip because time gap not satisfied
+11-21 02:53:05.836  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_CloudSyncManager: less than three day,no synchronization required
+11-21 02:53:05.840  1723 39988 I C02986/powermgr/DisplayPowerBrightness: PrintCurrentLuxLog, lux=[0.0/349, 0.0/349, 0.0/351, 0.0/350, 0.0/349, 0.0|191476836], slux=0.00, flux=0.00, blux=0.00, oLux=0.00, bTh=5.00, bTh2=3.00, sbTh=120.00, dTh=-1.00, dTh2=-1.00, bt=1200, dt=6000, pxs=0, sz=30, bl=10, scene=DefaultMode, als=1, als1=0, color=0, pxa=0, locked=0, dl=10.00, IsFrontSensorCovered=0
+11-21 02:53:05.841  4392  4392 I A01A00/com.ohos.sceneboard/SYS_UI: wifiIconPC: wifiIconPC contentColor:#000000
+11-21 02:53:05.843  4392  4392 I A01A00/com.ohos.sceneboard/SYS_UI: wifiIconPC: wifiIconPC contentColor:#000000
+11-21 02:53:05.844   988  1665 I C02699/memmgrservice/MM: CheckThreshold curBufKB=18259968
+11-21 02:53:05.846   669 34398 W C02D15/hiview/XPower: [task_174]#record top temp [chargeCurrent] failed, chargeCurrent is [-1]
+11-21 02:53:05.846   669 34398 W C02D15/hiview/XPower: [task_174]#record top temp [modemSignalLevel] failed, modemSignalLevel is [-1]
+11-21 02:53:05.846   669 34398 E C02D15/hiview/XPower: [task_174]#ThermalHandler-agent [QuerySceneRequiredInfo] Failed
+11-21 02:53:05.847   669 34398 W C02D15/hiview/XPower: [task_174]#ThermalDaemon:can't find type [charger], return INVALID_TEMP
+11-21 02:53:05.847   669 34398 W C02D15/hiview/XPower: [task_174]#ThermalDaemon:can't find type [pa_0], return INVALID_TEMP
+11-21 02:53:05.847   669 34398 W C02D15/hiview/XPower: [task_174]#ThermalDaemon:can't find type [pa_1], return INVALID_TEMP
+11-21 02:53:05.847   669 34398 W C02D15/hiview/XPower: [task_174]#ThermalDaemon:can't find type [dcxo0], return INVALID_TEMP
+11-21 02:53:05.847  4392  4392 I C02B61/com.ohos.sceneboard/ImageSource: CreatePixelMap success, dSize:(65,65),sSize: (65,65),hard:0,dHdr:1,sHdr:1,mType: 4,cost 2080 us
+11-21 02:53:05.847  4392  4392 I C02B61/com.ohos.sceneboard/imageUtils: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+11-21 02:53:05.850  4392  4692 I C0420C/com.ohos.sceneboard/WMSEvent: ConstructDisplayGroupInfos: displayGroupId=0, groupType=2, mmiGroupType=0
+11-21 02:53:05.854  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:05.858  4392  4692 I C0420C/com.ohos.sceneboard/WMSEvent: ConstructDisplayGroupInfos: displayGroupId=0, groupType=2, mmiGroupType=0
+11-21 02:53:05.859   669 34398 E C01651/hiview/datashare_result_set: GoToRow: pos oor 357, 357
+11-21 02:53:05.861   669 34398 W C02D15/hiview/XPower: [task_174]#ThermalHandler gnssWorkType 0 is invalid, state is 3!
+11-21 02:53:05.863   669 44495 E C02D15/hiview/XPower: [task_174]#HighTempMonitor: no camera data found
+11-21 02:53:05.864   669 34389 I C01650/hiview/Config: Log:Error(284) aut***tic index on lat***(for***und) 
+11-21 02:53:05.865   669 34389 E C02D15/hiview/XPower: [task_174]#HighTempMonitor: no Window data found
+11-21 02:53:05.920  1519  1552 W C01C42/time_service/SA: tg:7680 10990 0
+11-21 02:53:05.920  1519  1552 W C01C42/time_service/SA: we:10990 191479917
+11-21 02:53:05.920  1519  1552 W C01C42/time_service/SA: t3 1
+11-21 02:53:05.920  1519  1552 W C01C42/time_service/SA: t3 2999
+11-21 02:53:05.933 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 19 dirty_rows=26..=26 shaped_rows=2 cached_rows=25 bg_quads=361 texts=926 glyphs=0 images=1 cells=357 cols=116 rows=27 prepaint_ms=2.70 paint_ms=5.79 scale=1.8000 cell_w=9.4444 cell_h=21.6667 mode=cell force_full=false debug=false ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 02:53:05.940 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 02:53:05.940 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 02:53:05.940 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 02:53:05.940 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 02:53:05.940 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 631.11115, 9.444445, 21.666626)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 02:53:05.951 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger_sc4/direct_charge_succ is invalid
+11-21 02:53:05.951 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger_sc/direct_charge_succ is invalid
+11-21 02:53:05.951 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger/direct_charge_succ is invalid
+11-21 02:53:05.951 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/charge_data/chargerType is invalid
+11-21 02:53:05.951 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger_sc4/direct_charge_succ is invalid
+11-21 02:53:05.951 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger_sc/direct_charge_succ is invalid
+11-21 02:53:05.951 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger/direct_charge_succ is invalid
+11-21 02:53:05.952 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/charge_data/chargerType is invalid
+11-21 02:53:05.952 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/adapter/adapter_code is invalid
+11-21 02:53:05.952 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/adapter/prot_type is invalid
+11-21 02:53:05.952 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger_sc4/direct_charge_succ is invalid
+11-21 02:53:05.952 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger_sc/direct_charge_succ is invalid
+11-21 02:53:05.953 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger/direct_charge_succ is invalid
+11-21 02:53:05.954 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger_sc4/direct_charge_succ is invalid
+11-21 02:53:05.954 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger_sc/direct_charge_succ is invalid
+11-21 02:53:05.954 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger/direct_charge_succ is invalid
+11-21 02:53:05.954 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_typec/typec/succ_value is invalid
+11-21 02:53:05.954 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/adapter/third_party_id is invalid
+11-21 02:53:05.955 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/charge_data/charge_done_status is invalid
+11-21 02:53:05.956 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger_sc4/direct_charge_succ is invalid
+11-21 02:53:05.956 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger_sc/direct_charge_succ is invalid
+11-21 02:53:05.956 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger/direct_charge_succ is invalid
+11-21 02:53:05.957 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/charge_data/Ibus is invalid
+11-21 02:53:05.957 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger_sc4/direct_charge_succ is invalid
+11-21 02:53:05.957 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger_sc/direct_charge_succ is invalid
+11-21 02:53:05.958 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/direct_charger/direct_charge_succ is invalid
+11-21 02:53:05.958 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/charger/charge_data/Vbus is invalid
+11-21 02:53:05.959 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/leds/lcd_backlight0/brightness is invalid
+11-21 02:53:05.959 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/leds/lcd_backlight0/brightness is invalid
+11-21 02:53:05.959 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/bat_heating/heat_up is invalid
+11-21 02:53:05.960 57418 57419 E C02925/bms_behavior/bms_behavior: [GetTemp]: tz charger not exist
+11-21 02:53:05.960 57418 57419 E C02925/bms_behavior/bms_behavior: [GetTemp]: tz usb_port not exist
+11-21 02:53:05.960 57418 57419 E C02925/bms_behavior/bms_file: [BmsFileReadBuffer]: file /sys/class/hw_power/adapter/adapter_code is invalid
+11-21 02:53:05.997 63952 64584 I C01CDD/anco_service_broker/GraphicBroker: DispatchCommand read cmd no : 6
+11-21 02:53:05.997 63952 64584 I C01CDD/anco_service_broker/GraphicBroker: DispatchCommand read cmd no : 6 end
+11-21 02:53:06.062  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:06.064  1146  5827 W C02160/hiaiserver/RUNTIME: DeviceOpen:363 Device open success.
+11-21 02:53:06.068  1146  5827 W C02160/hiaiserver/RUNTIME: DeviceClose:377 Device close success
+11-21 02:53:06.088 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:1788013472 command:1001
+11-21 02:53:06.088 57237 57241 I C02D13/hdcd/HDC_LOG: [DispatchTaskData:1676] New HTaskInfo cid:1788013472 sid:249******121(L:10) command:1001
+11-21 02:53:06.088 57237 57241 I C02D13/hdcd/HDC_LOG: [AdminTask:911] AdminTask add task type:0 cid:1788013472 sid:249******121(L:10) mapsize:1
+11-21 02:53:06.088 57237 57241 I C02D13/hdcd/HDC_LOG: [HdcTaskBase:34] HdcTaskBase type:0 cid:1788013472 sid:249******121(L:10)
+11-21 02:53:06.088 57237 57241 I C02D13/hdcd/HDC_LOG: [CommandDispatch:425] Unity CommandDispatch command:1001 cid:1788013472 sid:249******121(L:10)
+11-21 02:53:06.088 57237 57241 W C02D13/hdcd/HDC_LOG: [GetDevItem:35] GetDevItem false key:persist.hdc.root
+11-21 02:53:06.088 57237 57241 I C02D13/hdcd/HDC_LOG: [ThreadFork:188] Popen pipe fds[pipeRead]:31 fds[pipeWrite]:43, mode 0
+11-21 02:53:06.099 57237 57241 I C02D13/hdcd/HDC_LOG: [ExecuteCommand:246] ExecuteCommand cmd:uit******020(L:28) fd:31 pid:46356
+11-21 02:53:06.100 57237 57241 I C02D13/hdcd/HDC_LOG: [CommandDispatch:497] Unity CommandDispatch command:1001 finish cid:1788013472 sid:249******121(L:10)
+11-21 02:53:06.117  1914 40013 I C00102/bluetooth_service/bt_server_ble_central_manager: [13]OnScanCallback: pid:1964 uid:7680 address:CC:B5:**:**:**:C4 passed filter.
+11-21 02:53:06.120  1914 40013 I C00102/bluetooth_service/bt_server_ble_central_manager: [13]OnScanCallback: pid:1964 uid:7680 address:E8:EA:**:**:**:24 passed filter.
+11-21 02:53:06.125  1687 38987 I C02700/sensors/PrintSensorData: in PrintHdiData, -1 267 0 1  ts:191477.125000, 0.149000, -9.384001, 2.842000, 0.027000, -9.408000, 2.766000, 177.561005, 0.514000, 0.000000, 0.000000, 0.000000, 0.000000, 1092094.875000
+11-21 02:53:06.144 46356 46356 W C02C02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [46356 2000 2000] failed
+11-21 02:53:06.145 46356 46356 W C02C02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [46356 2000 2000] failed
+11-21 02:53:06.145 46356 46356 W C02C02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+11-21 02:53:06.149 46356 46356 W C02C02/PARAM: Selinux check name const.logsystem.versiontype in u:object_r:versiontype_param:s0 [46356 2000 2000] failed
+11-21 02:53:06.149 46356 46356 W C02C02/PARAM: SystemReadParam failed!name is:const.logsystem.versiontype,err:1002
+11-21 02:53:06.151 46356 46356 W C02C02/PARAM: Selinux check name hilog.debug.on in u:object_r:hilog_private_param:s0 [46356 2000 2000] failed
+11-21 02:53:06.151 46356 46356 E C02C02/PARAM: Forbid to read parameter hilog.debug.on
+11-21 02:53:06.151 46356 46356 E C02C02/PARAM: Forbid to access parameter hilog.debug.on
+11-21 02:53:06.151 46356 46356 W C02C02/PARAM: Selinux check name persist.sys.hilog.debug.on in u:object_r:hilog_private_param:s0 [46356 2000 2000] failed
+11-21 02:53:06.151 46356 46356 E C02C02/PARAM: Forbid to read parameter persist.sys.hilog.debug.on
+11-21 02:53:06.151 46356 46356 E C02C02/PARAM: Forbid to access parameter persist.sys.hilog.debug.on
+11-21 02:53:06.161  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:06.179  2259 12097 I C04619/CollaborationFwk/Detect: CheckTimout# DetectTimer check, key: 24_****0_0, now: 191477176, recentActiveTime: 0, recentFarTime: 0, timeout: 0, farTimeout: 0
+11-21 02:53:06.193  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: DumpData# DNS:0,0,0 WifiId:0,2,2,52,0,24019,19215,1,0,0,0,-33,-78,46,87,1, Flag2:[1,1,1,1],[126,126,126,146],[-33,-33,-33,-33,-33,-33,-33,-33,-33,-128],0,11,2,5,4, UID:1051 ChId:2 Tcp:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0 UID:0 ChId:2 Tcp:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0 UID:20020206 ChId:2 Tcp:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0 Mov:0
+11-21 02:53:06.193  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: AdaBoostPredict# Ada,index:2,NisPsSlow:0,NProba:315,rssi:-40,noise:-78,chload:87,uldelay:1,rtt:0
+11-21 02:53:06.193  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: AdaBoostPredict# Ada_app,index:2,NisPsSlow:0,NProba:315,rssi:-40,noise:-78,chload:87,uldelay:1,rtt:0
+11-21 02:53:06.193  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: networkQoeChanged:20020206,0,4,0,0,315,0,0,1,2,2,2,4,0,0,315,0,-33,4,0,0,2401900,1921500,11,10,0,0,0,[2,-78,87,1]
+11-21 02:53:06.193  1219  2484 I C015B5/netmanager/NetMgrEnhanced: network type 3g 2g unknown: true slotId: 0
+11-21 02:53:06.266 63955  2429 I C01CCC/virt_device/DRBO: [nodict][ (OnSessionMsgGetSignalPool)]DemaonDevice OnSessionMsgGetSignalPool enter
+11-21 02:53:06.266 63955  2429 I C01CCC/virt_device/DRBO: [nodict][ (GetSignalPoolResult)]GetSignalPoolResult ,networkId==1,ssid== Mus*****_5G,bssid == 02:77:**:**:**:79
+11-21 02:53:06.267 63955  2429 I C01CCC/virt_device/DRBO: [nodict][ (OnSessionMsgGetSignalPool)]DemaonDevice OnSessionMsgGetSignalPool  WifiSignalPool:::eyAibm9pc2UiOjAsInNuciI6NDYsImNobG9hZCI6ODcsInVsZGVsYXkiOjAsInR4Ynl0ZXMiOjAsInR4cGFja2tldHMiOjE5MjI3MCwidHhmYWlsZWQiOjAsInJ4Ynl0ZXMiOjAsInJ4cGFja2tldHMiOjEyMTM1MzQsInJzc2lkYm0iOi0zMywidHhCaXRyYXRlTWJwcyI6MjQwMSwicnhCaXRyYXRlTWJwcyI6MjQwMSwiYXNzb2NpYXRpb25GcmVxdWVuY3lNSHoiOjUyMjAgLCJjMFJzc2kiOjAgLCJjMVJzc2kiOjB9
+11-21 02:53:06.267 63955  2429 I C01CCC/virt_device/DRBO: [nodict][ (OnSessionMsgGetSignalPool)]DemaonDevice OnSessionMsgGetSignalPool enter
+11-21 02:53:06.268 63955  2429 I C01CCC/virt_device/DRBO: [nodict][ (GetSignalPoolResult)]GetSignalPoolResult ,networkId==1,ssid== Mus*****_5G,bssid == 02:77:**:**:**:79
+11-21 02:53:06.268 63955  2429 I C01CCC/virt_device/DRBO: [nodict][ (OnSessionMsgGetSignalPool)]DemaonDevice OnSessionMsgGetSignalPool  WifiSignalPool:::eyAibm9pc2UiOjAsInNuciI6NDYsImNobG9hZCI6ODcsInVsZGVsYXkiOjAsInR4Ynl0ZXMiOjAsInR4cGFja2tldHMiOjE5MjI3MCwidHhmYWlsZWQiOjAsInJ4Ynl0ZXMiOjAsInJ4cGFja2tldHMiOjEyMTM1MzQsInJzc2lkYm0iOi0zMywidHhCaXRyYXRlTWJwcyI6MjQwMSwicnhCaXRyYXRlTWJwcyI6MjQwMSwiYXNzb2NpYXRpb25GcmVxdWVuY3lNSHoiOjUyMjAgLCJjMFJzc2kiOjAgLCJjMVJzc2kiOjB9
+11-21 02:53:06.287  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:06.352 46356 46356 W C01650/uitest/RdbManager: RdbManager:no instance, using default RdbManager
+11-21 02:53:06.358  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:06.370 46356 46356 W C02C02/PARAM: Selinux check name debug.dfx.tags.enableleak in u:object_r:debug_param:s0 [46356 2000 2000] failed
+11-21 02:53:06.370 46356 46356 W C02C02/PARAM: SystemReadParam failed!name is:debug.dfx.tags.enableleak,err:1002
+11-21 02:53:06.384 46356 46356 W C02C02/PARAM: Selinux check name debug.graphic.cloudpushrestart in u:object_r:debug_param:s0 [46356 2000 2000] failed
+11-21 02:53:06.384 46356 46356 W C02C02/PARAM: SystemReadParam failed!name is:debug.graphic.cloudpushrestart,err:1002
+11-21 02:53:06.390 46356 46356 W C02C02/PARAM: Selinux check name persist.graphic.profiler.enabled in u:object_r:debug_param:s0 [46356 2000 2000] failed
+11-21 02:53:06.390 46356 46356 E C02C02/PARAM: Forbid to read parameter persist.graphic.profiler.enabled
+11-21 02:53:06.390 46356 46356 E C02C02/PARAM: Forbid to access parameter persist.graphic.profiler.enabled
+11-21 02:53:06.390 46356 46356 W C02C02/PARAM: Selinux check name persist.graphic.profiler.betarecording in u:object_r:debug_param:s0 [46356 2000 2000] failed
+11-21 02:53:06.390 46356 46356 E C02C02/PARAM: Forbid to read parameter persist.graphic.profiler.betarecording
+11-21 02:53:06.390 46356 46356 E C02C02/PARAM: Forbid to access parameter persist.graphic.profiler.betarecording
+11-21 02:53:06.395 46356 46358 W C057C1/uitest/IPCWorkThread: ThreadHandler: proto:0 policy:1 name:OS_IPC_0_46358 invoker:1914747648
+11-21 02:53:06.396  1934 29697 E C04200/foundation/WMS: UpdateBundleInfo: Failed
+11-21 02:53:06.396 46356 46359 W C057C1/uitest/IPCWorkThread: ThreadHandler: proto:0 policy:0 name:OS_IPC_1_46359 invoker:1899922944
+11-21 02:53:06.396  1934 29697 I C04201/foundation/DMS: screen_session.cpp: pid:0, bundle:, api:0
+11-21 02:53:06.396 46356 46356 I C02800/uitest/InputManagerImpl: [|1291]Key action:2
+11-21 02:53:06.397 46356 46356 E C057C2/uitest/IPCObjectProxy: PrintErrorDetailedInfo: failed, handle:2 error:29201 desc:(subErr:4 SubErrDesc:outer:operation not permitted) *.IMultimodalInputConnect proxy:1900396160 time:191477394263437
+11-21 02:53:06.397 46356 46356 E C02801/uitest/MultimodalInputConnect: [nodict]Send request failed! result = 29201
+11-21 02:53:06.397   997  3505 I C02801/multimodalinput/InputDeviceManager: [K:D:28363|1264]Find keyboard device success id 12
+11-21 02:53:06.397   997  3505 I C02802/multimodalinput/InputActiveSubscriberHandler: [K:D:28363|315]Notify subscriber id: 0, keycode:<private>, pid: 1723
+11-21 02:53:06.397   997  3505 I C02800/multimodalinput/InputExtPlugin: [K:D:28363|84]Handle Not Use
+11-21 02:53:06.397   997  3505 E C02802/multimodalinput/KeySubscriberHandler: [K:D:28363|830]The size of preKeys is not match
+11-21 02:53:06.398   997  3505 E C02802/multimodalinput/KeySubscriberHandler: [K:D:28363|830]The size of preKeys is not match
+11-21 02:53:06.398  1723  6498 I C02902/powermgr/PowerSvc: PublishCustomizedEvent usual.event.power.USER_ACTIVITY ret=1
+11-21 02:53:06.400 46019 46019 W C02805/com.herdr.probe/ClientMsgHandler: [K:D:28363|165]The client receives a key, Fd:55
+11-21 02:53:06.400 46019 46019 I C02805/com.herdr.probe/InputManagerImpl: [K:D:28363|636]id:28363 recv
+11-21 02:53:06.400 46019 46019 I C04213/com.herdr.probe/InputKeyFlow: HandleInputEvent: eid:6,InputId:28363,wid:312
+11-21 02:53:06.400 46019 46019 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] node: XComponent/34 handle OnKeyPreIme
+11-21 02:53:06.401 46356 46356 I C03100/uitest/UiTestKit_Server: [system_ui_controller.cpp:(InjectKeyEventSequence)] Inject keyEvent down, keycode:2020
+11-21 02:53:06.401  1102 43974 I C01727/resource_schedule_service/SceneRecognizeExt: [a92ab6971261d1d 0 0][HandleExitCommonScene]HandleExitCommonScene scene finalDelayTime: 2000000 lastExitTime_: 191475861 currentTime: 191477398
+11-21 02:53:06.401 46019 46019 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] node: Column/27 handle OnKeyPreIme
+11-21 02:53:06.401 46019 46019 I C0420C/com.herdr.probe/WMSEvent: HandleKeyEvent: DispatchKeyEvent ret:51, id:28363
+11-21 02:53:06.401 46019 46019 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node XComponent/34handle KeyEvent(secure_field, 0) return: 0
+11-21 02:53:06.401  1102 37756 I C01727/resource_schedule_service/SceneRecognizeExt: [a92ab6971261d1d 0 0][ReportEnterUserInteractionSceneInner]report enter user interaction scene
+11-21 02:53:06.401 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe key event: seq=2 key=d key_char=Some("d") modifiers=none keystroke=d held=false
+11-21 02:53:06.401 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe debug layer: true
+11-21 02:53:06.402 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 02:53:06.402 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 02:53:06.402 46019 46019 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] OnKeyEventUser: Node XComponent/34handle KeyEvent(secure_field, 0) return: 0
+11-21 02:53:06.402 46019 46019 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node page/23handle KeyEvent(secure_field, 0) return: 0
+11-21 02:53:06.402 46019 46019 I C0420C/com.herdr.probe/WMSEvent: DispatchKeyEventCallback: id: 28363, consumed: 0,escTrigger: 0, escDown: 0
+11-21 02:53:06.402  1723 48303 I C02905/powermgr/PowerUtils: the uriProxyStr is datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+11-21 02:53:06.403   997  3505 I C02800/multimodalinput/CursorDrawingComponent: [|968]The pid:46019,visible:false,priority:0,isHap:true
+11-21 02:53:06.403   997  3505 I C02800/multimodalinput/CursorDrawingComponent: [|883]Visible pid:46019-visible:false
+11-21 02:53:06.403   997  3505 I C02804/multimodalinput/PointerDrawingManager: [|2853]Pointer window hide success, mouseDisplayState_:false, displayId_:0
+11-21 02:53:06.403   997 61526 I C02804/multimodalinput/PointerDrawingManager: [|3473]SoftwareCursorRender, screen:0, mode:0, dpi:1.800000, direction:0, screenId_:0
+11-21 02:53:06.404   997 61526 I C02804/multimodalinput/PointerRenderer: [|146]Render cfg:<private>, width:512, height:512
+11-21 02:53:06.404  1723 48303 I C02905/powermgr/PowerUtils: the non-global uri is USER_SETTINGSDATA_SECURE_100?Proxy=true&key=settings.momentx.show_wait_time_with_charging
+11-21 02:53:06.405   997 61526 I C02804/multimodalinput/PointerDrawingManager: [|3518]DrawSoftCursor on SurfaceNode success, style=-101
+11-21 02:53:06.405   997  3505 I C02804/multimodalinput/ScreenPointer: [|774]SetInvisible success, screenId=0
+11-21 02:53:06.405   997  3505 I C02804/multimodalinput/PointerDrawingManager: [|2861]Pointer window hide success, mouseDisplayState_:false displayId_:0
+11-21 02:53:06.406   856 46085 I C02C02/PARAM: SystemSetParameter name persist.ffrt.interval.appRate id:9947 ret:0
+11-21 02:53:06.407   856 46085 I C02C02/PARAM: SystemSetParameter name persist.ffrt.interval.rsRate id:9948 ret:0
+11-21 02:53:06.408   666 44524 I C01800/samgr/SAMGR: NF SA:8600,1845_1401
+11-21 02:53:06.408  1845 45717 E C02D66/render_service/XPERF_SERVICE: [CheckClientValid]: Failed to get SystemAbility[XPERF_SA_ID].
+11-21 02:53:06.409  1723 48303 I C02905/powermgr/PowerUtils: the uriProxyStr is datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+11-21 02:53:06.410  1723 48303 I C02905/powermgr/PowerUtils: the non-global uri is USER_SETTINGSDATA_SECURE_100?Proxy=true&key=settings.display.ac.screen_off_timeout
+11-21 02:53:06.414 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 20 dirty_rows=26..=26 shaped_rows=0 cached_rows=27 bg_quads=506 texts=926 glyphs=0 images=1 cells=357 cols=116 rows=27 prepaint_ms=4.71 paint_ms=1.99 scale=1.8000 cell_w=9.4444 cell_h=21.6667 mode=cell force_full=false debug=true ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 02:53:06.417 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 02:53:06.417 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 02:53:06.418 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 02:53:06.418 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 02:53:06.418 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 631.11115, 9.444445, 21.666626)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 02:53:06.479  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:51e|51a|55a [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:06.505 46356 46356 I C02800/uitest/InputManagerImpl: [|1291]Key action:3
+11-21 02:53:06.506   997  3505 I C02801/multimodalinput/InputDeviceManager: [K:U:28364|1264]Find keyboard device success id 12
+11-21 02:53:06.506   997  3505 I C02800/multimodalinput/InputExtPlugin: [K:U:28364|84]Handle Not Use
+11-21 02:53:06.508 46019 46019 W C02805/com.herdr.probe/ClientMsgHandler: [K:U:28364|165]The client receives a key, Fd:55
+11-21 02:53:06.508 46019 46019 I C02805/com.herdr.probe/InputManagerImpl: [K:U:28364|636]id:28364 recv
+11-21 02:53:06.508 46019 46019 I C04213/com.herdr.probe/InputKeyFlow: HandleInputEvent: eid:7,InputId:28364,wid:312
+11-21 02:53:06.508 46019 46019 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] node: XComponent/34 handle OnKeyPreIme
+11-21 02:53:06.509 46019 46019 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] node: Column/27 handle OnKeyPreIme
+11-21 02:53:06.509 46019 46019 I C0420C/com.herdr.probe/WMSEvent: HandleKeyEvent: DispatchKeyEvent ret:51, id:28364
+11-21 02:53:06.509 46019 46019 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node XComponent/34handle KeyEvent(secure_field, 1) return: 0
+11-21 02:53:06.509 46356 46356 I C03100/uitest/UiTestKit_Server: [system_ui_controller.cpp:(InjectKeyEventSequence)] Inject keyEvent up, keycode:2020
+11-21 02:53:06.509 46019 46019 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] OnKeyEventUser: Node XComponent/34handle KeyEvent(secure_field, 1) return: 0
+11-21 02:53:06.509 46019 46019 I C0391C/com.herdr.probe/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node page/23handle KeyEvent(secure_field, 1) return: 0
+11-21 02:53:06.509 46019 46019 I C0420C/com.herdr.probe/WMSEvent: DispatchKeyEventCallback: id: 28364, consumed: 0,escTrigger: 0, escDown: 0
+11-21 02:53:06.510  1934 29697 I C057C2/foundation/IPCObjectProxy: hd:2272 ct:1 D:
+11-21 02:53:06.511 57237 46357 I C02D13/hdcd/HDC_LOG: [FinishShellProc:131] FinishShellProc finish pipeRead fd:31 pid:46356 count:1
+11-21 02:53:06.511 57237 46357 I C02D13/hdcd/HDC_LOG: [TaskFinish:55] HdcTaskBase::TaskFinish notify begin type:0 cid:1788013472 sid:249******121(L:10)
+11-21 02:53:06.512 57237 46357 I C02D13/hdcd/HDC_LOG: [TaskFinish:58] HdcTaskBase::TaskFinish notify end type:0 cid:1788013472 sid:249******121(L:10)
+11-21 02:53:06.514 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:1788013472 command:2
+11-21 02:53:06.514 57237 57241 W C02D13/hdcd/HDC_LOG: [BeginRemoveTask:163] BeginRemoveTask taskType:0 channelId:1788013472
+11-21 02:53:06.514 57237 57241 W C02D13/hdcd/HDC_LOG: [ClearOwnTasks:193] ClearOwnTasks OP_CLEAR finish, sessionId:249******121(L:10) channelIDInput:1788013472
+11-21 02:53:06.514 57237 57241 W C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:118] taskClassDeleteRetry start clear task, taskType:0 cid:1788013472 sid:249******121(L:10)
+11-21 02:53:06.514 57237 57241 I C02D13/hdcd/HDC_LOG: [DoRelease:111] DoRelease rc:-3 pid:46356
+11-21 02:53:06.514 57237 57241 I C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:129] TaskDelay task remove retry count 0/30, taskType:0 channelId:1788013472, sessionId:249******121(L:10)
+11-21 02:53:06.514 57237 57241 I C02D13/hdcd/HDC_LOG: [~HdcDaemonUnity:35] ~HdcDaemonUnity cid:1788013472 sid:249******121(L:10)
+11-21 02:53:06.514 57237 57241 I C02D13/hdcd/HDC_LOG: [~HdcTaskBase:40] ~HdcTaskBase type:0 cid:1788013472 sid:249******121(L:10)
+11-21 02:53:06.514 57237 57241 W C02D13/hdcd/HDC_LOG: [TaskClassDeleteRetry:137] TaskDelay task remove finish, channelId:1788013472
+11-21 02:53:06.514 57237 57241 I C02D13/hdcd/HDC_LOG: [DispUvStreamInfo:1072] before uv handle close, the uv handle type is 13
+11-21 02:53:06.520 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:1788013472 command:2
+11-21 02:53:06.544  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:51d|519|559 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:06.581  1914 40033 I C00102/bluetooth_service/bt_server_ble_central_manager: [13]OnScanCallback: pid:1964 uid:7680 address:D9:0B:**:**:**:19 passed filter.
+11-21 02:53:06.612  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:51c|518|558 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:06.652  1562  3195 W C02503/aptouch_daemon/TsaFrame: [0]status=0x80000206
+11-21 02:53:06.652  1562  3195 W C02503/aptouch_daemon/TsaFrame: UpdateCtrlFlag[1875] afe[275 130 0x80000206] [ctrl:0X40010 ftr:0X1e90140] dif[103 -112] raw[34933 30987] [exp:0X0 aN:0 lo:0]
+11-21 02:53:06.659  1562  3195 W C02503/aptouch_daemon/TsaFrame: UpdateCtrlFlag[1875] afe[275 130 0x80000206] [ctrl:0X40000 ftr:0X1e90140] dif[156 -121] raw[33462 32131] [exp:0X0 aN:0 lo:0]
+11-21 02:53:06.667  1562  3195 W C02503/aptouch_daemon/TsaFrame: [0]status=0x80000202
+11-21 02:53:06.683  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:51b|517|557 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:06.697  1632 35301 I C01560/wifi_manager_service/IpQosMonitor: IPv6 deltaTcpTxPkts = 0, deltaTcpRxPkts = 0
+11-21 02:53:06.749  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:51a|516|556 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:06.749  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: [comm]CMLog[Main] module:GMP data:Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:51a|516|556 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:06.775  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:06.817  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:519|515|555 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:06.826  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:06.826  5037  5541 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_EngineWorker: releaseLLM: timeout reached, start release
+11-21 02:53:06.827  5037  5541 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_DeviceLlmFileManager: Device and ROM check passed
+11-21 02:53:06.827  5037  5541 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_DeviceLlmFileManager: isDeviceSupported: true
+11-21 02:53:06.827  5037  5541 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_EngineWorker: doReleaseLLM: already released, skip
+11-21 02:53:06.839  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_OldEngineTool: tryToClearCloudCache
+11-21 02:53:06.839  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_OldEngineTool: saveCloudCache call.
+11-21 02:53:06.840  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_OldEngineTool: saveUserWordsToDictionary call.
+11-21 02:53:06.840  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_OldEngineTool: saveSensitiveDict call.
+11-21 02:53:06.840  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_OldEngineTool: unloadEmotionDict call.
+11-21 02:53:06.840  5037  5541 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_EngineWorker: saveCloudCache
+11-21 02:53:06.840  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_OldEngineTool: saveDeleteWordDict call.
+11-21 02:53:06.840  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_CloudCache: SaveCacheMapToFile begin
+11-21 02:53:06.840  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_OldEngineTool: saveFixedWordDict call.
+11-21 02:53:06.841  5037  5037 W C02D08/i.hmos.inputmethod:inputMethod/NAPI_HISYSEVENT_ADAPTER: failed to parse js function line number.
+11-21 02:53:06.841  5037  5541 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_EngineWorker: saveUserWordsToDictionary
+11-21 02:53:06.841  5037 46361 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_CloudCache: DoSaveCacheToFile begin
+11-21 02:53:06.841  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_MemorySceneCodeRepor: reportMemorySceneCodeEvent suc
+11-21 02:53:06.841  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_EngineHelper: SaveUserWordsToDictionary
+11-21 02:53:06.841  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource:14
+11-21 02:53:06.846  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource result:0
+11-21 02:53:06.846  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_ResourceManager: dict size:31132
+11-21 02:53:06.846  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource:14
+11-21 02:53:06.847  1632 37676 I C01560/wifi_manager_service/StaStateMachine: SignalPoll,bssid:02:77:**:**:**:79,ssid:Mus*****_5G,networkId:1,band:2,freq:5220,rssi:-33,noise:-78,chload:87,snr:44,ulDelay:1,txLinkSpeed:24019,rxLinkSpeed:19215,txBytes:69776748,rxBytes:1634369382,txFailed:0,txPackets:192270,rxPackets:1213536,wifiCategory:3, wifiLinkType:0,GetWifiStandard:7,rxmax:2401,txmax:2401,connState:4,detState:10,lastSignal:4,chloadSelf:0,c0Rssi:0,c1Rssi:0
+11-21 02:53:06.847  1632 37676 I C01560/wifi_manager_service/WifiNetworkMgrExtChr: WifiNetworkMgrExtChr GetInstance
+11-21 02:53:06.851  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource result:0
+11-21 02:53:06.851  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource:14
+11-21 02:53:06.855  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource result:0
+11-21 02:53:06.855  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_ResourceManager: dict size:31132
+11-21 02:53:06.855  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource:14
+11-21 02:53:06.858  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource result:0
+11-21 02:53:06.858  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource:15
+11-21 02:53:06.859  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource result:0
+11-21 02:53:06.859  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_ResourceManager: dict size:18416
+11-21 02:53:06.859  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource:15
+11-21 02:53:06.859  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource result:0
+11-21 02:53:06.859  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource:15
+11-21 02:53:06.859  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource result:0
+11-21 02:53:06.859  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_ResourceManager: dict size:18416
+11-21 02:53:06.859  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource:15
+11-21 02:53:06.860  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_PyEngineWrapper: Save resource result:0
+11-21 02:53:06.861  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_EngineHelper: SaveUserWordsToDictionary end costTime :19012 us
+11-21 02:53:06.862  5037  5541 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_EngineWorker: saveSensitiveDict call.
+11-21 02:53:06.862  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_BaseSensitive: DecodingContext sensitiveWords size:1
+11-21 02:53:06.862  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_CommonUtil: SaveFile fileName:<private> fileSize:124
+11-21 02:53:06.862  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_BaseSensitive: SaveSensitiveWordsToFile costTime :411 us
+11-21 02:53:06.862  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_BaseSensitive: DecodingContext sensitiveWords size:1
+11-21 02:53:06.862  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_CommonUtil: SaveFile fileName:<private> fileSize:124
+11-21 02:53:06.863  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_BaseSensitive: SaveSensitiveWordsToFile costTime :429 us
+11-21 02:53:06.863  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_BaseSensitive: DecodingContext sensitiveWords size:1
+11-21 02:53:06.863  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_CommonUtil: SaveFile fileName:<private> fileSize:124
+11-21 02:53:06.863  5037  5541 I A00000/i.hmos.inputmethod:inputMethod/HMKeyboard_BaseSensitive: SaveSensitiveWordsToFile costTime :379 us
+11-21 02:53:06.863  5037  5541 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_EngineWorker: UnloadEmotionDict call.
+11-21 02:53:06.864  5037  5541 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_EngineWorker: saveDeleteWordDict call.
+11-21 02:53:06.864  5037  5541 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_EngineWorker: saveFixedWordDict call.
+11-21 02:53:06.885  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_InputPanel: setting fg: false, pss:230607
+11-21 02:53:06.885  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_OldEngineTool: onSaveDeleteWordDictResult
+11-21 02:53:06.885  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_OldEngineTool: saveDeleteWordDict true
+11-21 02:53:06.885  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_OldEngineTool: onSaveFixedWordDictResult
+11-21 02:53:06.885  5037  5037 I A000FF/i.hmos.inputmethod:inputMethod/HMKeyboard_OldEngineTool: saveFixedWordDict true
+11-21 02:53:06.897  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:518|514|554 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:06.933 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 21 dirty_rows=26..=26 shaped_rows=2 cached_rows=25 bg_quads=454 texts=959 glyphs=0 images=1 cells=305 cols=116 rows=27 prepaint_ms=7.00 paint_ms=2.26 scale=1.8000 cell_w=9.4444 cell_h=21.6667 mode=cell force_full=false debug=true ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 02:53:06.939 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 02:53:06.939 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 02:53:06.939 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 02:53:06.939 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 02:53:06.939 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 631.11115, 9.444445, 21.666626)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 02:53:06.948  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:517|513|553 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:06.974  1914 40028 I C00102/bluetooth_service/bt_server_ble_central_manager: [13]OnScanCallback: pid:1964 uid:7680 address:56:EA:**:**:**:E1 passed filter.
+11-21 02:53:06.987  3877  3877 E C05C01/oam_hisi/OAM: [oam_bfg_log_recv:1065]read len error -1
+11-21 02:53:07.002  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:07.031  1617 34674 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:516|512|552 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.100  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:515|511|551 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.100  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: [comm]CMLog[Main] module:GMP data:Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:515|511|551 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.143  1146  5827 W C02160/hiaiserver/RUNTIME: DeviceOpen:363 Device open success.
+11-21 02:53:07.147  1146  5827 W C02160/hiaiserver/RUNTIME: DeviceClose:377 Device close success
+11-21 02:53:07.167  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:514|510|550 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.168  1939  4320 I C05101/file_guard/FileGuard: [HandleDriverEvents:444]handler driver msg, type=0, cmd=122
+11-21 02:53:07.168  1939  4320 I C05101/file_guard/FileGuard: [GetProcUidByPid:39]check uid:-1
+11-21 02:53:07.168  1939  4320 I C05101/file_guard/FileGuard: [HandleDriverEventsThread:527]HandleDriverEvents success, msg tp 1795200786512
+11-21 02:53:07.179  2259 12097 I C04619/CollaborationFwk/Detect: CheckTimout# DetectTimer check, key: 24_****0_0, now: 191478176, recentActiveTime: 0, recentFarTime: 0, timeout: 0, farTimeout: 0
+11-21 02:53:07.221  1914 40031 I C00102/bluetooth_service/bt_server_ble_central_manager: [13]OnScanCallback: pid:1964 uid:7680 address:F4:14:**:**:**:92 passed filter.
+11-21 02:53:07.233  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:513|50f|54f [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.233  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: DumpData# DNS:0,0,0 WifiId:0,2,2,0,0,24019,19215,0,0,0,0,-33,-78,44,87,1, Flag2:[1,1,1,1],[126,126,126,146],[-33,-33,-33,-33,-33,-33,-33,-33,-33,-33],0,11,2,5,4, UID:1051 ChId:2 Tcp:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0 UID:0 ChId:2 Tcp:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0 UID:20020206 ChId:2 Tcp:0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0 Mov:0
+11-21 02:53:07.233  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: AdaBoostPredict# Ada,index:2,NisPsSlow:0,NProba:315,rssi:-40,noise:-78,chload:87,uldelay:1,rtt:0
+11-21 02:53:07.234  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: AdaBoostPredict# Ada_app,index:2,NisPsSlow:0,NProba:315,rssi:-40,noise:-78,chload:87,uldelay:1,rtt:0
+11-21 02:53:07.234  1219  2484 I C015B5/netmanager/NetMgrEnhanced: QOE: networkQoeChanged:20020206,0,4,0,0,315,0,0,1,2,2,2,4,0,0,315,0,-33,4,0,0,2401900,1921500,11,10,0,0,0,[2,-78,87,1]
+11-21 02:53:07.235  1219  2484 I C015B5/netmanager/NetMgrEnhanced: network type 3g 2g unknown: true slotId: 0
+11-21 02:53:07.279  1934 45774 I C01120/foundation/BMS: execute begin quick_fix
+11-21 02:53:07.282  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:07.282  1934 45776 I C01120/foundation/BMS: execute begin router_map_V2
+11-21 02:53:07.284  1934 45777 I C01120/foundation/BMS: execute begin install_patch_bundle
+11-21 02:53:07.284  1934 45778 I C01120/foundation/BMS: execute begin bms_param
+11-21 02:53:07.284  1934 45779 I C01120/foundation/BMS: execute begin installed_bundle
+11-21 02:53:07.286  1934 45781 I C01120/foundation/BMS: execute begin skills_description
+11-21 02:53:07.294  1934 45783 I C01120/foundation/BMS: execute begin default_app
+11-21 02:53:07.301  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:512|50e|54e [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.309  1934 45798 I C01120/foundation/BMS: execute begin shortcut_enabled
+11-21 02:53:07.310  1934 45780 I C01120/foundation/BMS: execute begin shortcut_visible
+11-21 02:53:07.368  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:511|50d|54d [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.388  1934 45701 I C01120/foundation/BMS: execute begin preinstalled_bundle
+11-21 02:53:07.397   997  3505 I C02802/multimodalinput/InputActiveSubscriberHandler: [|315]Notify subscriber id: 0, keycode:<private>, pid: 1723
+11-21 02:53:07.399  1634  2482 W C02943/power_host/ThermalHdi: Read node failed, title = brightness
+11-21 02:53:07.400  1723  6498 I C02902/powermgr/PowerSvc: PublishCustomizedEvent usual.event.power.USER_ACTIVITY ret=1
+11-21 02:53:07.401  1723 39022 I C02905/powermgr/PowerUtils: the uriProxyStr is datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+11-21 02:53:07.404  1723 39022 I C02905/powermgr/PowerUtils: the non-global uri is USER_SETTINGSDATA_SECURE_100?Proxy=true&key=settings.momentx.show_wait_time_with_charging
+11-21 02:53:07.408  1723 39022 I C02905/powermgr/PowerUtils: the uriProxyStr is datashare:///com.ohos.settingsdata/entry/settingsdata/USER_SETTINGSDATA_SECURE_100?Proxy=true
+11-21 02:53:07.410  1723 39022 I C02905/powermgr/PowerUtils: the non-global uri is USER_SETTINGSDATA_SECURE_100?Proxy=true&key=settings.display.ac.screen_off_timeout
+11-21 02:53:07.414  1634  2482 W C02943/power_host/ThermalHdi: Read node failed, title = 
+11-21 02:53:07.414  1634  2482 W C02943/power_host/ThermalHdi: Read node failed, title = 
+11-21 02:53:07.415  1634  2482 W C02943/power_host/ThermalHdi: Read node failed, title = 
+11-21 02:53:07.415  1634  2482 W C02943/power_host/ThermalHdi: Read node failed, title = 
+11-21 02:53:07.421  1634  2482 W C02943/power_host/ThermalHdi: Read node failed, title = gfx_bright
+11-21 02:53:07.428  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:510|50c|54c [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.428  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: [comm]CMLog[Main] module:GMP data:Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:510|50c|54c [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.468  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:07.498  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:50f|50b|54b [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.526  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:07.565  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:50f|50b|54a [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.627  1562  3195 W C02503/aptouch_daemon/TsaFrame: [0]idle in. 133
+11-21 02:53:07.633  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:50e|50a|549 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.677  1914 40028 I C00102/bluetooth_service/bt_server_ble_central_manager: [13]OnScanCallback: pid:1964 uid:7680 address:C1:33:**:**:**:41 passed filter.
+11-21 02:53:07.699  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:50d|509|548 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.729  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:07.766  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:50c|508|547 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.766  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: [comm]CMLog[Main] module:GMP data:Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:50c|508|547 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.807  1914 40033 I C00102/bluetooth_service/bt_server_ble_central_manager: [13]OnScanCallback: pid:1964 uid:7680 address:CC:B5:**:**:**:E4 passed filter.
+11-21 02:53:07.849  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:50b|507|546 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.863  1632 37675 I C01560/wifi_manager_service/StaStateMachine: SignalPoll,bssid:02:77:**:**:**:79,ssid:Mus*****_5G,networkId:1,band:2,freq:5220,rssi:-33,noise:-78,chload:87,snr:44,ulDelay:1,txLinkSpeed:24019,rxLinkSpeed:19215,txBytes:69776748,rxBytes:1634369434,txFailed:0,txPackets:192270,rxPackets:1213537,wifiCategory:3, wifiLinkType:0,GetWifiStandard:7,rxmax:2401,txmax:2401,connState:4,detState:10,lastSignal:4,chloadSelf:0,c0Rssi:0,c1Rssi:0
+11-21 02:53:07.864  1632 37675 I C01560/wifi_manager_service/WifiNetworkMgrExtChr: WifiNetworkMgrExtChr GetInstance
+11-21 02:53:07.878  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:07.917  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:50a|506|545 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.927  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:07.932 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe frame 22 dirty_rows=26..=26 shaped_rows=3 cached_rows=24 bg_quads=513 texts=1010 glyphs=0 images=1 cells=364 cols=116 rows=27 prepaint_ms=4.39 paint_ms=2.93 scale=1.8000 cell_w=9.4444 cell_h=21.6667 mode=cell force_full=false debug=true ime_x=7.78 ime_y=671.67 ime_w=1096.22 ime_h=28.00
+11-21 02:53:07.938  1723 39989 I C02986/powermgr/DisplayPowerBrightness: PrintCurrentLuxLog, lux=[0.0/348, 0.0/350, 0.0/350, 0.0/352, 0.0/349, 0.0|191478935], slux=0.00, flux=0.00, blux=0.00, oLux=0.00, bTh=5.00, bTh2=3.00, sbTh=120.00, dTh=-1.00, dTh2=-1.00, bt=1200, dt=6000, pxs=0, sz=30, bl=10, scene=DefaultMode, als=1, als1=0, color=0, pxa=0, locked=0, dl=10.00, IsFrontSensorCovered=0
+11-21 02:53:07.938 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 02:53:07.938 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: text_for_range range=0..8193 text=""
+11-21 02:53:07.938 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: marked_text_range -> None
+11-21 02:53:07.938 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: selected_text_range -> caret 0..0
+11-21 02:53:07.938 46019 46019 I A00000/com.herdr.probe/herdr_probe: herdr-probe ime: bounds_for_range range=0..0 caret=Some((4.4444447, 631.11115, 9.444445, 21.666626)) element=(7.78,671.67) size=(1096.22x28.00)
+11-21 02:53:07.944  1845  2814 I C01406/render_service/skia: RSSurfaceRenderNodeDrawable::OnDraw name:VideoDecoderXComponentSurface, the number of total processedNodes: 12
+11-21 02:53:07.978  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:509|505|544 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:07.986  1686 30233 I C057A3/softbus_server/DiscBle: ShareDumpBytes# adv recv, dump=3e9353d4905911040003
+11-21 02:53:08.049  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:508|504|543 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:08.071 57237 57241 I C02D13/hdcd/HDC_LOG: [FetchCommand:1236] FetchCommand channelId:3763011599 command:1001
+11-21 02:53:08.071 57237 57241 I C02D13/hdcd/HDC_LOG: [DispatchTaskData:1676] New HTaskInfo cid:3763011599 sid:249******121(L:10) command:1001
+11-21 02:53:08.071 57237 57241 I C02D13/hdcd/HDC_LOG: [AdminTask:911] AdminTask add task type:0 cid:3763011599 sid:249******121(L:10) mapsize:1
+11-21 02:53:08.071 57237 57241 I C02D13/hdcd/HDC_LOG: [HdcTaskBase:34] HdcTaskBase type:0 cid:3763011599 sid:249******121(L:10)
+11-21 02:53:08.071 57237 57241 I C02D13/hdcd/HDC_LOG: [CommandDispatch:425] Unity CommandDispatch command:1001 cid:3763011599 sid:249******121(L:10)
+11-21 02:53:08.072 57237 57241 W C02D13/hdcd/HDC_LOG: [GetDevItem:35] GetDevItem false key:persist.hdc.root
+11-21 02:53:08.072 57237 57241 I C02D13/hdcd/HDC_LOG: [ThreadFork:188] Popen pipe fds[pipeRead]:31 fds[pipeWrite]:43, mode 0
+11-21 02:53:08.082 57237 57241 I C02D13/hdcd/HDC_LOG: [ExecuteCommand:246] ExecuteCommand cmd:hil****** -x(L:8) fd:31 pid:46364
+11-21 02:53:08.083 57237 57241 I C02D13/hdcd/HDC_LOG: [CommandDispatch:497] Unity CommandDispatch command:1001 finish cid:3763011599 sid:249******121(L:10)
+11-21 02:53:08.116  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:507|503|542 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:08.116  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: [comm]CMLog[Main] module:GMP data:Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:507|503|542 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:08.136 46364 46364 W C02C02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [46364 2000 2000] failed
+11-21 02:53:08.136 46364 46364 W C02C02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [46364 2000 2000] failed
+11-21 02:53:08.137 46364 46364 W C02C02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+11-21 02:53:08.142 46364 46364 W C02C02/PARAM: Selinux check name const.logsystem.versiontype in u:object_r:versiontype_param:s0 [46364 2000 2000] failed
+11-21 02:53:08.142 46364 46364 W C02C02/PARAM: SystemReadParam failed!name is:const.logsystem.versiontype,err:1002
+11-21 02:53:08.144 46364 46364 W C02C02/PARAM: Selinux check name hilog.debug.on in u:object_r:hilog_private_param:s0 [46364 2000 2000] failed
+11-21 02:53:08.144 46364 46364 E C02C02/PARAM: Forbid to read parameter hilog.debug.on
+11-21 02:53:08.144 46364 46364 E C02C02/PARAM: Forbid to access parameter hilog.debug.on
+11-21 02:53:08.144 46364 46364 W C02C02/PARAM: Selinux check name persist.sys.hilog.debug.on in u:object_r:hilog_private_param:s0 [46364 2000 2000] failed
+11-21 02:53:08.144 46364 46364 E C02C02/PARAM: Forbid to read parameter persist.sys.hilog.debug.on
+11-21 02:53:08.144 46364 46364 E C02C02/PARAM: Forbid to access parameter persist.sys.hilog.debug.on
+11-21 02:53:08.168 46364 46364 W C02C02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [46364 2000 2000] failed
+11-21 02:53:08.168 46364 46364 W C02C02/PARAM: Selinux check name persist.init.debug.loglevel in u:object_r:startup_init_param:s0 [46364 2000 2000] failed
+11-21 02:53:08.168 46364 46364 W C02C02/PARAM: SystemReadParam failed!name is:persist.init.debug.loglevel,err:1002
+11-21 02:53:08.174 46364 46364 W C02C02/PARAM: Selinux check name const.logsystem.versiontype in u:object_r:versiontype_param:s0 [46364 2000 2000] failed
+11-21 02:53:08.174 46364 46364 W C02C02/PARAM: SystemReadParam failed!name is:const.logsystem.versiontype,err:1002
+11-21 02:53:08.177 46364 46364 W C02C02/PARAM: Selinux check name hilog.debug.on in u:object_r:hilog_private_param:s0 [46364 2000 2000] failed
+11-21 02:53:08.177 46364 46364 E C02C02/PARAM: Forbid to read parameter hilog.debug.on
+11-21 02:53:08.177 46364 46364 E C02C02/PARAM: Forbid to access parameter hilog.debug.on
+11-21 02:53:08.177 46364 46364 W C02C02/PARAM: Selinux check name persist.sys.hilog.debug.on in u:object_r:hilog_private_param:s0 [46364 2000 2000] failed
+11-21 02:53:08.177 46364 46364 E C02C02/PARAM: Forbid to read parameter persist.sys.hilog.debug.on
+11-21 02:53:08.177 46364 46364 E C02C02/PARAM: Forbid to access parameter persist.sys.hilog.debug.on
+11-21 02:53:08.179  1617  1646 I C014A0/composer_host/DE H GmpAdaptor: I HandleLogPrint<63>: [Main] GMP Enable:1 [0]:000|000|000 [16]:393|1ee|ff5 [272]:448|f0d|193 [1535]:506|502|541 [4624]:e94|27c|000 [4912]:f47|f3d|ffe
+11-21 02:53:08.179  2259 12097 I C04619/CollaborationFwk/Detect: CheckTimout# DetectTimer check, key: 24_****0_0, now: 191479176, recentActiveTime: 0, recentFarTime: 0, timeout: 0, farTimeout: 0
+11-21 02:53:08.183  1146  5827 W C02160/hiaiserver/RUNTIME: DeviceOpen:363 Device open success.

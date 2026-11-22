@@ -1,0 +1,137 @@
+{
+  "active": "mac/spd4e71c9f00519fa741b87863c6713361",
+  "spaces": {
+    "mac/spd4e71c9f00519fa741b87863c6713361": "mac/tb097545981a7070d397f407329d77bfa9"
+  },
+  "tabs": {
+    "mac/tb097545981a7070d397f407329d77bfa9": {
+      "focused": "mac/pcc50dc2d11f6d602b5c181680be4bb4b",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    }
+  },
+  "recent": [],
+  "attention": {
+    "mac/t10": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t12": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t15": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t18": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t1c": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t1g": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t1k": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t1p": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t1s": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t1w": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t1z": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t2": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t22": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t25": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t27": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t2b": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t2d": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t2g": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t2k": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t2p": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t2s": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t2w": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t2z": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t32": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t34": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t35": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t36": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t37": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t4": {
+      "word": null,
+      "seen": true
+    },
+    "mac/t6": {
+      "word": null,
+      "seen": true
+    }
+  }
+}

@@ -1,0 +1,63 @@
+injected          ohos keycode        expected keystroke  result  app keystroke
+a                 2017                a                   ok       seq=6 key=a key_char=Some("a") modifiers=none keystroke=a
+digit-1           2001                1                   ok       seq=7 key=1 key_char=Some("1") modifiers=none keystroke=1
+semicolon         2062                ;                   ok       seq=8 key=; key_char=Some(";") modifiers=none keystroke=;
+slash             2064                /                   ok       seq=9 key=/ key_char=Some("/") modifiers=none keystroke=/
+minus             2057                -                   ok       seq=10 key=- key_char=Some("-") modifiers=none keystroke=-
+ctrl-a            2072 2017           ctrl-a              ok       seq=11 key=a key_char=None modifiers=control keystroke=ctrl-a
+alt-a             2045 2017           alt-a               ok       seq=12 key=a key_char=None modifiers=alt keystroke=alt-a
+shift-a           2047 2017           shift-a             ok       seq=13 key=a key_char=Some("A") modifiers=shift keystroke=shift-a
+ctrl-shift-a      2072 2047 2017      ctrl-shift-a        ok       seq=14 key=a key_char=None modifiers=control+shift keystroke=ctrl-shift-a
+ctrl-alt-a        2072 2045 2017      ctrl-alt-a          ok       seq=15 key=a key_char=None modifiers=control+alt keystroke=ctrl-alt-a
+arrow-up          2012                up                  ok       seq=16 key=up key_char=None modifiers=none keystroke=up
+arrow-down        2013                down                ok       seq=17 key=down key_char=None modifiers=none keystroke=down
+arrow-left        2014                left                ok       seq=18 key=left key_char=None modifiers=none keystroke=left
+arrow-right       2015                right               ok       seq=19 key=right key_char=None modifiers=none keystroke=right
+home              2081                home                ok       seq=20 key=home key_char=None modifiers=none keystroke=home
+end               2082                end                 ok       seq=21 key=end key_char=None modifiers=none keystroke=end
+page-up           2068                pageup              ok       seq=22 key=pageup key_char=None modifiers=none keystroke=pageup
+page-down         2069                pagedown            ok       seq=23 key=pagedown key_char=None modifiers=none keystroke=pagedown
+delete            2071                delete              ok       seq=24 key=delete key_char=None modifiers=none keystroke=delete
+backspace         2055                backspace           ok       seq=25 key=backspace key_char=None modifiers=none keystroke=backspace
+tab               2049                tab                 ok       seq=26 key=tab key_char=None modifiers=none keystroke=tab
+escape            2070                escape              ok       seq=27 key=escape key_char=None modifiers=none keystroke=escape
+enter             2054                enter               ok       seq=28 key=enter key_char=None modifiers=none keystroke=enter
+ctrl-m            2072 2029           ctrl-m              ok       seq=29 key=m key_char=None modifiers=control keystroke=ctrl-m
+f1                2090                f1                  ok       seq=30 key=f1 key_char=None modifiers=none keystroke=f1
+f5                2094                f5                  ok       seq=31 key=f5 key_char=None modifiers=none keystroke=f5
+f12               2101                f12                 ok       seq=32 key=f12 key_char=None modifiers=none keystroke=f12
+ctrl-f1           2072 2090           ctrl-f1             ok       seq=33 key=f1 key_char=None modifiers=control keystroke=ctrl-f1
+a                 2017                a                   ok       seq=34 key=a key_char=Some("a") modifiers=none keystroke=a
+digit-1           2001                1                   ok       seq=35 key=1 key_char=Some("1") modifiers=none keystroke=1
+semicolon         2062                ;                   ok       seq=36 key=; key_char=Some(";") modifiers=none keystroke=;
+slash             2064                /                   ok       seq=37 key=/ key_char=Some("/") modifiers=none keystroke=/
+minus             2057                -                   ok       seq=38 key=- key_char=Some("-") modifiers=none keystroke=-
+ctrl-a            2072 2017           ctrl-a              ok       seq=39 key=a key_char=None modifiers=control keystroke=ctrl-a
+alt-a             2045 2017           alt-a               ok       seq=40 key=a key_char=None modifiers=alt keystroke=alt-a
+shift-a           2047 2017           shift-a             ok       seq=41 key=a key_char=Some("A") modifiers=shift keystroke=shift-a
+ctrl-shift-a      2072 2047 2017      ctrl-shift-a        ok       seq=42 key=a key_char=None modifiers=control+shift keystroke=ctrl-shift-a
+ctrl-alt-a        2072 2045 2017      ctrl-alt-a          ok       seq=43 key=a key_char=None modifiers=control+alt keystroke=ctrl-alt-a
+arrow-up          2012                up                  ok       seq=44 key=up key_char=None modifiers=none keystroke=up
+arrow-down        2013                down                ok       seq=45 key=down key_char=None modifiers=none keystroke=down
+arrow-left        2014                left                ok       seq=46 key=left key_char=None modifiers=none keystroke=left
+arrow-right       2015                right               ok       seq=47 key=right key_char=None modifiers=none keystroke=right
+home              2081                home                ok       seq=48 key=home key_char=None modifiers=none keystroke=home
+end               2082                end                 ok       seq=49 key=end key_char=None modifiers=none keystroke=end
+page-up           2068                pageup              ok       seq=50 key=pageup key_char=None modifiers=none keystroke=pageup
+page-down         2069                pagedown            ok       seq=51 key=pagedown key_char=None modifiers=none keystroke=pagedown
+delete            2071                delete              ok       seq=52 key=delete key_char=None modifiers=none keystroke=delete
+backspace         2055                backspace           ok       seq=53 key=backspace key_char=None modifiers=none keystroke=backspace
+tab               2049                tab                 ok       seq=54 key=tab key_char=None modifiers=none keystroke=tab
+escape            2070                escape              ok       seq=55 key=escape key_char=None modifiers=none keystroke=escape
+enter             2054                enter               ok       seq=56 key=enter key_char=None modifiers=none keystroke=enter
+ctrl-m            2072 2029           ctrl-m              ok       seq=57 key=m key_char=None modifiers=control keystroke=ctrl-m
+f1                2090                f1                  ok       seq=58 key=f1 key_char=None modifiers=none keystroke=f1
+f5                2094                f5                  ok       seq=59 key=f5 key_char=None modifiers=none keystroke=f5
+f12               2101                f12                 ok       seq=60 key=f12 key_char=None modifiers=none keystroke=f12
+ctrl-f1           2072 2090           ctrl-f1             ok       seq=61 key=f1 key_char=None modifiers=control keystroke=ctrl-f1
+ime-on-a          2017                a                   ok       seq=63 key=a key_char=Some("a") modifiers=none keystroke=a
+ime-on-semicolon  2062                ;                   ok       seq=64 key=; key_char=Some(";") modifiers=none keystroke=;
+ime-on-backspace  2055                backspace           ok       seq=65 key=backspace key_char=None modifiers=none keystroke=backspace
+ime-on-delete     2071                delete              ok       seq=66 key=delete key_char=None modifiers=none keystroke=delete
+ime-on-shift-a    2047 2017           shift-a             ok       seq=67 key=a key_char=Some("A") modifiers=shift keystroke=shift-a
+ime-on-ctrl-a     2072 2017           ctrl-a              ok       seq=68 key=a key_char=None modifiers=control keystroke=ctrl-a
