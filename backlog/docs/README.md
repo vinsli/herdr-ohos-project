@@ -39,6 +39,7 @@
 | 从 shell 驱动设备（滚动/点击/按键注入） | [`device/hdc-input-simulation.md`](device/hdc-input-simulation.md) | `uinput -M -m x y -s n`（1 刻度 = 2 行，真鼠标 3 行）；`uitest uiInput swipe` 可用；触控板 `-P` 是系统手势不是滚动 |
 | 中文输入为什么必须跟随系统输入法 | [`device/1.4.23-ime-origin.md`](device/1.4.23-ime-origin.md) | 三层成因（平台模型 / ability 的 attach-detach 与 `onKeyPreIme` / gpui-ohos 的 `KeyboardInputDelivery::ArkUi`）+ 四跳计数实测 + 补丁 0009 + 代价与应急构建 |
 | 设备上对话框/设置页打不进字 | [`device/1.4.20-text-input.md`](device/1.4.20-text-input.md) | 根因一行：gpui-ohos 的按键字符兜底插入只在 IME `Attached` 下跑，而设备是 `Detached`；补丁 0007 |
+| 1.5 的 space/tab/pane/窗口交互怎么验的 | [`device/1.5-shell-interactions.md`](device/1.5-shell-interactions.md) | 五种交互全部数字取证（`[fit]`/`[cmd]`/`[focus]`/`[drag]` 临时日志 + Mac 侧 `stty size` + `hidumper` 矩形）；分隔条抓取带 6 逻辑 px 的坑；注入做不了的三件事 |
 | 查 hover / 指针形状为什么不生效 | [`device/1.4.12-hover-recon.md`](device/1.4.12-hover-recon.md) | herdr 已订阅 `MouseMove`；可疑点是 gpui-ohos 的 ArkUI `onMouse` 分支不派发 |
 | 夜间任务交付了什么 | [`night-2026-11-22.md`](night-2026-11-22.md) | 计划表 + 已交付单元（含 commit）+ 自主决定与理由 |
 | 看鸿蒙远端客户端的产品约束 | [`architecture/doc-1 …`](architecture/doc-1%20-%20HarmonyOS-手机与-PC-远端客户端多设备适配矩阵.md)、[`research/openharmony-core-port/doc-2 …`](research/openharmony-core-port/doc-2%20-%20鸿蒙-PC-本地-TUI-与-herdr-core-host-评估.md) | 手机 vs PC 适配矩阵；不交付本地 TUI，只做远端客户端 |
