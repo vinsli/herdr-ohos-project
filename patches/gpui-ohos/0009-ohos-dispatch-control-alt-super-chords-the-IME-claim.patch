@@ -1,0 +1,33 @@
+From cb97967baab3a1980661bd8027a060a9bd649169 Mon Sep 17 00:00:00 2001
+From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
+Date: Sun, 22 Nov 2026 16:27:12 +0800
+Subject: [PATCH 9/9] ohos: dispatch control/alt/super chords the IME claims
+ consumed
+
+---
+ src/ohos/keyboard.rs | 9 ++++++++-
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+
+diff --git a/src/ohos/keyboard.rs b/src/ohos/keyboard.rs
+index 457e53b..93e7b53 100644
+--- a/src/ohos/keyboard.rs
++++ b/src/ohos/keyboard.rs
+@@ -83,7 +83,14 @@ impl OhosKeyState {
+         }
+         // Ability delivers each physical transition once, including IME-consumed keys.
+         // Their state still matters, but their text/edit/shortcut is owned by the IME.
+-        if snapshot.is_some_and(|event| event.ime_consumed) || is_modifier(code) {
++        // One exception: a chord held with Ctrl, Alt or Super is always the app's.
++        // `ime_consumed` says the IME took this key, and while a composition is in
++        // progress it marks even `Ctrl+Shift+P` consumed; honouring that would drop
++        // shortcuts the terminal needs. Dispatch those chords anyway.
++        let app_chord = self.modifiers.control || self.modifiers.alt || self.modifiers.platform;
++        if (snapshot.is_some_and(|event| event.ime_consumed) && !app_chord)
++            || is_modifier(code)
++        {
+             return output;
+         }
+         let Some(key) =
+-- 
+2.50.1 (Apple Git-155)
+

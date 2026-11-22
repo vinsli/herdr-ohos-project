@@ -1,7 +1,7 @@
 From 9030774223a24f8325903f70b4298bfcaa65b8db Mon Sep 17 00:00:00 2001
 From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
 Date: Sat, 21 Nov 2026 10:57:34 +0800
-Subject: [PATCH 5/7] ohos: implement PlatformAtlas::remove_svg on the wgpu
+Subject: [PATCH 5/9] ohos: implement PlatformAtlas::remove_svg on the wgpu
  atlas
 
 gpui-pre 0.3.11 added `remove_svg` to `PlatformAtlas` and only the desktop
