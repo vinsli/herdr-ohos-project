@@ -1,0 +1,23 @@
+---
+id: TASK-1.4.27
+title: 1.4.27 拖拽选区时被滚轮打断
+status: To Do
+assignee: []
+created_date: '2026-11-22T06:04:00Z'
+labels: []
+dependencies: []
+parent_task_id: TASK-1.4
+ordinal: 75000
+---
+
+## Description
+
+<!-- SECTION:DESCRIPTION:BEGIN -->
+用户反馈 7：按住拖选多行时，如果同时触发滚轮，拖拽失效（选区被丢掉 / 不再跟随）。代码线索：src/terminal.rs 的 start_selection 里有个 selection_scroll 任务，50ms 一拍，条件 ——滚动会推进 FRAME 计数，拖拽中的自滚动很可能因此被判成「帧变了」而结束选择；另外 scroll() 里对 selecting 状态没有特殊处理。需要：拖拽中允许自动滚动扩展选区（拖到边缘滚动是桌面终端的标准行为），且滚轮不得结束拖拽。
+<!-- SECTION:DESCRIPTION:END -->
+
+## Acceptance Criteria
+<!-- AC:BEGIN -->
+- [ ] #1 按住拖选 + 滚轮，选区继续扩展而不是消失（真机录屏/截图）
+- [ ] #2 拖到 pane 边缘能自动滚动并继续扩展（可选加分）
+<!-- AC:END -->

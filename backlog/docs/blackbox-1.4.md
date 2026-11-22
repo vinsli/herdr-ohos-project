@@ -112,7 +112,8 @@ for i in $(seq 1 8); do printf '13 %0*d 0123456789 | ABCDEFGHIJKLMNOPQRSTUVWXYZ 
 | C5 | `Tab` 两次 | 补全（或响铃） |
 | C6 | 方向键 ↑ ↓ ← → | 历史/移动光标 |
 | C7 | `Shift+方向键`、`Shift+Home/End` | 选区或到行首尾 |
-| C8 | `F1`…`F5`、`PgUp/PgDn`、`Home/End` | 到远端程序（跑 `cat -v` 看转义序列能看出） |
+| C8 | `F3`…`F12`、`PgUp/PgDn`、`Home/End` | 到远端程序（跑 `cat -v` 看转义序列能看出） |
+| C9 | `F2` | **不该**到终端：它是上游默认的 `tab.rename`，会弹出重命名对话框（要改绑就编辑 `keys.json` 的 `global`） |
 | C9 | `Ctrl+Shift+T`（如果有绑定）、`Ctrl+Shift+P` | 命令面板弹出 |
 
 > C1 必须**恰好一次**：双写是最容易漏的回归（1.4.18 正在修这条）。
