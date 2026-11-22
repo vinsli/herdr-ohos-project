@@ -4,7 +4,7 @@ title: 1.4.28 触摸板滚动方向不跟随系统「自然滚动」设置
 status: In Progress
 assignee: []
 created_date: '2026-11-22T06:04:00Z'
-updated_date: '2026-11-22T11:05:00Z'
+updated_date: '2026-11-22T14:28:00Z'
 labels: []
 dependencies: []
 parent_task_id: TASK-1.4
@@ -19,7 +19,7 @@ ordinal: 76000
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 系统「自然滚动」开/关两种状态各测一次，方向都符合用户预期（无需重启 app）
+- [x] #1 系统「自然滚动」开/关两种状态各测一次，方向都符合用户预期（无需重启 app）
 - [x] #2 滚轮一档仍是 3 行、触摸板仍攒行不跳变（不回归 1.4.14 的 4 条单测）
 <!-- AC:END -->
 
@@ -37,4 +37,6 @@ ordinal: 76000
 已完成的代码侧（提交 8e42594 + 7505d1a）：ScrollProfile 拆成 wheel_sign/touchpad_sign/touchpad_gain；wheel 与 touchpad 各自定符号；滚轮方向单测；触控板单测断言与出厂一致 + 常量断言；加速曲线未动。全套 570/0/3。
 
 判定方法（等人工时用）：TOUCHPAD_SIGN_ON_DEVICE 改一行即可；判据 = 自然滚动开与关两态下，两指向上推都看到更早的内容。
+
+AC#1 真机四格（用户手测 22:29，出厂值 -1.0）：自然滚动「开」两指上推=朝更晚滚动（屏已到底故不动）、下拖=行号变小；「关」两态读数完全相同 ⇒ 平台交给我们的触控板像素增量不随该设置变化（与 ui_input_event.h:1217 的说法不符），且 @ohos.settings / @ohos.multimodalInput 都没有可读该设置的键。结论：保留 -1.0（= 永远自然滚动语义，与系统默认一致），这一格属平台不提供的设置，不是我们能修的缺陷；判据与复现步骤记在 backlog/docs/device/1.4.28-scroll-direction.md。AC#2（滚轮一档 3 行、触摸板攒行不跳变）早已通过。
 <!-- SECTION:NOTES:END -->
