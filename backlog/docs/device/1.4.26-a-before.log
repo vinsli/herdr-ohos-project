@@ -1,0 +1,14 @@
+[click] raw touch tool=Unknown type=Down point=(853, 690) id=1001
+[click] gpui press count=1 pos=Point { x: 473.88892px, y: 383.33334px } screen=Some((1500, 1200))
+[click] herdr mouse_down count=1 pos=Point { x: 473.88892px, y: 383.33334px }
+[click] herdr select step=press col=21 row=15 x=182.22 y=284.44
+[click] gpui move pos=Point { x: 473.88892px, y: 383.33334px } pressed=Some(Left) manipulation=false
+[click] herdr move pressed=Some(Left) selecting=true pos=Point { x: 473.88892px, y: 383.33334px }
+[click] herdr select step=drag col=21 row=15 x=182.22 y=284.44
+[click] arkui pointer move buttons=Some(true) pressed=Some(Left)
+[click] raw touch tool=Unknown type=Move point=(853, 690) id=1001
+[click] raw touch tool=Unknown type=Up point=(853, 690) id=1001
+[click] herdr mouse_down count=1 pos=Point { x: 473.88892px, y: 383.33334px }
+[click] herdr select step=press col=21 row=15 x=182.22 y=284.44
+[click] herdr finish_selection pos=Some(Point { x: 473.88892px, y: 383.33334px })
+[click] herdr select step=release col=21 row=15 x=182.22 y=284.44

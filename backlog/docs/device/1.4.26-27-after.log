@@ -1,0 +1,15 @@
+[click] gpui press count=1
+[click] gpui press count=1
+[click] gpui press count=2
+[click] gpui press count=1
+[click] button loss first report
+[click] axis delta=(0, 0) action=Down buttons=None
+[click] button loss first report
+[click] axis delta=(0, 15) action=Move buttons=None
+[click] axis delta=(0, 15) action=Move buttons=None
+[click] axis delta=(0, 15) action=Up buttons=None
+[click] axis delta=(0, 0) action=Down buttons=None
+[click] button loss first report
+[click] axis delta=(0, 15) action=Move buttons=None
+[click] axis delta=(0, 15) action=Move buttons=None
+[click] axis delta=(0, 15) action=Up buttons=None

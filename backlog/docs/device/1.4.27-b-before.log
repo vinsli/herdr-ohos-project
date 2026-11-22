@@ -1,0 +1,26 @@
+[click] gpui move pos=Point { x: 473.88892px, y: 372.87723px } pressed=Some(Left) manipulation=false
+[click] herdr move pressed=Some(Left) selecting=true pos=Point { x: 473.88892px, y: 372.87723px }
+[click] herdr select step=drag col=21 row=14 x=182.22 y=273.99
+[click] arkui pointer move buttons=Some(true) pressed=Some(Left)
+[click] raw touch tool=Unknown type=Move point=(853, 673) id=1001
+[click] gpui move pos=Point { x: 473.88892px, y: 364.59018px } pressed=Some(Left) manipulation=false
+[click] herdr move pressed=Some(Left) selecting=true pos=Point { x: 473.88892px, y: 364.59018px }
+[click] herdr select step=drag col=21 row=14 x=182.22 y=265.70
+[click] arkui pointer move buttons=Some(false) pressed=Some(Left)
+[click] arkui pointer move cancels mouse input
+[click] herdr finish_selection pos=Some(Point { x: -1px, y: -1px })
+[click] herdr select step=release col=0 row=0 x=0.00 y=0.00
+[click] axis delta=(0, 0) action=Down source=Mouse tool=Mouse buttons=None
+[click] herdr scroll delta=Lines(Point { x: 0.0, y: 0.0 }) selecting=false
+[click] gpui move pos=Point { x: 473.88892px, y: 327.7778px } pressed=None manipulation=false
+[click] herdr move pressed=None selecting=false pos=Point { x: 473.88892px, y: 327.7778px }
+[click] arkui pointer move buttons=Some(false) pressed=None
+[click] axis delta=(0, 15) action=Move source=Mouse tool=Mouse buttons=None
+[click] herdr scroll delta=Lines(Point { x: 0.0, y: 1.0 }) selecting=false
+[click] gpui move pos=Point { x: 473.88892px, y: 327.7778px } pressed=None manipulation=false
+[click] herdr move pressed=None selecting=false pos=Point { x: 473.88892px, y: 327.7778px }
+[click] arkui pointer move buttons=Some(false) pressed=None
+[click] axis delta=(0, 15) action=Move source=Mouse tool=Mouse buttons=None
+[click] herdr scroll delta=Lines(Point { x: 0.0, y: 1.0 }) selecting=false
+[click] gpui move pos=Point { x: 473.88892px, y: 327.7778px } pressed=None manipulation=false
+[click] herdr move pressed=None selecting=false pos=Point { x: 473.88892px, y: 327.7778px }

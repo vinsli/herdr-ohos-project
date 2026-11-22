@@ -1,7 +1,7 @@
 From fe040aebb6e56b8213654aa8c65c65cd27ec7901 Mon Sep 17 00:00:00 2001
 From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
 Date: Sat, 21 Nov 2026 02:53:16 +0800
-Subject: [PATCH 3/9] ohos: explicit IME mode; candidates follow the caret
+Subject: [PATCH 03/11] ohos: explicit IME mode; candidates follow the caret
 
 HarmonyOS binds one IME editor to the focused window and, once that editor
 exists, the IME takes every printable key: the application only ever sees the

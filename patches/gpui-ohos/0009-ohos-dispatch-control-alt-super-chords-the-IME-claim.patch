@@ -1,7 +1,7 @@
 From cb97967baab3a1980661bd8027a060a9bd649169 Mon Sep 17 00:00:00 2001
 From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
 Date: Sun, 22 Nov 2026 16:27:12 +0800
-Subject: [PATCH 9/9] ohos: dispatch control/alt/super chords the IME claims
+Subject: [PATCH 09/11] ohos: dispatch control/alt/super chords the IME claims
  consumed
 
 ---

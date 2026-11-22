@@ -21,6 +21,7 @@
 | 动手做 1.4（terminal view） | [`device/1.4-terminal-plan.md`](device/1.4-terminal-plan.md) | 产线唯一 shape 调用点 `terminal.rs:2063` 已接 `with_cell_positions`；1.4 = 搬运格子数学到 `src/text/cell_positions.rs` + 逐面真机取证 + 修「查找框在 Detached 下收不到字符」；彩色 emoji/预编辑列已知不可修 |
 | 1.4.1 格子成形接入产线（cell_positions、colpos 诊断） | `backlog/docs/device/1.4.1-cell-positions.md` |
 | 1.4.2 终端网格首帧与滚动（真机 181×67、无行缝、colerr=0） | `backlog/docs/device/1.4.2-grid-first-frame.md` |
+| 1.4.26/27 指针输入（单击选词、拖动被滚轮打断） | `backlog/docs/device/1.4.26-27-pointer.md` | 两个缺陷都在平台层：鼠标按下被投递两遍（`Unknown` 触点被 gpui 合成第二次 MouseDown）⇒ 单击选词；滚轮让 ArkUI 报约 10 ms 的 `Some(false)` ⇒ gpui 取消按住 ⇒ 拖动被 `finish_selection(-1,-1)` 打断（patch 0010 / 0011） |
 | 处理滚轮 / 触摸板 / 点击注入 | [`device/input-matrix.md`](device/input-matrix.md) | 滚轮 `delta_kind=lines`（±3 行/档）、触摸板 `pixels`（均值 5.53 px）；`source` 恒为 `Pointer`；`uinput -M` 可注入点击、不能注入滚轮 |
 | 从 Mac 交叉验证 | [`upstream/cross-platform-boundary.md`](upstream/cross-platform-boundary.md) | `gpui-pre-wgpu` 只被 Linux/Windows 编译，macOS 的绿是假安全；wgpu 30 的 `get_mapped_range` 已变可失败 |
 | 升级 vendored `gpui-pre` | [`upstream/patch-replay.md`](upstream/patch-replay.md) + [`upstream/gpui-sync.md`](upstream/gpui-sync.md) | 0.3.11 已落地：37 处标记 → 30 重放 / 7 不适用，另有 ~1266 行无标记改动；七步重放流程与六个盲点 |

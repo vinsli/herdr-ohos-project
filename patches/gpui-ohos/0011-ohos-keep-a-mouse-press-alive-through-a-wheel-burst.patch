@@ -1,0 +1,109 @@
+From 1433ab4aa73bcd9f0ad7dfc9263fb41196bc454b Mon Sep 17 00:00:00 2001
+From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
+Date: Sun, 22 Nov 2026 17:27:23 +0800
+Subject: [PATCH 11/11] ohos: keep a mouse press alive through a wheel burst
+
+Reconciliation cancelled a press as soon as one ArkUI pointer move reported
+`mouse_buttons_pressed = Some(false)` while we still held a button. During a
+drag-select, a wheel notch makes ArkUI emit a burst of pointer moves that report
+exactly that for about 10 ms although the physical button is still down, so the
+synthetic MouseUp at (-1, -1) ended the drag: the selection stopped following the
+pointer and herdr finalized it at an impossible position.
+
+A release the window never saw keeps reporting `Some(false)`, so only a report
+that persists is believed: the first one starts a 40 ms timer and a later
+`Some(false)` past it cancels the press as before. Reports that say the button is
+still down, and a fresh press, clear the timer.
+
+Verified on device 45N0225614000270 (OpenHarmony): a wheel notch mid-drag logs
+`button loss first report` and no longer `cancel_mouse_input`, and the selection
+survives the scroll.
+---
+ src/ohos/window.rs | 33 ++++++++++++++++++++++++++++++++-
+ 1 file changed, 32 insertions(+), 1 deletion(-)
+
+diff --git a/src/ohos/window.rs b/src/ohos/window.rs
+index 4391338..f6d9581 100644
+--- a/src/ohos/window.rs
++++ b/src/ohos/window.rs
+@@ -55,6 +55,14 @@ use crate::{
+     WindowDecorations, WindowInsets, WindowParams, WindowVisibility, accesskit, point, px, size,
+ };
+ 
++/// How long the pointer stack must keep reporting a released button, while we
++/// still hold one, before the press counts as lost.
++///
++/// A wheel burst reports `Some(false)` for a handful of pointer moves — about
++/// 10 ms — even though the physical button is still down, so a single report must
++/// not end a drag. A release this window never saw keeps reporting it.
++const BUTTON_LOSS_CONFIRM: Duration = Duration::from_millis(40);
++
+ pub(crate) type BackHandler = Rc<RefCell<Option<Box<dyn FnMut()>>>>;
+ type ResizeCallback = Box<dyn FnMut(Size<Pixels>, f32)>;
+ 
+@@ -174,6 +182,7 @@ pub(crate) struct OhosWindow {
+     pressed_mouse_button: Cell<MouseButtons>,
+     mouse_click: RefCell<Option<MouseClickState>>,
+     mouse_event_at: Cell<Option<Instant>>,
++    button_loss_at: Cell<Option<Instant>>,
+     native_pointer_id: Cell<Option<i32>>,
+     native_drag: Rc<RefCell<Option<openharmony_ability::NativeFileDrag>>>,
+     native_drag_pending: Rc<Cell<bool>>,
+@@ -808,6 +817,7 @@ impl OhosWindow {
+             pressed_mouse_button: Cell::new(MouseButtons::default()),
+             mouse_click: RefCell::new(None),
+             mouse_event_at: Cell::new(None),
++            button_loss_at: Cell::new(None),
+             native_pointer_id: Cell::new(None),
+             native_drag: Rc::new(RefCell::new(None)),
+             native_drag_pending: Rc::new(Cell::new(false)),
+@@ -2004,7 +2014,26 @@ impl OhosWindow {
+         self.callbacks.borrow_mut().hover_status_change = callback;
+     }
+ 
++    /// End a press the pointer stack has stopped reporting as held.
++    ///
++    /// Only a release that persists is believed: a wheel burst and the re-entry
++    /// moves after a hover gap both report `Some(false)` for a few milliseconds
++    /// before the next report says the button is still down, and ending the press
++    /// on the first such report cancels a live drag-select.
++    fn confirm_button_loss(&self) {
++        let now = Instant::now();
++        match self.button_loss_at.get() {
++            Some(first) if now.duration_since(first) >= BUTTON_LOSS_CONFIRM => {
++                self.button_loss_at.set(None);
++                self.cancel_mouse_input();
++            }
++            Some(_) => {}
++            None => self.button_loss_at.set(Some(now)),
++        }
++    }
++
+     fn cancel_mouse_input(&self) {
++        self.button_loss_at.set(None);
+         if self.primary_touch.get().is_none() {
+             self.manipulation.set(None);
+             if let Some(subscription) = self.move_subscription.borrow().as_ref() {
+@@ -3257,6 +3286,7 @@ impl OhosWindow {
+                         let mut held = self.pressed_mouse_button.get();
+                         held.press(button);
+                         self.pressed_mouse_button.set(held);
++                        self.button_loss_at.set(None);
+                         let result =
+                             self.dispatch_input(PlatformInput::MouseDown(MouseDownEvent {
+                                 button,
+@@ -3351,9 +3381,10 @@ impl OhosWindow {
+                     // window. Reconcile buttons before using re-entry coordinates.
+                     if pointer.mouse_buttons_pressed == Some(false) {
+                         if self.pressed_mouse_button.get().first().is_some() {
+-                            self.cancel_mouse_input();
++                            self.confirm_button_loss();
+                         }
+                     } else {
++                        self.button_loss_at.set(None);
+                         self.record_screen_pointer(pointer.display_x, pointer.display_y);
+                     }
+                 }
+-- 
+2.50.1 (Apple Git-155)
+

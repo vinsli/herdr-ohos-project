@@ -1,8 +1,8 @@
 From bcba65fd7bfaa42a62dc5b4e605e1af4cb2aafbd Mon Sep 17 00:00:00 2001
 From: herdr <herdr@example.com>
 Date: Sun, 22 Nov 2026 12:30:18 +0800
-Subject: [PATCH 7/9] ohos: insert a typed character while the IME is detached,
- not while it is attached
+Subject: [PATCH 07/11] ohos: insert a typed character while the IME is
+ detached, not while it is attached
 
 A text field on a device received nothing: ArkUI hands the key's character
 to the app only after the input method declines it, and the insertion was
