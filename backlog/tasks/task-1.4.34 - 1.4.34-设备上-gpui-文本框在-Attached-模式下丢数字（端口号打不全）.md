@@ -4,7 +4,7 @@ title: 1.4.34 设备上 gpui 文本框在 Attached 模式下丢数字（端口�
 status: Done
 assignee: []
 created_date: '2026-11-22T15:16:00Z'
-updated_date: '2026-11-22T16:00:00Z'
+updated_date: '2026-11-22T16:08:00Z'
 labels: []
 dependencies: []
 parent_task_id: TASK-1.4
@@ -21,4 +21,6 @@ ordinal: 82000
 
 <!-- SECTION:NOTES:BEGIN -->
 修法已定案并落地（2026-11-23 00:2x）：在 gpui-ohos 后端修，不在 herdr 侧。patch 0012（clone herdr/fixes 提交 6d6162c，导出 patches/gpui-ohos/0012-ohos-insert-the-key-the-input-method-declines-in-eit.patch）。改法：① vendor/gpui-ohos/src/ohos/window.rs 去掉「只在 Detached 插入」的模式门，改成只要应用没消费这个键就插入（终端 stop_propagation → consumed=true，不会被插第二遍）；② 双向去重 IME_COMMIT_WINDOW=300ms + ime_commit/ime_inserted 两个记录，覆盖「提交先到」与「提交后到」两种顺序（第一版真机跑出 abcc123 才补的）。\n\n真机：面板搜索框 abc123 修前 abc、第一版 abcc123、最终 abc123（另测 abc123xyz 完整）；终端 q7w8e9中文 = 12 字节原样，a1b2c3d4e5=10、中文测试=12 未回退。门禁：patches 12 total 0 missing、check-vendored 13 项全绿、diff -r 与 clone 逐字节一致、workspace 582/0/3。VENDORED.md HEAD=6d6162c。文档 backlog/docs/device/1.4.34-text-field-digits.md。\n\n未做：软键盘组字回归（留 1.6 真机顺手看）；上游 PR 与 0009 一起等用户决定。
+
+用户物理键盘复验通过（2026-11-23 00:0x）：命令面板搜索框打 abc123 正常；Add a machine 目标框打 zhongyuan.li@192.168.3.143:2222 → :2222 在、Add 变亮。另：命令面板里搜不到 add machine 是预期行为（它只是 run("mod.open",{name:"machine-add"}) 的按钮动作，src/commands.rs 无 machine.add，上游桌面版同样如此），已写进文档。
 <!-- SECTION:NOTES:END -->
