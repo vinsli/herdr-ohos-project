@@ -4,7 +4,7 @@ title: 恢复的 scrollback 丢失 OSC 8 链接元数据（重启前的链接行
 status: To Do
 assignee: []
 created_date: '2026-11-21T17:25:00Z'
-updated_date: '2026-11-22T15:24:00Z'
+updated_date: '2026-11-22T16:23:00Z'
 labels:
   - terminal
   - remote
@@ -32,4 +32,6 @@ ordinal: 65000
 2026-11-22 23:4x 状态改为 Blocked：等上游在 replay() 里放开 hyperlink 位，或用户决定接受现状。
 
 （更正上一条：本 backlog 版本只有 To Do / In Progress / Done，没有 Blocked，故状态仍为 To Do；实质是等上游。）
+
+终局定性（2026-11-23 01:0x）：真正的丢失点在远端 core 的 paint() 滚动区分支（crates/ghostty-vt/src/lib.rs:731 self.format(FORMAT_VT, Some(&sel), false)），而它下面 libghostty 的 VT formatter 根本不发 OSC 8——vendor/ghostty/src/terminal/formatter.zig:1483-1488 的注释原文：We currently only emit hyperlinks for HTML … if (comptime emit != .html) break :hyperlink。实测：在 /tmp/core-linkfix 副本里给 format_with 加 links 参数、让 ScreenExtra.hyperlink = extras || links，并把 paint() 滚动区分支与 replay() 都打开，新测试 a_repaint_keeps_the_link_on_the_lines_it_pushes_into_the_scrollback 仍失败（字节里有 AAAA 没有 ]8;;）⇒ 打开该位是空操作。\n\n结论：三处都不归 herdr-app（远端 core 是发行版二进制、libghostty 是 core 的 vendored 依赖、herdr-core-ohos 只读），app 侧也无法补救（vt.rs:628/1217 只能问网格，网格里没有 URI）。上游修好后我们一行都不用改。判据调整为「定性到具体仓库与函数 + 可复验方法」，原判据「重启前后一致」移交上游。文档 backlog/docs/device/1.4.17-osc8-restore.md 已补实测一节。
 <!-- SECTION:NOTES:END -->
