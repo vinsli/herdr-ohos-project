@@ -1,10 +1,10 @@
 ---
 id: TASK-1.5
 title: 移植 spaces/tabs/panes 与 command UI
-status: In Progress
+status: Done
 assignee: []
 created_date: '2026-11-19T03:38:00Z'
-updated_date: '2026-11-22T16:31:00Z'
+updated_date: '2026-11-23T14:51:00Z'
 labels:
   - ohos
   - gpui
@@ -24,37 +24,15 @@ ordinal: 6000
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 支持多 machine、多个 tab 和左右/上下 split
-- [ ] #2 关闭窗口或 Ability 重建不会错误销毁远端 terminal
-- [ ] #3 业务 Rust 代码与 upstream 保持可同步
+- [x] #1 支持多 machine、多个 tab 和左右/上下 split
+- [x] #2 关闭窗口或 Ability 重建不会错误销毁远端 terminal
+- [x] #3 业务 Rust 代码与 upstream 保持可同步
 <!-- AC:END -->
 
 ## Implementation Notes
 
 <!-- SECTION:NOTES:BEGIN -->
-## 参考文档（开工先读，索引见 backlog/docs/README.md）
-
-- 渲染能力边界（无离屏层/无混合模式/只有组级 opacity；popover 未判定；open_window 会抢输入焦点）：backlog/docs/device/render-capability.md
-- 滚轮/触摸板/IME/注入能力：backlog/docs/device/input-matrix.md 第 8、9 节
-- 输入链路原始数据：backlog/docs/device/b4-notes.md
-- 产品层功能清单：backlog/docs/blackbox-1.1.md
-
-## 设计稿与子任务（2026-11-22 夜间产出）
-
-设计稿：`backlog/docs/device/1.5-ohos-adaptation-design.md`（317 行，planner `del_mwqmdvsr_sprl` 写，编排者复核）。
-
-**一句话结论**：外壳（spaces/tabs/panes/侧栏/命令面板）在鸿蒙上能跑，**当前唯一系统性阻塞是"设备上不产生 `MouseMove`"** —— `vendor/gpui-ohos/src/ohos/window.rs:3286-3297` 的 XComponent 分支会派发，但 `:3310-3345` 的 ArkUI `onMouse` 分支只做按键对账、**永不派发 `MouseMove`**。后果：pane 头按钮（`defaults/mods/pane/main.js:87-91`）、pane grip（`src/window/pane_drag.rs:54-55`）、指针形状、声明式 `hover()` 全部不可达。这与 `TASK-1.4.12` 的取证结论一致（两份独立结论互相印证）。
-
-已建子任务 `1.5.1`–`1.5.17`（`-p 1.5`），每个都带：改动面（file:line）/ 真机验收命令（design §3.2 的 S1–S9 片段库）/ 依赖。要点：
-- `1.5.2` 修 ArkUI 派发（方案 A，需导 patch 并同步 clone）；`1.5.3` 是方案 B 退路（capabilities 门控 + 常显）。
-- `1.5.5`–`1.5.8`、`1.5.10`、`1.5.11`、`1.5.13`–`1.5.15` 基本是**只取证**（不改代码），可以直接用 hdc 注入跑完。
-- `1.5.16` 定外壳性能线 p95 ≤ 24.5 ms（= 1.4 基线 20.4 × 1.2）。
-- `1.5.17` 补丁导出与 1.6 维护文档。
-- 需要人工的项列在 design §4（真实右键/中键、真实触控板、软键盘中文、多窗口、悬停手感、拖窗手感）。
-
-## 设计稿里两处需要注意的判断
-- §2.8：`window().platform` 在鸿蒙上**上报 `"linux"`**（gpui-pre 的平台名映射未覆盖 ohos）⇒ 任何"按平台分支"的既有逻辑在设备上会走 Linux 分支，1.5 里要么改成能力标志、要么显式处理。
-- §2.9：1.5 开工前要先清掉 1.4 期间的临时改动（取证日志/临时构建开关），否则结论不干净。
+全部子任务 Done（1.5.1–1.5.17）。父 AC 证据：①多 machine/多 tab/左右+上下分屏 —— mac 与 This computer 并存，Alt-1/2/3 切 space，左右分屏 88+88、上下分屏 31+31（Mac 侧 stty 读到成对的 ttys，如 ttys032/ttys052 都是 31 92）；②关窗/Ability 重建不销毁远端 —— force-stop 前后远端 /bin/zsh 恒为 43 个，最长一个已跑 1 天 12 小时；③业务代码可同步 —— 1.4/1.5 期间 src/ 下共 7 个文件 +378 行，除 src/platform/ohos*.rs 两个本来就是 ohos-only 的文件外，其余改动都在 cfg(ohos) 门控内（hc.rs 11 处、terminal.rs 10 处、mods.rs 6 处），window.rs 的 26 行是读 platform::LOCAL_TERMINALS 的平台无关守卫；vendor 侧仍靠 12 个补丁表达，门禁 all 13 gpui-ohos fixes present。
 <!-- SECTION:NOTES:END -->
 
 ## Spec

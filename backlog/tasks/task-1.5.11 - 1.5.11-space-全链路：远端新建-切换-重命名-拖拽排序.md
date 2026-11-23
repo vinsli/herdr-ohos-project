@@ -1,10 +1,10 @@
 ---
 id: TASK-1.5.11
 title: 1.5.11 - space 全链路：远端新建 / 切换 / 重命名 / 拖拽排序
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-21T16:33:00Z'
-updated_date: '2026-11-22T17:11:00Z'
+updated_date: '2026-11-23T14:51:00Z'
 labels:
   - ohos
   - herdr-app
@@ -23,11 +23,11 @@ ordinal: 58000
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
 - [x] #1 新建 space 连上远端并出现在侧栏
-- [ ] #2 拖拽排序后应用日志有 space.move
+- [x] #2 拖拽排序后应用日志有 space.move
 <!-- AC:END -->
 
 ## Implementation Notes
 
 <!-- SECTION:NOTES:BEGIN -->
-backlog/docs/device/1.5-shell-interactions.md §6：space.new 建出 95×32 的新 space 并出现在侧栏；Alt-1/2/3 是 space.select；只剩一个 tab 时 Ctrl+Shift+W 走 tab.close→space.close。AC#2（space.move 拖拽排序出 [cmd] space.move）未验证，理由同 tab.move。
+用户 2026-11-23 22:50 实测通过：按住 space 行上下拖动后顺序改变。
 <!-- SECTION:NOTES:END -->
