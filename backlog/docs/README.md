@@ -33,6 +33,7 @@
 | ghostty ZT / Zig 产物 | [`device/c1-ghostty-ohos.md`](device/c1-ghostty-ohos.md) | Zig 0.16 原生支持 `aarch64-linux-ohos`；`libghostty-vt.a` 19,234,316 B / 205 符号；需 3 处 vendor + std 1 行 + 环境变量 |
 | 产品层黑盒看现象 | [`blackbox-1.1.md`](blackbox-1.1.md) | 探针有哪些功能、怎么操作、期望看到什么（F1–F14） |
 | 自己复核 spike 结论 | [`selftest-1.1.md`](selftest-1.1.md) | A 设备侧 / B 主机侧 / C 文档核对 / D 本次不复核，逐条命令与期望值 |
+| 自己黑盒验收 1.5 外壳 | [`blackbox-1.5.md`](blackbox-1.5.md) | A 机器 / B space / C tab / D 分屏 / E 面板 / F 侧栏 / G 窗口 / H 悬停 / I 性能，9 段约 45 分钟，每段有可判定的期望值与 10 条「已知不算缺陷」 |
 | 自己黑盒验收 1.4 终端 | [`blackbox-1.4.md`](blackbox-1.4.md) | A 启动布局 / B 渲染保真 / C 键盘 / D 中文 / E 粘贴查找 / F 鼠标手势 / G resize / H 滚动 / I 断线恢复 / J 置灰，10 段共约 50 分钟 |
 | 看 1.2 的构建层进展 | [`device/1.2-s1-ghostty-zig.md`](device/1.2-s1-ghostty-zig.md) | `ghostty-sys` 已能为 `aarch64-linux-ohos` 出 `libghostty-vt.a`（19,241,574 B / 205 符号），含 zig std 与 vendor 两个幂等补丁脚本 |
 | 查某个中间过程 | [`device/b2-notes.md`](device/b2-notes.md)、[`device/b3-notes.md`](device/b3-notes.md)、[`device/b4-notes.md`](device/b4-notes.md) | B2 窗口/脚本、B3 格子度量、B4 输入链路的原始记录 |
