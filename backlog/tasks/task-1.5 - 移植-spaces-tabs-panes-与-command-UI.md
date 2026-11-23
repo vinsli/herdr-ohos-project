@@ -4,7 +4,7 @@ title: 移植 spaces/tabs/panes 与 command UI
 status: Done
 assignee: []
 created_date: '2026-11-19T03:38:00Z'
-updated_date: '2026-11-23T14:51:00Z'
+updated_date: '2026-11-23T15:28:00Z'
 labels:
   - ohos
   - gpui
@@ -33,6 +33,8 @@ ordinal: 6000
 
 <!-- SECTION:NOTES:BEGIN -->
 全部子任务 Done（1.5.1–1.5.17）。父 AC 证据：①多 machine/多 tab/左右+上下分屏 —— mac 与 This computer 并存，Alt-1/2/3 切 space，左右分屏 88+88、上下分屏 31+31（Mac 侧 stty 读到成对的 ttys，如 ttys032/ttys052 都是 31 92）；②关窗/Ability 重建不销毁远端 —— force-stop 前后远端 /bin/zsh 恒为 43 个，最长一个已跑 1 天 12 小时；③业务代码可同步 —— 1.4/1.5 期间 src/ 下共 7 个文件 +378 行，除 src/platform/ohos*.rs 两个本来就是 ohos-only 的文件外，其余改动都在 cfg(ohos) 门控内（hc.rs 11 处、terminal.rs 10 处、mods.rs 6 处），window.rs 的 26 行是读 platform::LOCAL_TERMINALS 的平台无关守卫；vendor 侧仍靠 12 个补丁表达，门禁 all 13 gpui-ohos fixes present。
+
+用户 2026-11-23 23:28 按 backlog/docs/blackbox-1.5.md 亲手跑完 9 段（机器/space/tab/分屏/面板/侧栏/窗口/悬停/性能），未发现问题。
 <!-- SECTION:NOTES:END -->
 
 ## Spec

@@ -1,10 +1,10 @@
 ---
 id: TASK-1.6
 title: 完成真实鸿蒙 PC/2in1 验收与 upstream 维护文档
-status: To Do
+status: In Progress
 assignee: []
 created_date: '2026-11-19T03:38:00Z'
-updated_date: '2026-11-21T01:44:00Z'
+updated_date: '2026-11-23T15:28:00Z'
 labels:
   - ohos
   - gpui
