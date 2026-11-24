@@ -1,10 +1,10 @@
 ---
 id: TASK-1
 title: 将 herdr-app 移植为鸿蒙 PC 客户端
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-19T03:38:00Z'
-updated_date: '2026-11-24T13:05:00Z'
+updated_date: '2026-11-24T13:54:00Z'
 labels:
   - ohos
   - gpui
