@@ -4,7 +4,7 @@ title: 将 herdr-app 移植为鸿蒙 PC 客户端
 status: To Do
 assignee: []
 created_date: '2026-11-19T03:38:00Z'
-updated_date: '2026-11-23T15:28:00Z'
+updated_date: '2026-11-24T10:32:00Z'
 labels:
   - ohos
   - gpui
@@ -31,7 +31,7 @@ ordinal: 1000
 - [x] #2 spaces、tabs、split panes、machine 和 command 模型可用，业务代码保持可同步
 - [x] #3 远端 terminal view 支持 framed stream、VT/ANSI、键盘输入、IME、复制粘贴、滚动和 resize
 - [ ] #4 Ability 重建、后台恢复、远端 core 重启和断线重连保持正确生命周期
-- [ ] #5 真实 HarmonyOS PC/2in1 完成 Mac/Windows 远端验收
+- [x] #5 真实 HarmonyOS PC/2in1 完成 Mac/Windows 远端验收
 - [x] #6 文档记录 upstream 同步方式、OHOS 补丁边界、平台限制和验证命令（`backlog/docs/README.md` 索引 21 篇；`upstream/gpui-sync.md`、`upstream/gpui-ohos-fixes.md`、`device/spike-report.md`、`device/1.2-*.md`）
 <!-- AC:END -->
 
@@ -39,6 +39,8 @@ ordinal: 1000
 
 <!-- SECTION:NOTES:BEGIN -->
 AC#2 由 TASK-1.5（17/17 Done，用户亲手黑盒 9 段无问题）覆盖；AC#3 由 TASK-1.4（终端视图 3/3 Done：framed stream、VT/ANSI、键盘、IME 跟随系统、复制粘贴、滚动、resize 全部真机取证）。剩余 AC#4（生命周期，1.3 已做、1.6 复核）、AC#5（真机 Mac 远端已验，Windows 远端未验）。
+
+AC#5 Mac/Windows 双远端验收：Mac 侧 1.6.1-1.6.3，Windows 侧 1.6.4（2026-11-24 真机 dir/mode con 取证）。
 <!-- SECTION:NOTES:END -->
 
 ## Spec
