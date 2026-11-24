@@ -37,6 +37,8 @@
 | 1.6 端到端验收汇总 | [`1.6-acceptance.md`](1.6-acceptance.md) | 七类能力逐条：判据 / 本轮结果 / 证据文件 |
 | 1.6 恢复场景实测 | [`1.6-recovery.md`](1.6-recovery.md) | 断连 3 秒自愈、断网 12 秒状态出现、Ability 重建还原 |
 | 自己黑盒验收 1.5 外壳 | [`blackbox-1.5.md`](blackbox-1.5.md) | A 机器 / B space / C tab / D 分屏 / E 面板 / F 侧栏 / G 窗口 / H 悬停 / I 性能，9 段约 45 分钟，每段有可判定的期望值与 10 条「已知不算缺陷」 |
+| 自己黑盒验收 1.6 整体 | [`blackbox-1.6.md`](blackbox-1.6.md) | A 启动布局 / B 键盘中文 / C 鼠标触控板 / D 复制粘贴 / E resize / F 恢复场景 / G Windows 远端 / H 渲染字体 / I 收尾，9 段约 35 分钟；每段给期望值与通用取证三件套 |
+| 1.6.4 Windows 远端怎么连的 | [`1.6.4-windows-remote.md`](1.6.4-windows-remote.md) | 设备经 Mac mini 的 `ssh -L 2222` 转发到 Tailscale 上的 PC；账号 `zhong`、设备钥匙、`known_hosts` 导入、`known_hosts` 整体覆盖的坑 |
 | 自己黑盒验收 1.4 终端 | [`blackbox-1.4.md`](blackbox-1.4.md) | A 启动布局 / B 渲染保真 / C 键盘 / D 中文 / E 粘贴查找 / F 鼠标手势 / G resize / H 滚动 / I 断线恢复 / J 置灰，10 段共约 50 分钟 |
 | 看 1.2 的构建层进展 | [`device/1.2-s1-ghostty-zig.md`](device/1.2-s1-ghostty-zig.md) | `ghostty-sys` 已能为 `aarch64-linux-ohos` 出 `libghostty-vt.a`（19,241,574 B / 205 符号），含 zig std 与 vendor 两个幂等补丁脚本 |
 | 查某个中间过程 | [`device/b2-notes.md`](device/b2-notes.md)、[`device/b3-notes.md`](device/b3-notes.md)、[`device/b4-notes.md`](device/b4-notes.md) | B2 窗口/脚本、B3 格子度量、B4 输入链路的原始记录 |
