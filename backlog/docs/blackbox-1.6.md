@@ -138,15 +138,30 @@ $HDC shell "hilog -x" > /tmp/dump.log
 
 | 段 | 结论 | 备注 |
 | --- | --- | --- |
-| A 启动布局 | | |
-| B 键盘中文 | | |
-| C 鼠标触控板 | | |
-| D 复制粘贴 | | |
-| E resize | | |
-| F 恢复场景 | | |
+| A 启动布局 | 通过（用户确认）｜冷启动 `aa start`→窗口聚焦 0.65 s；布局、两台机器、两个 space、分屏与滚动历史都在 | |
+| B 键盘中文 | 通过（用户确认）｜ASCII 不丢不双写、中文整串、Tab/Esc/方向/Ctrl-C/Ctrl-D 到远端、vim 中文写读、top、面板打数字 | |
+| C 鼠标触控板 | 通过（用户确认）｜单击只定位、双击选词、三击选行、拖选多行、四处悬停；滚轮一档 3 行与触控板两态由用户手测 | |
+| D 复制粘贴 | 通过（用户确认）｜终端↔剪贴板↔终端、输入框→终端、多行括号粘贴不逐行执行 | |
+| E resize | 通过（用户确认）｜最大化 67×178 ↔ 还原 32×91，分屏 32×43 + 32×43 对称；Mac 侧 `stty -f` 交叉一致 | |
+| F 恢复场景 | 通过（用户确认）｜断网 ~25 s 变 unreachable 且两窗格提示、恢复 ~27 s、杀 connect ~19 s 自愈、Ability 重启布局与滚动历史都在、远端 30 个 zsh 前后不变 | |
 | G Windows 远端 | | |
 | H 渲染字体 | | |
 | I 收尾 | | |
+
+## 编排者实演记录（2026-11-24，A–F 段）
+
+用户逐段确认「通过」。数字与证据文件：
+
+| 段 | 关键数字 | 证据 |
+| --- | --- | --- |
+| A | `onCreate` 20:24:49.68 → 窗口 `isFocused 1` 20:24:49.738 | `1.6-ability-rebuild.jpeg` |
+| B | `^I` `^[` `^[[A/B/D/C`、`^C`、Ctrl-D EOF、`vim` 写读 `中文测试abc123`、`top` 674 进程 | `blackbox-1.6-B-keys.jpeg`、`-B-palette.jpeg` |
+| C | 单击无选区；双击 `beta` 带框；三击整行（x 594–866）；拖选 5–8 行 86,447 px；悬停 侧栏 23,809 / Add machine 23,777 / 窗格头 848 / 标签栏 2,016 px | `-C-clicks.png`、`-C-drag.png` |
+| D | `echo`+粘贴→`alpha beta gamma delta`；`CLIP-FROM-FIELD` 从输入框到终端；多行留在编辑缓冲 | `-D-terminal-copy.png`、`-D-field-copy.png`、`-D-multiline.png` |
+| E | 67×178 ↔ 32×91 ↔ 32×43+32×43；`stty -f /dev/ttys032` 与窗格内 `stty size` 一致 | `-E-maximized.png`、`-E-restored.png`、`-E-split.png` |
+| F | 断网 25 s、恢复 27 s、杀 connect 19 s、远端 zsh 计数 30→30 | `-F-unreachable.png`、`-F-notice.png`、`-F-recovered.png`、`-F-restart.png` |
+
+两条操作备注（不是缺陷）：注入拖窗口角改尺寸不稳定，改用最大化/还原按钮验证 resize；`uitest uiInput text` 偶尔吞首字符，关键证据用逐键 `keyEvent` 或当场截图确认。
 
 ## 已知不算缺陷
 
