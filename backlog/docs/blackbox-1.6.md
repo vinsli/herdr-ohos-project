@@ -134,6 +134,15 @@ $HDC shell "hilog -x" > /tmp/dump.log
 
 ---
 
+### I 段查出并已修的缺陷（2026-11-24）
+
+| 现象 | 原因 | 处置 |
+| --- | --- | --- |
+| 点右上角 `Files` 报 `cannot run sh: Permission denied (os error 13)`；`Changes` 同样 | 面板经 `exec(…, { on })` 拼成 `hc exec` 行，设备上 `hc` 只答 `machine.*` | `hc exec` 改走 core 的 `machine.exec`（`src/hc.rs` 的 `exec_call`/`run_exec`）；重装后 Files 列出远端目录、Changes 在 git 仓库里列出改动与 diff |
+| Settings → Alerts 点 `Play` 没有声音，也没有任何提示 | `src/sound.rs` 靠 spawn PATH 上的播放器；设备不能启动程序，失败只写一行 `warn` | 新增 `capabilities().sound`（设备为假），Alerts 两行改成 `no sound player here` + 一句说明；真播放列为 `TASK-1.6.5`（等上游带 `plugin-audio` 的版本） |
+
+详见 [`device/1.6.5-files-changes-and-sound.md`](device/1.6.5-files-changes-and-sound.md)。
+
 ## 结果表（跑完填一下）
 
 | 段 | 结论 | 备注 |
