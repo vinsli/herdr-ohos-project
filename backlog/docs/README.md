@@ -72,3 +72,4 @@
 4. 过期结论不要删，用「~~删除线~~ + 更正」保留痕迹（例如 `spike-report.md` 里 `astral` 的误读、`c1` 的 std 误判）。
 | [`upstream/osc8-in-vt-formatter.md`](upstream/osc8-in-vt-formatter.md) | 上游建议：VT formatter 发 OSC 8（恢复 scrollback 丢链接的根因） |
 | [`upstream/holder-exit-on-ohos.md`](upstream/holder-exit-on-ohos.md) | 上游建议：OHOS 上 holder 不要 process::exit（server.stop 崩溃根因） |
+| 合并上游 0.1.18 / 0.1.22 的取舍与冒烟 | `upstream-merge-2026-11-25.md` |
