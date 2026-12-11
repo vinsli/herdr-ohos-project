@@ -1,0 +1,36 @@
+From 022cc5cfddb5ccc0a356dc29487e0ee3eb512ca4 Mon Sep 17 00:00:00 2001
+From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
+Date: Fri, 11 Dec 2026 23:46:44 +0800
+Subject: [PATCH 14/14] ohos: keep IME consumeKeyEvents false so Enter triggers
+ SendEnterKey
+
+On HarmonyOS API 26+, setting OH_TextConfig_SetConsumeKeyEvents(true) causes ImsaKit to suppress OH_TextEditorProxy_SendEnterKeyFunc callbacks even when HMKeyboard intercepts Enter with ime_consumed=true, dropping hardware Enter everywhere. Keep consumeKeyEvents=false (already ohos-ime-binding's default); ArkUI KeyDown(Enter) with ime_consumed=true continues to be dropped by keyboard.rs so Enter fires once via EnterEvent.
+---
+ src/ohos/window.rs | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+
+diff --git a/src/ohos/window.rs b/src/ohos/window.rs
+index 6c5dc8c..1b7b428 100644
+--- a/src/ohos/window.rs
++++ b/src/ohos/window.rs
+@@ -1491,12 +1491,12 @@ impl OhosWindow {
+         };
+         #[cfg(feature = "api-26")]
+         if super::device::sdk_api_version() >= 26 {
+-            // Kept as upstream: the flag does not change which keys the editor
+-            // takes (measured), it only decides whether the post-IME key event
+-            // is delivered at all. Raw hardware keys come from
+-            // `ImeMode::Detached`, not from here.
++            // Keep `consumeKeyEvents = false`: on HarmonyOS API 26+, setting it
++            // to `true` causes `ImsaKit` to suppress `SendEnterKey` callbacks
++            // (`EnterEvent`) even when HMKeyboard intercepts `Enter` with
++            // `ime_consumed = true`, leaving hardware `Enter` completely dead.
+             if let Err(error) = app.with_ime_for(self.window_id, |ime| {
+-                ime.set_consume_key_events(true);
++                ime.set_consume_key_events(false);
+             }) {
+                 self.finish_keyboard_attempt(
+                     attempt,
+-- 
+2.50.1 (Apple Git-155)
+

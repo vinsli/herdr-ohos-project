@@ -1,7 +1,7 @@
 From 6d6162c25a57b4d6ca40bc6ea77af1314a52d407 Mon Sep 17 00:00:00 2001
 From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
 Date: Sun, 22 Nov 2026 23:59:16 +0800
-Subject: [PATCH 12/12] ohos: insert the key the input method declines, in
+Subject: [PATCH 12/14] ohos: insert the key the input method declines, in
  either mode
 
 ---

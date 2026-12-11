@@ -1,7 +1,7 @@
 From 3ad2df0ef37fe1f759be5110ca916bd245a4214f Mon Sep 17 00:00:00 2001
 From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
 Date: Sat, 21 Nov 2026 08:43:57 +0800
-Subject: [PATCH 04/12] ohos: look for a monochrome emoji face before the color
+Subject: [PATCH 04/14] ohos: look for a monochrome emoji face before the color
  ones
 
 HarmonyOS ships color emoji faces exclusively, so a VS15 (text

@@ -1,7 +1,7 @@
 From 5e69056ae7e45209b5f2a7e99b97609661ef4fec Mon Sep 17 00:00:00 2001
 From: zhongyuan li <zhongyuan.li@zhongyuans-Mac-mini.local>
 Date: Sun, 22 Nov 2026 14:27:37 +0800
-Subject: [PATCH 08/12] ohos: report the face each CJK cluster is drawn with
+Subject: [PATCH 08/14] ohos: report the face each CJK cluster is drawn with
  (font-diag)
 
 HarmonyOS splits Chinese, Japanese and Korean between regional faces, so a

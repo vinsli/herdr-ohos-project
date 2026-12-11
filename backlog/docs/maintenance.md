@@ -19,9 +19,9 @@
 
 | 目录 | 为什么在本地 |
 | --- | --- |
-| `gpui-pre` `gpui-pre-wgpu` `gpui-pre-apple` `gpui-pre-macos` `gpui-pre-linux` `gpui-pre-windows` | 钉 0.3.11 且带 **40 处 `HERDR:` 补丁 / 23 个文件**（业务接线、滚动、剪贴板别名等） |
-| `gpui-pre-platform` | `current_platform(headless)` 是 `cfg_select!`，函数体编译不过，target 段表达不了 |
-| `gpui-ohos` | 鸿蒙 platform backend；**12 个补丁**（见 §3.3） |
+| `gpui-pre` `gpui-pre-wgpu` `gpui-pre-apple` `gpui-pre-macos` `gpui-pre-linux` `gpui-pre-windows` | 随上游升级到 `=0.3.14`；当前直接跟随 `upstream/master` 取用（0 个 OHOS 本地补丁） |
+| `gpui-pre-platform` | 随 `0.3.14` 已自带 `not(target_env = "ohos")`，仅在 `current_platform` 补 3 行 `target_env = "ohos"` 分支 |
+| `gpui-ohos` | 鸿蒙 platform backend；**13 个补丁**（含 0013 适配 `gpui-pre 0.3.14` 的 `path_tiles` 渲染与通知接口） |
 | `gpui-kit` | herdr 自家 crate（77 处 `HERDR:` 标记），不受上游影响 |
 | `ghostty` | libghostty（终端核心），`1.3/core-ohos-build` 里改过 zig 构建 |
 | `quickjs-jit-sys` | 缺 `bindings/aarch64-unknown-linux-ohos.rs`，target 段加不了文件 |
@@ -33,26 +33,28 @@
 
 ### 3.1 第一层：`src/platform/ohos*.rs`（整文件 ohos-only）
 
-- `src/platform/ohos.rs`：`IME_MODE`、`start_core()`（设 `HERDR_OHOS_ROOT` 与 `HOME`）、`open_link`、`set_ime_detached`
+- `src/platform/ohos.rs`：`IME_MODE`、`start_core()`（设 `HERDR_OHOS_ROOT` 与 `HOME`）、`open_link`、`set_ime_detached`、`PasteButton` 桥接
 - `src/platform/ohos_lifecycle.rs`：内嵌 core 的 start/ready/reconnect 状态机、`Exit::{LockHeld,BindFailed,Ended}` 判别、`clear_stale_socket`
+- `src/platform/ohos_hc.rs`：设备上嵌核心 Socket 连接、`terminal.put`/`machine.exec` 翻译、`run_hc`/`run_exec`（从 `src/hc.rs` 抽离）
 - `src/platform/ohos_e2e.rs`：`--features ohos-e2e` 的探针（装 `.ssh`、`machine add`、读环境）；设备上 `kill_and_recover` 直接早退，因为 `server.stop` 会让进程 abort
+- `src/window/touch_bar.rs`：移动端快捷键栏、`safe_area_insets`、`responsive_sidebar_plan` 与安全区视口包装（从 `src/window.rs` 抽离）
 
-这些文件桌面根本不编译，改它们不影响任何上游代码。
+这些文件桌面根本不编译（或桌面测试独立运行），改它们不影响任何上游代码。
 
 ### 3.2 第二层：`cfg(ohos)` / `cfg(target_env = "ohos")` 门控
 
-截至 1.5 收口的改动面（`git diff --stat 7505d1a..HEAD -- 'src/*.rs' 'src/**/*.rs'` = 7 文件 +378/−17）：
+经可移植性重构后，`cfg(ohos)` 与桌面能力差异集中在 `src/platform/mod.rs`（`LOCAL_TERMINALS`、`LINK_MODIFIER_OPTIONAL`、`IME_HANDLES_TEXT_ON_ATTACH`、`USE_DEVICE_SCROLL_PROFILE`、`PLAIN_CTRL_V_PASTES`、`VIEWPORT_EXCLUDES_KEYBOARD`、`write_primary`/`read_primary`、`ime_detached`、`app_config_dir`、`run_blocked_command`）；业务热门文件只保留极薄的一行委托：
 
-| 文件 | 门控数 | 改了什么 |
+| 文件 | 门控形态 | 改了什么 |
 | --- | --- | --- |
-| `src/hc.rs` | 11 | `run_hc()`：设备上 `hc` 子命令改走 core RPC（沙箱禁 fork/exec） |
-| `src/terminal.rs` | 10 | Attached 下的可打印键与 `commit_text` 去重 |
-| `src/mods.rs` | 6 | `pickFiles`、`capabilities()` 宿主函数、`app_dir()` 的 OHOS 分支 |
-| `src/window.rs` | 0（平台无关） | 读 `platform::LOCAL_TERMINALS` 的「无本地终端」守卫 |
+| `src/hc.rs` | 仅 4 处单行 `platform::ohos_hc` 委托 | 设备 `open_connection`/`put`/`exec`/`run_hc` 委托给 `src/platform/ohos_hc.rs` |
+| `src/terminal.rs` | `platform::*` 能力常量/辅助 + `touch_bar` 钩子 | Attached 下的可打印键与 `commit_text` 去重、选区与滚动档案 |
+| `src/mods.rs` | `platform::app_config_dir` / `log_paths_extra` / `run_blocked_command` | `pickFiles`、`capabilities()` 宿主函数 |
+| `src/window.rs` | 2 行 `prepare_mobile_viewport` / `wrap_mobile_chrome` + 能力守卫 | 读 `platform::LOCAL_TERMINALS` 的「无本地终端」守卫 |
 
 **判据**：新增代码如果读不到平台差异，就不该进这一层；要读平台差异就走 `src/platform/mod.rs` 里的常量或能力函数。
 
-### 3.3 第三层：`vendor/gpui-ohos` 的 12 个补丁
+### 3.3 第三层：`vendor/gpui-ohos` 的 14 个补丁
 
 | 编号 | 解决什么 |
 | --- | --- |
@@ -68,6 +70,8 @@
 | 0010 | 丢掉鸿蒙为一次点击模拟出来的重复触摸 |
 | 0011 | 滚轮连发时不要误判按键丢失 |
 | 0012 | IME 未消费的键两边都插一次，去重靠 `IME_COMMIT_WINDOW` |
+| 0013 | 适配 `gpui-pre 0.3.14`：`dismiss_system_notification` 签名与 `Scene::paths`（`PaintedPath` + `path_tiles` texel shader） |
+| 0014 | API 26+ 保持 `consumeKeyEvents = false`（否则 `ImsaKit` 不回调 `SendEnterKey`，导致回车完全失效） |
 
 **改这一层必须走五步，少一步就会让 vendor 与补丁集合脱节：**
 
@@ -170,3 +174,9 @@ $ ls entry-default-signed.hap → 81,742,817 B
 | `ohos-rs/gpui-ohos` | `upstream/gpui-ohos-fixes.md` | `keyboard.rs` 对 `ime_consumed` 的粒度（补丁 0009）值得上游吸收 |
 | libghostty / ghostty | `upstream/osc8-in-vt-formatter.md` | VT 格式不发 OSC 8（`formatter.zig:1483-1488` 明说只给 HTML），导致恢复的 scrollback 丢链接 |
 | `herdr-core` | `upstream/holder-exit-on-ohos.md` | holder 在进程内 host 里调 `process::exit(0)`，被 appspawn 判为违规 → SIGABRT |
+
+## 9. 上游合并演习与分叉台账（TASK-2）
+
+- 生成物（`Cargo.lock`、`THIRD-PARTY-NOTICES`、`crates/herdr-core/schema/*.json`、`vendor/ghostty`）处理规则见 `~/Documents/github/herdr-app/AGENTS.md`（`Upstream merge & generated artifacts` 节）。
+- 全量分叉清单与合并策略/验证判据见 `~/Documents/github/herdr-app/docs/divergence.md`。
+- 合并前预演脚本：`~/Documents/github/herdr-app/scripts/upstream-merge-rehearsal.sh`（以及本仓库包装脚本 `scripts/upstream-merge-rehearsal.sh`）。
