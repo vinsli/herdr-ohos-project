@@ -74,6 +74,19 @@ hdc shell "uitest uiInput text 'seq 1 300'"     # 往当前焦点处打字（比
 
 `uitest uiInput text <text>` 与 `inputText <x> <y> <text>` 都比逐键 `keyEvent` 快得多，做「先铺满输出」这类准备动作时首选。
 
+**但带点的地址/URL 不要用它们**（2026-11-26 实测，gpui 文本框）：
+
+| 方式 | `.` 是否落进输入框 | 说明 |
+| --- | --- | --- |
+| `uitest uiInput text 'zhongyuan.li@10.126.126.3'` | ❌ 静默丢掉所有点 | 结果 `zhongyuanli@101261261`，不报错 |
+| `uitest uiInput inputText <x> <y> '…'` | ❌ 对 gpui 文本框无效 | 文字没进去 |
+| `uitest uiInput keyEvent 2044`（PERIOD） | ⚠️ 时灵时不灵 | 单发偶尔能出一个 `.`，紧跟 `text` 时又被吃掉 |
+| `hdc shell "uinput -K -t 'zhongyuan.li@10.126.126.3'"` | ✅ | **首选**：整串一次性注入，点、`@`、`:` 全部保留 |
+
+配套：`uitest uiInput keyEvent 2072 2017` = Ctrl+A，`uitest uiInput keyEvent 2055` = DEL（清空输入框）；两者配合 `uinput -K -t` 可以重写任意字段。
+
+锁屏（无密码）直接 `uitest uiInput keyEvent 2054`（Enter）即可解锁。
+
 ## 6. 截图与取证
 
 ```bash
