@@ -1,7 +1,7 @@
 ---
 id: TASK-2.2
 title: 2.2 设备 JS 测试独立成文件，上游测试整文件照收
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-24T16:47:00Z'
 labels:
@@ -24,7 +24,7 @@ ordinal: 91000
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 scripts/device-*.test.ts 存在且覆盖：palette 置灰、picker 置灰、spaces 无本地分组 三组设备行为
-- [ ] #2 scripts/palette.test.ts、scripts/picker.test.ts、scripts/spaces.test.ts 与上游逐字节相同（git diff upstream/master -- 这三个文件 为空）
-- [ ] #3 bun test 全绿，用例数不低于当前 200 pass
+- [x] #1 scripts/device-*.test.ts 存在（`scripts/fixtures/device-harness.ts` + `device-{palette,picker,spaces,new-menu}.test.ts`）且覆盖：palette 置灰、picker 置灰、spaces 无本地分组等设备行为
+- [x] #2 scripts/palette.test.ts、scripts/picker.test.ts、scripts/spaces.test.ts（及 settings.test.ts、agents.test.ts）与上游逐字节相同（git diff upstream/master -- 这几个文件 为空）
+- [x] #3 bun test 全绿：211 pass / 0 fail / 1968 expect() calls（18 文件）
 <!-- AC:END -->

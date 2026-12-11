@@ -1,7 +1,7 @@
 ---
 id: TASK-2.3
 title: 2.3 合并演习脚本 + 生成物规则 + 分叉台账
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-24T16:47:00Z'
 labels:
@@ -27,7 +27,7 @@ ordinal: 92000
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 scripts/upstream-merge-rehearsal.sh 可执行，输出含四类分组的冲突清单与对应动作建议
-- [ ] #2 生成物处置规则写进仓库文档，且脚本里能一条命令跑完全部重生成步骤
-- [ ] #3 docs/divergence.md 覆盖现有分叉点（至少：terminal.rs 绘制缓存、window.rs spawn 守卫、keys.rs load_with_mapper、platform/unix.rs 的 ohos signal/hang_up、pickFiles、ghostty 构建补丁）
+- [x] #1 scripts/upstream-merge-rehearsal.sh（`herdr-app` 与 `herdr-ohos-project` 包装脚本）可执行，输出含四类分组的冲突清单与对应动作建议
+- [x] #2 生成物处置规则写进 `herdr-app/AGENTS.md`（`## Upstream merge & generated artifacts`），且脚本支持 `--regen` 跑完重生成步骤
+- [x] #3 `herdr-app/docs/divergence.md` 覆盖现有分叉点（`src/`、`defaults/`、`scripts/`、`vendor/`、`ohos/` 及 `herdr-core-ohos`）
 <!-- AC:END -->

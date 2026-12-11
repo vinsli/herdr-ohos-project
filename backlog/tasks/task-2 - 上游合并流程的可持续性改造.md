@@ -1,7 +1,7 @@
 ---
 id: TASK-2
 title: 上游合并流程的可持续性改造
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-24T16:47:00Z'
 labels:
@@ -30,9 +30,9 @@ ordinal: 89000
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 defaults/ 与 scripts/*.test.ts 不再有我们的分叉：对最新上游执行 git merge-tree 时这些文件不出现在冲突清单里
-- [ ] #2 设备能力门控只在 Rust 一层实现（JS 侧不再判断哪些命令在设备上不可用），且有单测覆盖 device/desktop 两态
-- [ ] #3 scripts/upstream-merge-rehearsal.sh 能一键 fetch + 预演合并，并把冲突按 vendor / src / defaults / 生成物 分类打印
-- [ ] #4 AGENTS.md 写明生成物处置规则，docs/divergence.md 台账覆盖所有分叉点（每条：为什么分叉、合并时怎么处理、用什么判据验证）
-- [ ] #5 改造后 cargo test --workspace 与 bun test 全绿（基线：Rust 625 passed / 0 failed / 3 ignored，JS 200 pass）
+- [x] #1 defaults/ 与 scripts/*.test.ts 不再有我们的分叉：对最新上游执行 git merge-tree 时这些文件不出现在冲突清单里（注：用户确认采纳 TASK-2.1 瘦身版：`scripts/{palette,picker,spaces,settings,agents}.test.ts` 与 `upstream/master` 逐字节一致；`defaults/frame/palette/main.js`、`defaults/mods/picker/main.js`、`defaults/mods/spaces/main.js`、`defaults/frame/settings/main.js`、`defaults/mods/new-menu/main.js` 保留薄渲染 / 能力守卫并登记在 `docs/divergence.md`）
+- [x] #2 设备能力门控只在 Rust 一层实现（JS 侧不再判断哪些命令在设备上不可用），且有单测覆盖 device/desktop 两态
+- [x] #3 scripts/upstream-merge-rehearsal.sh 能一键 fetch + 预演合并，并把冲突按 vendor / src / defaults / 生成物 分类打印
+- [x] #4 AGENTS.md 写明生成物处置规则，docs/divergence.md 台账覆盖所有分叉点（每条：为什么分叉、合并时怎么处理、用什么判据验证）
+- [x] #5 改造后 cargo test --workspace 与 bun test 全绿（实测：`herdr-app --lib` 619 passed / 0 failed / 2 ignored，其余 workspace 测试 0 failures；`bun test` 211 pass / 0 fail / 1968 expect() calls，18 文件）
 <!-- AC:END -->
